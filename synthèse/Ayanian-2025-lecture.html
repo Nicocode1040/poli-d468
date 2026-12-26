@@ -1,0 +1,1455 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      L’action collective en contexte répressif — Ayanian et al. (2025) ·
+      Sections 2 à 4
+    </title>
+    <style>
+      :root {
+        --texte: #1a1a1a;
+        --doux: #4a4a4a;
+        --accent: #7a1f1f;
+        --filet: #d8d2c8;
+        --fond: #fbfaf7;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 2.5rem 1.25rem 5rem;
+        background: var(--fond);
+        color: var(--texte);
+        font-family:
+          "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua",
+          Georgia, serif;
+        font-size: 18px;
+        line-height: 1.65;
+      }
+      .page {
+        max-width: 820px;
+        margin: 0 auto;
+      }
+      header.article {
+        border-bottom: 3px double var(--filet);
+        padding-bottom: 1.75rem;
+        margin-bottom: 2rem;
+      }
+      .revue {
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        font-size: 0.72rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--doux);
+        margin-bottom: 1.25rem;
+      }
+      h1 {
+        font-size: 1.85rem;
+        line-height: 1.28;
+        font-weight: 600;
+        margin: 0 0 1.25rem;
+        color: #111;
+      }
+      h2 {
+        font-size: 1.28rem;
+        margin: 2.75rem 0 0.9rem;
+        padding-bottom: 0.35rem;
+        border-bottom: 1px solid var(--filet);
+        font-weight: 600;
+        color: #111;
+      }
+      h3 {
+        font-size: 1.06rem;
+        margin: 2rem 0 0.7rem;
+        font-weight: 600;
+        font-style: italic;
+        color: #222;
+      }
+      h4 {
+        font-size: 0.98rem;
+        margin: 1.6rem 0 0.5rem;
+        font-weight: 600;
+        color: #222;
+      }
+      p {
+        margin: 0 0 1.05rem;
+        text-align: justify;
+        hyphens: auto;
+      }
+      .auteurs {
+        font-size: 1.02rem;
+        margin-bottom: 0.6rem;
+      }
+      .auteurs span {
+        white-space: nowrap;
+      }
+      .affiliations {
+        font-size: 0.86rem;
+        color: var(--doux);
+        line-height: 1.55;
+        margin-bottom: 1rem;
+      }
+      .affiliations div {
+        margin-bottom: 0.15rem;
+      }
+      .correspondance {
+        font-size: 0.86rem;
+        color: var(--doux);
+        border-left: 3px solid var(--filet);
+        padding-left: 0.9rem;
+        margin-top: 1rem;
+      }
+      .correspondance strong {
+        color: var(--texte);
+      }
+      .resume {
+        background: #fff;
+        border: 1px solid var(--filet);
+        border-radius: 6px;
+        padding: 1.5rem 1.6rem;
+        margin: 2rem 0;
+      }
+      .resume h2 {
+        margin-top: 0;
+        border-bottom: none;
+        font-size: 1.02rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        font-weight: 700;
+      }
+      .motscles {
+        font-size: 0.9rem;
+        margin-top: 1.1rem;
+        padding-top: 0.9rem;
+        border-top: 1px solid var(--filet);
+      }
+      .motscles strong {
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        font-size: 0.74rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+      blockquote {
+        margin: 1.4rem 0;
+        padding: 0.9rem 1.3rem;
+        border-left: 4px solid var(--accent);
+        background: #fff;
+        font-size: 0.95rem;
+        color: #333;
+      }
+      blockquote p {
+        margin-bottom: 0.6rem;
+      }
+      blockquote p:last-child {
+        margin-bottom: 0;
+      }
+      .note-bas {
+        font-size: 0.84rem;
+        color: var(--doux);
+        border-top: 1px solid var(--filet);
+        margin-top: 2rem;
+        padding-top: 0.8rem;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.86rem;
+        margin: 1.5rem 0;
+        background: #fff;
+      }
+      caption {
+        caption-side: top;
+        text-align: left;
+        font-size: 0.82rem;
+        font-weight: 600;
+        margin-bottom: 0.6rem;
+        color: #222;
+      }
+      th,
+      td {
+        border: 1px solid var(--filet);
+        padding: 0.55rem 0.65rem;
+        text-align: left;
+        vertical-align: top;
+      }
+      thead th {
+        background: #efeae0;
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        font-size: 0.78rem;
+        letter-spacing: 0.03em;
+      }
+      .table-note {
+        font-size: 0.8rem;
+        color: var(--doux);
+        font-style: italic;
+        margin-top: -0.6rem;
+      }
+      .sigles {
+        font-variant: small-caps;
+      }
+      footer.fin {
+        margin-top: 3rem;
+        border-top: 3px double var(--filet);
+        padding-top: 1.2rem;
+        font-size: 0.86rem;
+        color: var(--doux);
+      }
+      @media (max-width: 600px) {
+        body {
+          font-size: 17px;
+          padding: 1.5rem 1rem 3rem;
+        }
+        h1 {
+          font-size: 1.5rem;
+        }
+      }
+      .page-actions {
+        position: fixed;
+        top: 16px;
+        left: 16px;
+        z-index: 30;
+        display: flex;
+        gap: 8px;
+      }
+      .back-main,
+      .fullscreen-button {
+        min-height: 38px;
+        border: 1px solid rgba(122, 31, 31, 0.14);
+        border-radius: 10px;
+        background: rgba(251, 250, 247, 0.58);
+        color: #7a1f1f;
+        box-shadow: 0 8px 28px rgba(40, 32, 24, 0.08);
+        backdrop-filter: blur(16px) saturate(1.12);
+        font-family: "Helvetica Neue", Arial, sans-serif;
+      }
+      .back-main {
+        border-color: rgba(15, 157, 138, 0.24);
+        color: #0f9d8a;
+      }
+      .back-main {
+        display: inline-flex;
+        align-items: center;
+        padding: 8px 13px;
+        font-size: 11.5px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-decoration: none;
+        transition:
+          transform 180ms ease,
+          background 180ms ease;
+      }
+      .back-main:hover,
+      .back-main:focus-visible,
+      .fullscreen-button:hover,
+      .fullscreen-button:focus-visible {
+        background: rgba(251, 250, 247, 0.88);
+        transform: translateY(-2px);
+        outline: none;
+      }
+      .fullscreen-button {
+        width: 38px;
+        padding: 0;
+        cursor: pointer;
+        font-size: 16px;
+      }
+      @media (max-width: 600px) {
+        .page-actions {
+          top: 12px;
+          left: 12px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page-actions">
+      <a class="back-main" href="./index.html">SYNTHÈSE</a>
+      <button
+        class="fullscreen-button"
+        type="button"
+        aria-label="Afficher en plein écran"
+        title="Plein écran"
+      >
+        ⛶
+      </button>
+    </div>
+    <div class="page">
+      <header class="article">
+        <div class="revue">Article</div>
+
+        <h1>
+          L’action collective en contexte répressif&nbsp;: intégration des
+          recherches menées aux niveaux individuel, groupal et structurel,
+          recommandations et réflexions
+        </h1>
+
+        <div class="auteurs">
+          <span>Arin H. Ayanian<sup>1,7</sup></span> ·
+          <span>Aya Adra<sup>2</sup></span> ·
+          <span>Fouad Bou Zeineddine<sup>3</sup></span> ·
+          <span>Rim Saab<sup>4</sup></span> ·
+          <span>Johanna Ray Vollhardt<sup>5</sup></span> ·
+          <span>Nicole Tausch<sup>6</sup></span>
+        </div>
+
+        <div class="affiliations">
+          <div>
+            <sup>1</sup> Faculté de philosophie, de sociologie et de
+            psychologie, Université d’État d’Erevan, Erevan, Arménie
+          </div>
+          <div>
+            <sup>2</sup> Faculté des sciences politiques et sociales, Université
+            Pompeu Fabra, Barcelone, Espagne
+          </div>
+          <div>
+            <sup>3</sup> Département de psychologie, de travail social et de
+            conseil, Université de Greenwich, Londres, Royaume-Uni
+          </div>
+          <div>
+            <sup>4</sup> École de psychologie, Université du Sussex, Brighton,
+            Royaume-Uni
+          </div>
+          <div>
+            <sup>5</sup> Département de psychologie, Université Clark,
+            Worcester, Massachusetts, États-Unis
+          </div>
+          <div>
+            <sup>6</sup> École de psychologie et de neurosciences, Université de
+            St Andrews, St Andrews, Royaume-Uni
+          </div>
+          <div>
+            <sup>7</sup> Institut de recherche interdisciplinaire sur les
+            conflits et la violence (IKG), Université de Bielefeld, Allemagne
+          </div>
+        </div>
+        <div class="correspondance">
+          <strong>Correspondance</strong><br />
+          Arin H. Ayanian (arine.ayanian@gmail.com)<br />
+          Aya Adra (aya.adra@upf.edu)
+        </div>
+      </header>
+
+      <section class="resume">
+        <h2>Sections 2 à 4</h2>
+        <p>
+          <strong>Note de lecture.</strong> La lecture demandée pour la séance
+          sur l’action collective sous répression se limite aux sections 2 à 4
+          de l’article. L’extrait conserve la numérotation originale.
+        </p>
+        <p>
+          Pourquoi la répression décourage-t-elle parfois la contestation et la
+          renforce-t-elle dans d’autres cas&nbsp;? La section 2 définit la
+          répression à trois niveaux (individuel, groupal et structurel). La
+          section 3 examine comment elle influe sur l’engagement à chacun de ces
+          niveaux. La section 4 met ces résultats en relation pour dégager les
+          conditions qui favorisent la mobilisation ou la démobilisation.
+        </p>
+        <p>
+          Les études empiriques de 2016 et de 2021 servent uniquement à
+          comprendre comment les résultats présentés ont été obtenus.
+        </p>
+        <p>
+          2. Concepts clés et périmètre de la revue<br />
+          3. Les effets de la répression sur les antécédents de l’action
+          collective<br />
+          4. Synthèse
+        </p>
+        <div class="motscles">
+          <strong>Mots-clés</strong> : action collective, contre-répression,
+          analyse multiniveau, répression, résistance
+        </div>
+      </section>
+      <p style="font-size: 0.84rem; color: #4a4a4a">
+        Traduction française des sections 2 à 4 · Pages 2 à 10 de l’article
+        original.<br />
+        <em>Social Issues and Policy Review</em>, 2025, 19, e70000.
+      </p>
+
+      <h2 id="s2">2 Concepts clés et périmètre de la revue</h2>
+      <h3 id="s2.1">2.1 La répression</h3>
+      <p>
+        La répression peut désigner une réalité objective (Davenport 2007), qui
+        met en jeu des structures et des pratiques institutionnelles
+        (surveillance, lois, violences policières, par exemple), ou une
+        expérience subjective (Honari 2018), faite de perceptions et
+        d’appréciations individuelles (par exemple, la probabilité perçue de
+        subir la répression et les réactions émotionnelles qu’elle suscite)
+        (Ayanian et Tausch 2016), qui trouve son origine dans des faits de
+        répression objectifs. La répression peut s’exercer à des degrés divers
+        dans tous les systèmes politiques et n’est pas l’apanage des régimes
+        autoritaires. Même les États réputés démocratiques répriment les
+        manifestations et les mouvements sociaux lorsque ceux-ci menacent les
+        structures de pouvoir en place (voir, par exemple, Fisher et al.
+        2023&nbsp;; The Guardian 2023&nbsp;; ONU 2019). Aussi, plutôt que
+        d’opposer les contextes ou les conditions «&nbsp;répressifs&nbsp;» et
+        «&nbsp;non répressifs&nbsp;», nous envisageons la répression sur un
+        continuum allant de faibles à de hauts degrés de répression.
+      </p>
+      <p>
+        Au niveau structurel, la répression a été conceptualisée en fonction du
+        degré d’ouverture des opportunités politiques à celles et ceux qui
+        contestent le système (Tarrow 2011). Les régimes peuvent se montrer plus
+        ou moins réceptifs aux revendications de leurs administrés et faire
+        peser des risques et des coûts plus ou moins importants sur les
+        personnes qui s’engagent dans l’action collective, par exemple en
+        interdisant par la loi certains types d’action (Goodwin 2001&nbsp;; Wood
+        2003) ou en proscrivant certains groupes ou en les déclarant hors la
+        loi. Pour opérationnaliser la répression au niveau structurel, les
+        chercheurs ont quantifié<sup>1</sup> certaines caractéristiques à
+        l’échelle des pays, telles que la mesure dans laquelle l’État réduit
+        systématiquement la société civile au silence (par des sanctions
+        matérielles, comme les amendes et les licenciements, ou des châtiments
+        physiques et psychologiques, comme les arrestations, les procès, les
+        passages à tabac et les menaces à l’encontre des proches), sanctionne
+        l’exercice des libertés d’expression et d’association et entrave
+        l’émergence de nouveaux groupes d’opposition (en imposant, par exemple,
+        de lourdes procédures d’enregistrement ou en pratiquant le harcèlement
+        judiciaire), ou tente, plus généralement, d’anéantir toute manifestation
+        collective de contestation (Varieties of Democracies Project&nbsp;;
+        Michael et al. 2019).
+      </p>
+      <p>
+        Au niveau des groupes, en revanche, la répression comprend les moyens
+        mis en œuvre pour faire taire les voix de l’opposition dans l’espace
+        public par l’entremise d’acteurs non étatiques (par exemple, des
+        institutions paraétatiques «&nbsp;collaboratrices&nbsp;», des
+        organisations de la société civile et des groupes de réflexion, des
+        réseaux et des élites qui prêtent leur concours au pouvoir, ou encore
+        des institutions religieuses ou élitaires&nbsp;; Cunningham et al.
+        2019&nbsp;; Earl 2003&nbsp;; Massoumi 2021&nbsp;; Ong 2018&nbsp;;
+        Pichardo 1995). Ces acteurs opèrent dans l’espace qui sépare les
+        institutions nationales des citoyens, de même que dans celui qui sépare
+        les réseaux transnationaux, les États ou les organisations étrangères
+        des citoyens (Kenwick et Lemcke 2023). À ce niveau, la répression peut
+        s’exercer à travers des cadres d’interprétation, des normes et des
+        pratiques propres à la société ou aux groupes (Davenport 2005&nbsp;; D.
+        Moss 2014), qu’il s’agisse de la stigmatisation des identités
+        collectives autour desquelles se mobilisent les mouvements sociaux
+        (Ferree 2005), de l’autocensure par crainte de représailles (Lynch et
+        Telhami 2023) ou de tactiques répressives faisant appel à des
+        paramilitaires, à des mercenaires et à des groupes d’autodéfense qui
+        opèrent en dehors des institutions et des structures officielles (voir,
+        par exemple, Rauta 2020).
+      </p>
+      <p>
+        Enfin, au niveau individuel, les chercheurs ont conceptualisé la
+        répression à partir de la manière dont les personnes en perçoivent la
+        probabilité (Ayanian et Tausch 2016&nbsp;; Honari et Muis 2021), la
+        nature (par exemple, Cobbina et al. 2019), la proximité (Adam-Troian et
+        al. 2020) et la gravité (par exemple, Curtice et Behlendorf 2021)
+        (Anderson et al. 2002&nbsp;; Opp et Roehl 1990), ou encore perçoivent
+        les risques liés à la répression de la contestation par les autorités
+        (Opp 1994). Ainsi, Ayanian et al. (2021) ont interrogé des militants
+        évoluant dans des contextes répressifs sur la probabilité d’être
+        emprisonnés ou blessés en participant à une action collective. Outre ces
+        appréciations recueillies auprès des intéressés, les chercheurs ont
+        aussi retenu, pour opérationnaliser la répression au niveau individuel,
+        les expériences directes ou indirectes de la répression de l’action
+        collective (Earl 2011), telles que les expériences de brutalité
+        policière (Li et al. 2024).
+      </p>
+      <h3 id="s2.2">2.2 L’action collective</h3>
+      <p>
+        Souvent opposée à la participation politique conventionnelle (le vote,
+        par exemple&nbsp;; Quaranta 2017), l’action collective peut recouvrir un
+        large éventail d’actions, des manifestations aux révolutions en passant
+        par les grèves. Comme la répression, elle peut être conceptualisée à
+        trois niveaux d’analyse, celui de l’individu, celui du groupe et celui
+        de la société (voir figure 1). L’action collective répond aux griefs de
+        groupes. Il peut s’agir des griefs de son propre groupe (l’endogroupe),
+        auquel cas l’action vise à protéger le groupe auquel on appartient (van
+        Zomeren et al. 2008), comme lorsqu’un militant égyptien participe à des
+        manifestations pour renverser un régime autoritaire en Égypte, ou des
+        griefs d’autres groupes, auquel cas on agit en allié (Kutlaca et al.
+        2020), comme lorsqu’un militant britannique participe à des
+        manifestations au Royaume-Uni pour mettre fin à la guerre génocidaire
+        menée contre la Palestine. Nous reconnaissons que les facteurs qui
+        motivent l’action collective diffèrent quelque peu selon que les griefs
+        sont ceux de l’endogroupe ou d’autres groupes (voir Saab et al. 2015).
+        Toutefois, vu la rareté des recherches sur l’engagement en tant qu’allié
+        en contexte répressif, nous nous intéressons à la manière dont la
+        répression influe sur les antécédents de la contestation politique au
+        sens large, sans distinguer l’action collective visant à protéger son
+        propre groupe de celle menée en tant qu’allié. Notre revue porte aussi
+        bien sur les travaux consacrés aux actions collectives menées au grand
+        jour, hors ligne (manifestations, actions de protestation, signature de
+        pétitions, par exemple), que sur ceux consacrés aux actions en ligne
+        (comme l’utilisation des réseaux sociaux à des fins de mobilisation). Si
+        des travaux antérieurs ont distingué les actions collectives selon leur
+        conformité aux règles et conventions sociales (Tausch et al. 2011), nous
+        nous abstenons ici d’opérer cette distinction, car les normes de
+        l’action collective évoluent et différentes formes d’action collective
+        coexistent souvent dans une dynamique d’ensemble, tout particulièrement
+        en contexte répressif (Uysal et al. 2024). Ainsi, une action collective
+        peut connaître une escalade et prendre un tour plus violent lorsque des
+        manifestations initialement pacifiques se heurtent à une répression
+        policière violente (Saavedra et Drury 2024). Aussi, plutôt que de
+        répartir les actions en catégories distinctes selon qu’elles sont
+        normatives ou non normatives, violentes ou non violentes, qu’elles
+        recherchent ou évitent la confrontation, nous situons ces tactiques sur
+        un continuum de participation, sans qu’elles s’excluent mutuellement
+        (Uysal et al. 2024&nbsp;; Zúñiga et al. 2023).
+      </p>
+      <h2 id="s3">
+        3 Les effets de la répression sur les antécédents de l’action collective
+      </h2>
+      <p>
+        Dans les sections qui suivent, nous examinons les effets de la
+        répression sur les facteurs qui favorisent ou freinent l’engagement dans
+        l’action collective. Nous nous penchons d’abord sur la manière dont la
+        répression façonne les antécédents individuels de l’action collective
+        les plus couramment étudiés (par exemple, les griefs et les croyances
+        d’efficacité&nbsp;; voir Agostini et van Zomeren 2021&nbsp;; Thomas et
+        al. 2022), ainsi que sur ses effets sur les expériences de vie et les
+        différences individuelles dont on a établi le lien avec l’engagement
+        dans l’action collective. Nous examinons ensuite les effets de la
+        répression sur les facteurs qui interviennent au niveau du groupe, en
+        particulier la cohésion sociale, que nous définissons comme l’ensemble
+        des liens sociaux qui unissent les individus au sein d’une communauté
+        (Dekker et Bolt 2005), et les normes sociales relatives à l’action
+        collective, c’est-à-dire les attentes et les pratiques socialement
+        partagées (par exemple, Schultz et al. 2018) en matière d’engagement.
+        Enfin, nous abordons les effets de la répression sur les facteurs
+        sociétaux et structurels de (dé)mobilisation collective, parmi lesquels
+        les conditions socioécologiques et économiques ainsi que les rapports de
+        pouvoir nationaux et internationaux. Si nous organisons notre examen de
+        la répression et des processus par lesquels elle décourage ou suscite
+        l’action collective autour de trois niveaux d’analyse (individuel,
+        groupal et structurel), cela n’implique pas nécessairement que, dans les
+        exemples abordés dans chaque section, la répression touche ces niveaux
+        isolément ou n’en touche qu’un seul. De même, bien que nous traitions
+        ces facteurs séparément, nous reconnaissons qu’il existe
+        vraisemblablement des interrelations entre eux, tant au sein d’un même
+        niveau d’analyse que d’un niveau à l’autre. Le découpage en sections
+        suit simplement les centres d’intérêt des différents domaines de
+        recherche.
+      </p>
+      <h3 id="s3.1">
+        3.1 Effets de la répression sur les antécédents individuels de l’action
+        collective
+      </h3>
+      <h4 id="s3.1.1">
+        3.1.1 Les antécédents de l’action collective les plus couramment étudiés
+      </h4>
+      <p>
+        De nombreux résultats empiriques montrent que la répression affecte les
+        prédicteurs individuels de l’action collective les plus couramment
+        étudiés, à savoir les griefs, les émotions, les croyances d’efficacité,
+        l’identité et l’obligation morale (Ayanian et al. 2024&nbsp;; Thomas et
+        al. 2022).
+      </p>
+      <h4 id="s3.1.1.1">3.1.1.1 Les griefs</h4>
+      <p>
+        Les griefs — ces attentes déçues quant à sa situation personnelle, à
+        celle de son groupe ou à celle de la société, qui font naître un
+        sentiment d’injustice et d’iniquité (H. J. Smith et al. 2012) —
+        constituent d’importants ressorts de l’action collective (Gurr
+        1968&nbsp;; Simon et Klandermans 2001&nbsp;; van Zomeren et al. 2008).
+        L’effet mobilisateur ou démobilisateur de la répression dépend en partie
+        de la mesure dans laquelle elle accentue ou atténue les griefs perçus. À
+        l’issue d’une synthèse de travaux menés dans des pays d’Europe centrale
+        et orientale, du Moyen-Orient et d’Afrique du Nord, Adra et Li (2024)
+        avancent qu’au niveau structurel, la répression étatique pourrait
+        accentuer la perception de l’injustice. Les gens ont souvent une
+        perception juste de l’état des droits humains dans leur pays et des
+        violations qui y sont commises (Anderson et al. 2002), et éprouvent de
+        la colère et de l’indignation à l’égard de l’État, ou d’autres
+        «&nbsp;émotions qui enhardissent&nbsp;» (Pearlman 2013).
+      </p>
+      <p>
+        Cela dit, la répression structurelle peut aussi atténuer la perception
+        globale de l’injustice, conformément à l’idée, avancée par la théorie de
+        la justification du système (Jost et al. 2015), selon laquelle les
+        individus sont d’autant plus enclins à défendre les systèmes dans
+        lesquels ils vivent que les autorités de ces systèmes exercent sur eux
+        un contrôle étroit ou qu’ils en dépendent davantage. Ainsi, dans une
+        étude menée auprès de deux échantillons représentatifs de la population
+        hongroise, en 2010 et en 2018, Lönnqvist et al. (2021) ont comparé les
+        croyances des participants justifiant le système à une époque où la
+        Hongrie était une démocratie relativement stable (en 2010) et à une
+        époque où elle était de fait devenue un régime autoritaire (en
+        2018&nbsp;; voir Bogaards 2018). Après le passage du pays de la
+        démocratie à l’autoritarisme, les participants — qu’ils aient ou non
+        soutenu le parti à l’origine de ce tournant autoritaire — étaient moins
+        enclins qu’auparavant à considérer que «&nbsp;la société hongroise doit
+        être radicalement restructurée&nbsp;», ce qui indique une justification
+        accrue du système hongrois. Ces résultats illustrent le rôle que la
+        répression structurelle est susceptible de jouer en renforçant la
+        justification du système et, par voie de conséquence, en atténuant les
+        griefs des individus.
+      </p>
+      <p>
+        Au niveau du groupe, la répression passe notamment par la délégitimation
+        d’un mouvement social au moyen de procédés d’altérisation, qui
+        consistent, par exemple, à présenter les manifestants comme des
+        extrémistes ou à leur prêter des motivations dictées par des intérêts
+        étrangers. Selon certains travaux, elle découragerait l’action
+        collective en faisant apparaître l’action répressive de l’État comme
+        moins injuste (Saab et al. 2024). Sans nécessairement dissiper tous les
+        griefs, elle peut laisser entendre que le mouvement ne représente pas
+        l’endogroupe ou qu’on ne peut lui faire confiance pour remédier à
+        l’injustice. D’autres facteurs intervenant au niveau du groupe peuvent
+        atténuer les griefs en légitimant les autorités et le statu quo. Ce peut
+        être le cas lorsque des institutions (par exemple, des institutions
+        religieuses, des organisations de la société civile, des élites et leurs
+        organisations) soutiennent les autorités répressives et coopèrent avec
+        elles, en affichant des valeurs communes (par exemple, en alignant les
+        valeurs et la philosophie des institutions religieuses sur les pratiques
+        du gouvernement) ou en reprenant à leur compte la rhétorique des
+        autorités (symboles, discours, par exemple) (Luft 2020). En délégitimant
+        les voix contestataires et en confortant l’État, ces pratiques tempèrent
+        l’élan qui aurait pu porter certaines personnes à se joindre aux
+        manifestations.
+      </p>
+      <p>
+        En outre, pour atténuer la perception de l’injustice et renforcer chez
+        les citoyens le sentiment d’avoir prise sur la vie politique (autrement
+        dit, pour réduire la probabilité que naissent des griefs), les régimes
+        élaborent à dessein des récits d’endoctrinement (glorification de
+        l’endogroupe, désignation de boucs émissaires, mythes légitimant
+        l’autorité, récits méritocratiques de mobilité sociale), recourent à des
+        spectacles destinés à apaiser les esprits et à des diversions («&nbsp;du
+        pain et des jeux&nbsp;») et se parent des dehors de la procédure
+        démocratique pour légitimer leur pouvoir (simulacres d’élections dans
+        les autocraties électorales et élections non représentatives dans les
+        démocraties, par exemple) (Dukalskis et Gerschewski 2017), le tout pour
+        prévenir l’action collective. Ces mécanismes sont tout particulièrement
+        mis à profit dans les périodes de transition ou de changement (les
+        conjonctures critiques, voir Liu et Pratto 2018). Une analyse des médias
+        d’État nord-coréens a ainsi mis en évidence, à l’époque de l’accession
+        de Kim Jong Un au pouvoir, une réorientation stratégique du discours,
+        qui mettait désormais l’accent sur la puissance, l’idéologie et les
+        réalisations de l’État (Boussalis et al. 2023).
+      </p>
+      <p>
+        Au niveau individuel, les recherches indiquent que la répression perçue
+        peut produire un effet en retour (à savoir, un surcroît de mobilisation)
+        en avivant les griefs à l’encontre des autorités (Ayanian et Tausch
+        2016&nbsp;; Ayanian et al. 2021&nbsp;; Hess et Martin 2006). Des études
+        de psychologie sociale portant sur la révolution égyptienne (Ayanian et
+        Tausch 2016), la contestation en Russie, en Ukraine et en Turquie
+        (Ayanian et al. 2021) et les mouvements de 2019 à Hong Kong et au Chili
+        (Ayanian et al. 2021&nbsp;; Li et al. 2024) ont corroboré ce schéma. Les
+        résultats ont montré que, lorsque les individus perçoivent davantage les
+        risques et les coûts qu’entraîne pour eux la répression (par exemple, la
+        probabilité d’être arrêté) ou qu’ils font personnellement l’expérience
+        de la répression (en subissant des violences policières, par exemple),
+        la participation à l’action collective peut s’en trouver accrue, par
+        l’intermédiaire d’une intensification des griefs ressentis (voir Opp et
+        Roehl 1990, sur la micromobilisation).
+      </p>
+      <p>
+        Dans l’ensemble, les recherches font apparaître que certaines formes de
+        répression peuvent atténuer les griefs perçus et, par là même,
+        démobiliser les participants à l’action collective, en renforçant la
+        justification du système et la légitimité perçue des autorités, ainsi
+        que par des récits qui délégitiment le mouvement et d’autres procédés
+        rhétoriques et symboliques. À l’inverse, la répression a moins de
+        chances d’atteindre son but et peut même susciter une mobilisation
+        collective lorsqu’elle n’atténue pas les griefs ou qu’elle les avive.
+        C’est plus vraisemblablement le cas des formes réactives de répression,
+        c’est-à-dire des réactions immédiates et brutales des autorités visant à
+        étouffer des manifestations en cours (Tanneberg 2019), surtout lorsqu’on
+        en fait individuellement l’expérience (violences policières, par
+        exemple). Un élément paraît ici décisif pour comprendre le rôle des
+        griefs dans la démobilisation ou la mobilisation collective. Il s’agit
+        de savoir si les autorités parviennent à censurer l’information et à
+        diffuser des récits dominants qui les légitiment tout en délégitimant
+        l’opposition et si, à l’inverse, les mouvements sociaux sont en mesure
+        de produire des contre-récits solides et de mettre en place d’autres
+        sources d’information (en particulier celles qui documentent la
+        répression étatique et diffusent des informations à son sujet) (Adra et
+        Li 2024&nbsp;; Saab et al. 2024).
+      </p>
+      <h4 id="s3.1.1.2">3.1.1.2 Les émotions</h4>
+      <p>
+        Les griefs constituent un ressort important de l’action en ce qu’ils
+        suscitent des émotions, c’est-à-dire des configurations d’activité
+        physiologique et psychologique qui préparent l’organisme à répondre
+        efficacement aux sollicitations de son environnement (Keltner et Gross
+        1999). De l’appréciation subjective d’un événement naissent des émotions
+        distinctes (la colère ou la peur, par exemple), qui orientent à leur
+        tour vers des conduites distinctes. Selon les émotions (ou la
+        combinaison d’émotions) qu’elle suscite, la répression peut tout aussi
+        bien inciter à l’action collective qu’en dissuader. Les recherches
+        qualitatives et quantitatives montrent que, face à la répression, les
+        individus éprouvent souvent de la colère et de l’indignation morale.
+        L’indignation morale est une réaction émotionnelle orientée vers
+        l’action, qui survient lorsque l’on perçoit une transgression de ses
+        valeurs morales (Batson et al. 2007). On lui prête un pouvoir
+        mobilisateur plus grand encore qu’aux émotions sans composante morale
+        (voir Lodewijkx et al. 2008), dans la mesure où la perception d’une
+        transgression morale fait naître une impulsion à agir pour défendre ces
+        valeurs (Skitka 2010). La colère et l’indignation morale sont toutes
+        deux de puissants prédicteurs de la participation à des actions
+        collectives à haut risque (Ayanian et al. 2024). En outre, la répression
+        (mesurée principalement à partir de l’appréciation individuelle des
+        risques ou des coûts de la contestation) éveille des émotions qui
+        donnent le sentiment d’avoir prise sur les événements, telles la haine
+        et la soif de vengeance, mais aussi la honte, l’humiliation et le
+        sentiment d’être tourné en dérision, qui contribuent également à la
+        relation positive entre répression et action collective (Ayanian et al.
+        2024).
+      </p>
+      <p>
+        Outre qu’elles alimentent l’action collective par ces voies
+        émotionnelles, les perceptions de la répression peuvent aussi faire
+        office de thermomètre de la menace, en indiquant à quel point les
+        autorités sont disposées à punir la contestation et les voix qui
+        s’élèvent contre elles (Adra et Li 2024). Ainsi, la répression peut
+        susciter la peur, que l’on soit, soi-même ou ses proches, menacé ou
+        effectivement victime d’une arrestation, d’une incarcération, de
+        blessures, d’une mise à mort, de tortures, de la perte de son emploi,
+        etc. (Ayanian et al. 2021). Si la peur est une émotion qui porte à
+        l’évitement et freine l’action collective (Miller et al. 2009&nbsp;;
+        Saab et Ayoub 2016), et l’un des mécanismes par lesquels la répression
+        peut affaiblir la résistance (Ayanian et al. 2021&nbsp;; Honari 2018),
+        des résultats récents donnent aussi à penser que la relation est plus
+        complexe, ce qui suggère l’intervention probable de mécanismes
+        modérateurs (Ayanian et al. 2024). L’interaction avec d’autres émotions,
+        par exemple, complique cette relation et pourrait s’expliquer en partie
+        par des différences culturelles ou contextuelles, ou encore par le fait
+        que l’on étudie des militants ou des non-militants. Ainsi, alors que,
+        chez les travailleuses domestiques migrantes au Liban, la peur atténuait
+        la relation entre colère et intentions d’action collective (Adra et al.
+        2020), d’anciens militants de la Pologne communiste ont rapporté, lors
+        d’entretiens qualitatifs, que la colère les avait aidés à surmonter leur
+        peur et les avait incités à manifester (Hager et Krakowski 2022).
+      </p>
+      <p>
+        Le rôle des émotions dans la (dé)mobilisation collective en contexte
+        répressif est donc loin d’être simple. Il importe de rappeler que les
+        individus n’éprouvent pas des émotions distinctes l’une après l’autre,
+        mais vivent simultanément plusieurs expériences affectives. Il se
+        pourrait que certaines combinaisons d’émotions façonnent davantage
+        l’action collective que les émotions prises isolément (voir les travaux
+        sur les cultures émotionnelles, par exemple Barsade et O’Neill 2016).
+        Lorsque la peur liée à la répression s’accompagne d’espoir, par exemple,
+        elle pourrait être plus susceptible de produire un effet en retour
+        contre la répression que lorsqu’elle se conjugue au désespoir. Des
+        recherches ont même montré que, dans les contextes les plus répressifs,
+        les manifestants peuvent éprouver simultanément, et plus intensément que
+        les personnes qui ne manifestent pas, toute une gamme d’émotions
+        apparemment contradictoires, parmi lesquelles la colère, la peur,
+        l’espoir et le désespoir (Al-Anani 2019&nbsp;; Li et al. 2024). La
+        manière dont ces constellations émotionnelles se traduisent en
+        (dé)mobilisation face à la répression est vraisemblablement tributaire
+        de multiples facteurs. Que la colère ou l’indignation enhardissent les
+        individus ou qu’à l’inverse la peur et le désespoir les paralysent
+        pourrait, par exemple, dépendre du degré d’identification au mouvement
+        de contestation et des normes de solidarité qui y ont cours (voir les
+        sections suivantes), ainsi que de processus à l’œuvre aux niveaux
+        groupal et structurel. Dans une étude menée à Hong Kong auprès de
+        militants du mouvement de 2019 contre le projet de loi sur
+        l’extradition, l’exposition aux violences policières semblait susciter
+        moins de peur, et non davantage (Li et al. 2024). Les auteurs avancent
+        que ce phénomène s’explique par la longue tradition hongkongaise de
+        mobilisation en faveur de la démocratie et par l’existence de structures
+        de soutien, telles qu’une société civile forte et un mouvement social de
+        grande ampleur, visible et largement soutenu. En l’absence de conditions
+        aussi favorables à la contestation, toutefois, une répression intense
+        peut parvenir à instiller la peur et, par là même, à freiner l’action
+        collective.
+      </p>
+      <h4 id="s3.1.1.3">3.1.1.3 Les croyances d’efficacité</h4>
+      <p>
+        Il a été établi, dans divers contextes, que plusieurs formes
+        d’efficacité, dont la conviction que son groupe est à même d’améliorer
+        sa situation (par exemple, Mummendey et al. 1999), permettent de prédire
+        l’action collective. Les travaux suggèrent que le rôle mobilisateur ou
+        démobilisateur de la répression pourrait dépendre de la manière dont
+        elle influe sur les différentes croyances d’efficacité. La répression
+        structurelle pourrait décourager la mobilisation collective en
+        affaiblissant le sentiment d’efficacité politique (Adra et Li 2024),
+        défini comme la probabilité perçue que le mouvement de contestation
+        atteigne ses objectifs politiques et sociaux. S’appuyant sur des
+        comparaisons entre pays (par exemple, Corcoran et al. 2011&nbsp;;
+        Lavrinenko 2021) et sur des recherches menées en Chine (Thompson et al.
+        1990) et dans l’ancienne Allemagne de l’Est (Andrain et Smith 2006),
+        Adra et Li (2024) concluent que la répression structurelle peut
+        affaiblir le sentiment d’efficacité politique, car, là où la répression
+        étatique est plus intense, l’influence et le pouvoir politiques sont
+        vraisemblablement réservés à une fraction plus restreinte de la société,
+        qui est alors plus hiérarchisée (Nathan 2003).
+      </p>
+      <p>
+        Aux niveaux groupal et structurel, Saab et al. (2024) avancent, dans le
+        prolongement de la théorie de la mobilisation des ressources (par
+        exemple, Edwards et McCarthy 2004), que les agents de la répression
+        peuvent saper les perceptions d’efficacité en restreignant l’accès des
+        mouvements sociaux aux ressources. Ils peuvent notamment interdire ou
+        compliquer l’accès à des lieux physiques où manifester, à une couverture
+        et à une visibilité médiatiques ou à des ressources symboliques, autant
+        d’éléments susceptibles d’influer sur la capacité que l’on se reconnaît
+        d’atteindre les objectifs du groupe.
+      </p>
+      <p>
+        D’autres formes d’efficacité contribuent toutefois au rôle mobilisateur
+        de la répression (Ayanian et Tausch 2016&nbsp;; Ayanian et al. 2021).
+        C’est le cas de l’efficacité en matière de consolidation identitaire (la
+        probabilité perçue qu’une manifestation renforce et consolide le
+        mouvement de contestation&nbsp;; Saab et al. 2015), de l’efficacité en
+        matière de renforcement du pouvoir d’agir ou de solidarité (l’efficacité
+        perçue à la fois pour accroître le soutien et la solidarité et pour
+        donner aux gens davantage de pouvoir d’agir&nbsp;; Li et al. 2024) et de
+        l’efficacité participative (la probabilité que les efforts que l’on
+        consent personnellement apportent une contribution supplémentaire au
+        succès du mouvement de contestation&nbsp;; van Zomeren et al. 2013).
+        Chez les militants, une perception plus aiguë de la répression était
+        associée à un sentiment d’efficacité plus élevé sous ces différentes
+        formes et, à son tour, à une participation accrue à l’action collective
+        en contexte répressif.
+      </p>
+      <p>
+        Les études qualitatives menées en contexte répressif donnent à penser
+        que, par-delà l’objectif politique ultime (le changement social, la
+        libération, par exemple), d’autres objectifs personnels et collectifs
+        entrent en jeu dans le sentiment d’efficacité. Ainsi, les analyses
+        thématiques de témoignages de survivants de la Shoah qui avaient pris
+        part à la résistance armée (groupes de partisans, réseaux clandestins
+        des ghettos, par exemple) ont révélé qu’ils n’avaient pas le sentiment
+        de manquer d’efficacité. Dans ce contexte de violence extrême, de
+        répression et de menace existentielle, leur sentiment d’efficacité
+        reposait sur divers autres objectifs collectifs, parmi lesquels
+        affaiblir l’ennemi par tous les moyens possibles malgré la profonde
+        asymétrie des forces, préserver sa dignité et sa capacité d’agir, et
+        agir au nom d’objectifs et de valeurs à plus long terme, tels que la
+        lutte pour la liberté et pour l’humanité, alors même qu’on ignorait si
+        l’on survivrait pour en voir l’issue (Vollhardt et Kogan 2024).
+      </p>
+      <p>
+        En somme, si la répression peut affaiblir le sentiment d’efficacité
+        politique des individus, elle n’entraîne pas nécessairement de
+        démobilisation collective. Dans les contextes les plus répressifs, la
+        conviction qu’un mouvement social est à même d’atteindre ses objectifs
+        politiques peut passer au second plan au profit d’autres motivations
+        instrumentales ou psychologiques et d’autres formes d’efficacité,
+        davantage tournées vers l’endogroupe ou inscrites dans une vision plus
+        progressive et à plus long terme du changement social (voir Gülsüm Acar
+        et al. 2024&nbsp;; Ayanian et al. 2024).
+      </p>
+      <h4 id="s3.1.1.4">3.1.1.4 L’identité politisée</h4>
+      <p>
+        Les appartenances groupales étant des composantes importantes du concept
+        de soi et des sources d’estime de soi (Tajfel et Turner 1979), les
+        comparaisons défavorables avec d’autres groupes peuvent motiver toute
+        une gamme de stratégies pour y faire face, dont l’action collective
+        visant à répondre aux griefs du groupe. Aussi l’identification à un
+        groupe qui s’estime lésé est-elle, au niveau individuel, un ressort bien
+        établi de l’action collective (van Zomeren et al. 2008). C’est par la
+        politisation des identités sociales que les membres de groupes qui
+        s’estiment lésés deviennent des acteurs politiques. Cette politisation
+        suppose de prendre conscience que d’autres partagent les mêmes griefs,
+        d’en imputer la responsabilité à des adversaires puissants et
+        d’interpeller la société dans son ensemble ou une tierce partie pour
+        qu’elle prenne position dans la lutte de pouvoir (Simon et Klandermans
+        2001). L’identification à un groupe politisé (en tant que membre des
+        Frères musulmans, militant pour le climat ou partisan de Make America
+        Great Again, par exemple) est l’un des plus puissants moteurs de la
+        participation individuelle aux actions collectives (van Zomeren et al.
+        2008). Plusieurs courants de recherche ont désormais montré que la
+        répression des manifestations suscite une mobilisation collective en
+        partie parce qu’elle renforce l’identification politisée. En effet, la
+        menace qui pèse sur tous les membres de l’endogroupe fait naître chez
+        celles et ceux qui subissent la répression ou en sont témoins le
+        sentiment profond de partager un destin commun (voir le modèle élaboré
+        de l’identité sociale des foules&nbsp;; Drury et Reicher 2000&nbsp;;
+        Drury et al. 2012&nbsp;; voir également Ayanian et al. 2021).
+      </p>
+      <p>
+        À l’inverse, l’examen de la répression au niveau du groupe fait
+        apparaître le pouvoir dissuasif qu’elle peut exercer par le jeu de
+        processus identitaires. À ce niveau, la répression peut prendre pour
+        cible l’identité du mouvement par la stigmatisation et la dérision dans
+        les rapports interpersonnels (Ferree 2005&nbsp;; Massoumi 2021&nbsp;;
+        Osbourne et al. 2016), ce qui peut considérablement affaiblir l’identité
+        politisée des individus. Les autorités peuvent également tenter
+        d’infiltrer les mouvements (Dahbi 2014), suscitant la méfiance parmi
+        leurs membres et entamant leur unité et leur solidarité. Il peut
+        s’ensuivre un affaiblissement de l’identification politisée et du
+        pouvoir d’agir (Saab et al. 2024), ainsi qu’une crainte accrue d’être
+        pris pour cible par les autorités (Saab et al. 2024).
+      </p>
+      <p>
+        La répression peut en outre entraîner une fragmentation des mouvements
+        en raison de désaccords sur les moyens ou les stratégies à adopter pour
+        contester les pouvoirs répressifs. Cette fragmentation ne compromet
+        toutefois pas nécessairement leur succès. De fait, les recherches sur
+        l’hypothèse du flanc radical (par exemple, Simpson et al. 2022), qui
+        portent sur les conditions dans lesquelles les factions radicales d’un
+        mouvement ont un effet positif ou négatif sur le succès du mouvement
+        dans son ensemble, suggèrent que la présence d’une faction plus radicale
+        peut aider la faction modérée à obtenir du soutien ou à faire mieux
+        accepter ses revendications auprès des observateurs et de la partie
+        adverse (Shuman et al. 2024).
+      </p>
+      <p>
+        Les élites peuvent néanmoins jouer sur les identités, autrement dit
+        manipuler stratégiquement la distance sociale entre groupes à des fins
+        politiques. Elles dressent un groupe contre un autre en stigmatisant ou
+        en valorisant des catégories de personnes suivant des lignes de partage
+        fondées sur la race, l’ethnicité, l’origine nationale, la religion, le
+        genre, la classe, l’orientation sexuelle ou d’autres marqueurs sociaux
+        saillants, de manière à infléchir la politisation des identités (Bleich
+        et Morgan 2019&nbsp;; Saab et al. 2024). Les élites recourent à cette
+        instrumentalisation des identités pour susciter ou freiner la
+        mobilisation collective (Haslam et Reicher 2012), pour récupérer,
+        affaiblir ou domestiquer des mouvements (par exemple, Sika 2019), ou
+        encore pour les intimider ou les éliminer purement et simplement (par
+        exemple, Albarracin et al. 2023). Elles y sont poussées par la
+        perspective d’un gain politique, par leur intérêt propre, par les
+        pressions qu’elles subissent pour donner satisfaction à leurs bases
+        politiques et par la volonté de préserver les structures de pouvoir (par
+        exemple, Fearon et Laitin 2000&nbsp;; S. M. Moss 2019). Ainsi, les
+        élites soudanaises ont mis à profit leur mainmise sur les médias pour
+        façonner les discours populaire et politique suivant une stratégie
+        consistant à diviser pour régner (par exemple, en accordant des
+        privilèges aux communautés de l’endogroupe, comme les musulmans arabes,
+        et en suscitant chez les autres un sentiment de privation relative),
+        afin de conserver le pouvoir, alimentant ainsi les luttes intestines et
+        démobilisant l’opposition à l’État (S. M. Moss 2019). De même, aux
+        Pays-Bas, des responsables politiques d’extrême droite ont joué sur les
+        identités pour promouvoir des politiques d’immigration restrictives et
+        démobiliser les soutiens aux migrants engagés dans l’action collective,
+        en tenant des propos hostiles aux musulmans issus de l’immigration,
+        propos qu’ils justifiaient en présentant les groupes d’immigrés
+        musulmans comme une menace pour la communauté LGBTQ. Ils plaçaient ainsi
+        devant un dilemme les militants de gauche qui défendaient
+        traditionnellement les droits tant des personnes LGBTQ que des minorités
+        musulmanes, désamorçant une éventuelle mobilisation contre la xénophobie
+        et l’extrême droite tout en élargissant leur propre base politique en
+        ralliant à leur cause des citoyens de gauche et des citoyens queer
+        (Bleich et Morgan 2019). L’Afrique du Sud sous l’apartheid offre un
+        autre exemple de la manière dont les autorités divisent pour régner afin
+        d’affaiblir l’identification aux groupes défavorisés et, par là, de
+        miner les actions de solidarité. Le gouvernement de l’apartheid a créé
+        un «&nbsp;statut intermédiaire&nbsp;» pour les personnes classées comme
+        «&nbsp;Coloured&nbsp;» et certaines minorités ethniques, les Noirs
+        occupant le bas de la hiérarchie et les Blancs le sommet. Ce
+        «&nbsp;statut intermédiaire&nbsp;» conférait des privilèges (notamment
+        un meilleur accès à l’éducation et au logement), tout en maintenant les
+        deux groupes sous le coup de lois discriminatoires. Cette division a
+        entravé la formation d’un mouvement unifié contre le gouvernement de
+        l’apartheid (Caricati 2018&nbsp;; Dixon et al. 2015).
+      </p>
+      <p>
+        Que la répression stimule ou étouffe l’action collective par le jeu de
+        processus identitaires pourrait donc dépendre du type de répression.
+        D’une part, la répression directe et visible d’un mouvement social (par
+        des violences policières, par exemple) renforce chez les contestataires
+        le sentiment d’appartenance commune, ce qui peut alimenter de nouvelles
+        actions collectives. D’autre part, la répression plus douce, qui
+        s’exerce davantage à distance lorsque les autorités jouent sur les
+        identités, peut affaiblir l’identification à un mouvement social et, de
+        ce fait, compliquer la mobilisation. Toutefois, le succès de cette
+        démobilisation par la répression identitaire varie vraisemblablement
+        aussi selon l’histoire du mouvement social, notamment selon le degré de
+        cohésion du mouvement, sa capacité à résister aux discours qui sèment la
+        division et la proximité idéologique de ses membres (leur accord sur la
+        manière de répondre à la répression, par exemple).
+      </p>
+      <h4 id="s3.1.1.5">3.1.1.5 L’obligation morale</h4>
+      <p>
+        Dans les travaux sur l’action collective, l’obligation morale renvoie au
+        sentiment qu’il est de son devoir et de sa responsabilité d’agir
+        (Stürmer et al. 2003&nbsp;; Vilas et Sabucedo 2012). Comparée aux autres
+        construits, l’obligation morale a peu retenu l’attention des chercheurs
+        qui tentent d’élucider empiriquement la relation entre répression et
+        action collective. Comme nous considérons toutefois l’obligation morale
+        comme un facteur décisif de la motivation à s’engager dans une action
+        qui fait l’objet de répression, nous résumons brièvement le peu que nous
+        en savons. Les rares recherches disponibles confirment le rôle important
+        de l’obligation morale dans la mobilisation contestataire en contexte
+        fortement répressif. Elles mettent systématiquement en évidence une
+        relation positive entre la répression perçue et le sentiment d’être tenu
+        d’agir (Ayanian et al. 2021), l’obligation morale (Uysal et al. 2022) ou
+        le sentiment de responsabilité (Stapnes et al. 2020) incitant les
+        individus à participer à l’action collective dans des conditions
+        risquées. En outre, dans plusieurs études par questionnaire menées dans
+        des contextes répressifs différents, la probabilité perçue de subir la
+        répression prédisait indirectement un renforcement de l’obligation
+        morale, par l’intermédiaire d’une identification politisée plus forte,
+        d’une indignation accrue et d’un sentiment d’efficacité participative
+        plus élevé. À son tour, l’obligation morale prédisait positivement
+        l’action collective (Ayanian et al. 2021).
+      </p>
+      <h4 id="s3.1.2">3.1.2 Les différences individuelles</h4>
+      <p>
+        Au-delà de ces processus psychosociaux qu’intègrent les modèles de
+        l’action collective couramment étudiés, les expériences de vie, les
+        traits de personnalité et la positionnalité individuelle façonnent eux
+        aussi l’engagement dans l’action collective et sont à leur tour affectés
+        par la répression, comme nous le verrons dans ce qui suit.
+      </p>
+      <h4 id="s3.1.2.1">3.1.2.1 Les expériences de vie</h4>
+      <p>
+        Les expériences passées de la répression, qu’elles soient directes ou
+        vécues par procuration (avoir été la cible de violences policières ou en
+        avoir été témoin lorsqu’elles s’exerçaient contre d’autres membres de
+        l’endogroupe, par exemple), sont des expériences de vie marquantes qui
+        peuvent infléchir les effets d’une répression ultérieure sur l’action
+        collective (par exemple, Al-Anani 2019&nbsp;; Reinka et Leach
+        2018&nbsp;; Thalhammer 2001). Ainsi, des entretiens avec des cadres de
+        longue date des Frères musulmans ont révélé comment les tactiques
+        extrêmement répressives employées à l’époque des entretiens (les
+        massacres, par exemple) avaient conduit certains d’entre eux à
+        privilégier des formes d’action collective moins axées sur la
+        confrontation. Or, ces mêmes tactiques extrêmement répressives ont amené
+        les membres plus jeunes à opter pour des formes d’action collective
+        privilégiant la confrontation (actes révolutionnaires et violents, refus
+        du compromis et défi lancé aux autorités, par exemple&nbsp;; Al-Anani
+        2019). Ces résultats invitent à tenir compte d’autres identités qui, à
+        leur intersection, modèrent les effets de ces expériences de vie en
+        suscitant des processus psychologiques différents. Chez les dirigeants
+        de longue date, par exemple, la répression ravivait le souvenir de
+        décennies de répression brutale, auquel se mêlaient des «&nbsp;récits de
+        patience, d’endurance, de victimisation et de vengeance divine&nbsp;»
+        (p. 1337). Chez les membres plus jeunes, en revanche, ces souvenirs et
+        ces récits étaient absents et la répression évoquait des traumatismes
+        personnels et des sentiments d’indignation et de haine.
+      </p>
+      <p>
+        Les recherches soulignent généralement l’importance des réseaux de
+        relations sociales dans l’acquisition de connaissances politiques par
+        les individus (socialisation politique&nbsp;; Almond et Verba
+        1965&nbsp;; Klandermans et al. 2008) et dans la diffusion d’informations
+        utiles à la mobilisation d’une opposition collective (par exemple,
+        Andrews et Biggs 2006). La répression peut décourager la mobilisation
+        par ses effets sur ces réseaux, la répression structurelle compromettant
+        la capacité des individus à nouer ou à entretenir des liens au sein de
+        réseaux d’opposition (Davenport 2005&nbsp;; Young 2019). La fermeture
+        des opportunités politiques (Kitshelt 1986), les restrictions imposées à
+        la liberté d’association et de réunion, de même que la mise sous
+        contrôle sécuritaire des espaces publics et la surveillance de la vie
+        quotidienne des citoyens (Aston 2017), ont toutes pour vocation de
+        limiter les ressources dont disposent les groupes dissidents.
+      </p>
+      <p>
+        Cela dit, au niveau individuel, l’insertion dans des réseaux sociaux
+        semble parfois faire échec à l’effet dissuasif de la répression sur la
+        mobilisation. De fait, les personnes dont la famille a, par le passé,
+        pris part à des mouvements de résistance réprimés sont plus susceptibles
+        de participer à l’action collective en contexte répressif (Cornejo et
+        al. 2021&nbsp;; Lawrence 2016). De même, appartenir à un réseau de
+        proches (amis, famille, par exemple) qui militent ou sont politiquement
+        actifs accroît la probabilité de participer à l’action collective malgré
+        une répression sévère (Lawrence 2016). Ainsi, une étude par analyse de
+        contenu a comparé des survivants juifs de la Shoah qui avaient pris part
+        à la résistance collective (groupes de partisans, réseaux clandestins
+        des ghettos, par exemple) à d’autres qui avaient eu recours à des
+        tactiques de résistance individuelle (comme se cacher ou se faire passer
+        pour non-juif). Il en ressortait que les personnes qui avaient rejoint
+        la résistance collective étaient plus susceptibles d’être issues de
+        familles politiquement actives et de gauche, outre qu’elles comptaient
+        parmi leurs amis ou leurs proches des personnes engagées dans la
+        résistance collective pendant la Shoah (Vollhardt et Bilewicz 2024). Ces
+        effets de socialisation pourraient tenir à l’exposition, au sein de la
+        famille et des réseaux de relations sociales, à des récits (Cornejo et
+        al. 2021) et à des informations sur la répression et la résistance, qui
+        aiguisent la conscience critique des injustices et pourraient rendre les
+        individus plus enclins à les combattre malgré la répression (Lawrence
+        2016), ainsi qu’au contact avec des personnes qui incarnent des modèles
+        de résistance (Vollhardt et Bilewicz 2024).
+      </p>
+      <h4 id="s3.1.2.2">
+        3.1.2.2 Les traits de personnalité et les différences individuelles
+      </h4>
+      <p>
+        Parmi les autres influences qui s’exercent au niveau individuel, les
+        travaux font ressortir des variables de personnalité qui aident à
+        comprendre pourquoi les individus réagissent différemment à la
+        répression. Une étude longitudinale menée à Hong Kong a ainsi montré
+        qu’une tolérance au risque et une prosocialité plus élevées prédisaient
+        une plus grande probabilité de participer à des manifestations malgré la
+        répression (Cantoni et al. 2019). À l’inverse, des comparaisons entre
+        pays montrent que la répression au niveau macrosocial peut entamer le
+        sentiment général d’efficacité personnelle des individus, c’est-à-dire
+        la mesure dans laquelle ils pensent avoir, de manière générale, prise
+        sur leur environnement (Sherrill et Vogler 1982). Il peut en résulter
+        une apathie politique et un fatalisme (Abdelgawad et Magued 2022) qui, à
+        leur tour, étouffent la contestation (par exemple, Corcoran et al.
+        2011).
+      </p>
+      <h4 id="s3.1.2.3">3.1.2.3 Les positionnalités individuelles</h4>
+      <p>
+        Même si, en contexte répressif, tout le monde est davantage exposé aux
+        risques, il existe au sein d’un même groupe des disparités de pouvoir et
+        de vulnérabilité face à ces risques, qui tiennent aux différences entre
+        les positions sociales à l’intersection desquelles chacun se situe (par
+        exemple, Briggs et al. 2009). Ainsi, des entretiens menés auprès de
+        Chiliens de la classe moyenne, initialement simples témoins de la
+        répression exercée par le régime de Pinochet, ont révélé à quel point
+        les privilèges liés à la classe et à l’âge faisaient vivre aux Chiliens
+        de l’époque des réalités différentes, et combien le dialogue avec des
+        proches moins privilégiés, directement victimes de la répression, et
+        l’empathie développée à leur égard avaient été déterminants dans la
+        prise de conscience et la politisation des Chiliens privilégiés (Diaz
+        2020). Les positionnalités individuelles peuvent donc favoriser l’action
+        collective dans la mesure où elles influent sur la probabilité de subir
+        l’oppression et la répression.
+      </p>
+      <p>
+        En somme, les travaux montrent que l’effet mobilisateur ou dissuasif de
+        la répression dépend en grande partie de la conjugaison de deux
+        conditions, à savoir que les ressorts psychosociaux de l’action
+        collective (les griefs, les croyances d’efficacité, les émotions qui
+        renforcent le pouvoir d’agir, par exemple) soient puissants et que les
+        freins à l’action collective (la peur, les croyances justifiant le
+        système, par exemple) soient faibles. C’est cette combinaison que Saab
+        et al. (2024) nomment le capital psychosocial de l’action collective. La
+        répression a moins de chances d’atteindre son but si les efforts
+        déployés pour la contrecarrer permettent (a) de reconstituer les
+        ressorts de l’action collective lorsque la répression les menace ou les
+        érode et (b) d’affaiblir les freins à l’action collective qu’active la
+        répression (Saab et al. 2024). D’autres différences individuelles, parmi
+        lesquelles les expériences de vie, les traits de personnalité et la
+        positionnalité individuelle, peuvent en outre aider à préciser pourquoi
+        les individus réagissent différemment à des conditions répressives
+        identiques.
+      </p>
+      <h3 id="s3.2">
+        3.2 Effets de la répression sur les antécédents de l’action collective
+        au niveau du groupe
+      </h3>
+      <p>
+        Au niveau du groupe, la répression touche deux caractéristiques
+        déterminantes de l’environnement immédiat des individus et de leurs
+        interactions quotidiennes, qui favorisent ou freinent la mobilisation
+        collective, à savoir la cohésion sociale et les normes sociales.
+      </p>
+      <h4 id="s3.2.1">3.2.1 La cohésion sociale et les normes sociales</h4>
+      <p>
+        La cohésion est le «&nbsp;ciment&nbsp;» qui lie entre eux les membres
+        d’une communauté (Dekker et Bolt 2005). Elle recouvre les réseaux de
+        relations et les interactions entre membres du groupe ou de la
+        communauté, ainsi que des appréciations d’ordre psychologique telles que
+        la confiance et le sentiment d’appartenance (voir Penić et al. 2024). La
+        cohésion sociale permet de prédire l’engagement politique au sens large
+        (Putnam 2007) et l’action collective (El Kurd 2022). Pour le dire
+        simplement, plus les liens communautaires sont étroits, plus il est
+        possible de soutenir une action collective d’opposition de grande
+        ampleur. Les normes communautaires constituent l’un des mécanismes par
+        lesquels la cohésion de la communauté influe sur l’action collective en
+        contexte répressif (Penić et al. 2024).
+      </p>
+      <p>
+        Les normes sociales ont été conceptualisées comme des «&nbsp;cadres
+        sociaux de référence&nbsp;» (Sherif 1937). Elles indiquent ce qui est
+        perçu comme courant ou souhaitable au sein d’un groupe ou d’une
+        communauté donnés (Chung et Rimal 2016). Les normes apportent à
+        l’explication des conduites une contribution qui leur est propre,
+        au-delà de celle des attitudes individuelles (Ajzen 2012), et
+        constituent donc une pièce essentielle, quoique peu étudiée, du puzzle
+        de l’action collective (Baumert et Schmitt 2016&nbsp;; Cohen et Valencia
+        2008&nbsp;; Prentice et Paluck 2020). Pour expliquer l’action collective
+        en contexte répressif, on s’intéressera tout particulièrement aux normes
+        de solidarité (c’est-à-dire les «&nbsp;attentes de solidarité et de
+        soutien de la part des membres de l’endogroupe&nbsp;»&nbsp;; Penić et
+        al. 2024, p. 8), aux normes de soutien à la participation à l’action
+        collective qui ont cours parmi les proches, ainsi qu’aux normes
+        (historiques) de résistance qui se transmettent à travers les récits du
+        groupe et peuvent faire partie du contenu de son identité (par exemple,
+        Reicher et al. 2006&nbsp;; Selvanathan et al. 2023).
+      </p>
+      <p>
+        Très peu de travaux se sont demandé si la répression influe, au fil du
+        temps, sur la cohésion sociale et les normes communautaires et, le cas
+        échéant, de quelle manière. D’une part, un processus psychosocial
+        susceptible de rendre compte de l’effet mobilisateur de la répression
+        par l’intermédiaire de processus groupaux tient au fait que la
+        répression peut resserrer les liens communautaires lorsque les individus
+        se sentent unis à d’autres qui risquent de la subir ou qui y font face,
+        et s’appuient sur leurs réseaux pour en supporter les coûts et les
+        répercussions. Ainsi, chez les réfugiés palestiniens, le
+        <em>sumud</em> et le <em>kama muta</em> (le fait d’être ému par l’amour
+        et l’esprit de communauté) intensifient les relations de partage
+        communautaire en réponse à une crise (Rmeileh 2021). Outre les normes de
+        solidarité et de soutien au sein de la communauté, la répression façonne
+        également les normes qui régissent la manière d’interagir avec les
+        autorités répressives et le type d’action collective dans lequel les
+        individus s’engagent. Lorsque les autorités recourent à la répression,
+        les conditions sont souvent réunies pour que s’imposent des normes
+        favorisant des formes d’action collective plus axées sur la
+        confrontation (Saavedra et Drury 2024&nbsp;; Uysal et al. 2024). En
+        outre, la répression pourrait avoir moins de chances de démobiliser
+        lorsqu’il existe des structures de solidarité. Ainsi, selon Saab et al.
+        (2024), l’aide juridique apportée par des militants aux manifestants
+        arrêtés lors du soulèvement libanais de 2019, de même que les
+        manifestations en faveur de la libération des manifestants détenus,
+        pourraient avoir contribué à maintenir la mobilisation face à la
+        répression, ces structures de solidarité ayant réduit les risques que
+        les participants associaient au fait de manifester.
+      </p>
+      <p>
+        D’autre part, la répression peut entraîner une démobilisation collective
+        par le jeu de processus groupaux qui érodent la confiance entre les
+        membres de la communauté (soupçons quant à la présence d’agents
+        infiltrés ou de provocateurs, par exemple), affaiblissent les normes de
+        solidarité et de résistance (par exemple, du fait d’une polarisation
+        autour du recours à différentes tactiques de résistance) et rendent
+        ainsi plus difficile pour les groupes l’organisation d’actions
+        collectives (voir Penić et al. 2024). Ainsi, dans une étude portant sur
+        la répression étatique qu’impose l’occupation militaire israélienne en
+        Cisjordanie, en Palestine, Penić et al. (2024) ont opérationnalisé la
+        répression structurelle à partir de la proximité géographique de signes
+        matériels visibles de l’occupation israélienne (les postes de contrôle,
+        par exemple). Ils ont constaté qu’une plus grande proximité avec la
+        répression structurelle était associée à une moindre cohésion
+        communautaire, à des normes de solidarité moins fortes au sein de la
+        communauté, ainsi qu’à une probabilité plus faible de s’engager dans la
+        résistance (Penić et al. 2024). Dans l’ensemble, ces travaux soulignent
+        la capacité de la répression structurelle à miner la cohésion sociale et
+        les normes groupales perçues qui, en d’autres circonstances,
+        favoriseraient la mobilisation collective (voir également Völker et Flap
+        2001). En bref, au niveau du groupe, l’effet en retour ou l’effet
+        dissuasif de la répression dépend avant tout de sa capacité à modifier
+        la cohésion sociale au sein du mouvement et de la communauté. D’un côté,
+        la répression peut entraîner une mobilisation lorsqu’elle favorise la
+        cohésion sociale par le jeu des normes de solidarité et de soutien. De
+        l’autre, elle peut démobiliser en entamant la confiance au sein du
+        mouvement et de la communauté.
+      </p>
+      <h3 id="s3.3">
+        3.3 Effets de la répression sur les antécédents structurels de l’action
+        collective
+      </h3>
+      <p>
+        Que la répression modifie les antécédents structurels de l’action
+        collective (par exemple, en transformant les structures des opportunités
+        politiques) peut sembler aller de soi, puisque c’est souvent ainsi que
+        l’on définit la répression (par exemple, Davenport 2007). La psychologie
+        précise toutefois peu comment elle opère, dans quelles conditions et
+        avec quels effets sur la disposition des individus à s’engager dans
+        l’action collective. Cette lacune limite notre capacité à expliquer les
+        différences que l’on observe d’un contexte à l’autre dans la psychologie
+        de l’action collective. Ces questions ont pourtant fait l’objet de
+        nombreux travaux en science politique et en sociologie des mouvements
+        sociaux (par exemple, Tarrow 2011). Si l’intégration de ces résultats
+        aux modèles psychologiques existants dépasse le cadre de cet article,
+        nous esquissons néanmoins à grands traits les principales manières dont
+        les agents de la répression peuvent façonner le contexte structurel et
+        dont leurs efforts façonnent à leur tour l’action collective, et nous
+        proposons quelques réflexions sur les articulations possibles avec les
+        niveaux d’analyse groupal et individuel.
+      </p>
+      <p>
+        Bou Zeineddine et Leach (2022) se sont appuyés sur les travaux consacrés
+        aux systèmes socioécologiques et aux normes pour théoriser les
+        contraintes qui pèsent sur l’action collective à de multiples niveaux et
+        qui tiennent, par exemple, à la nature et à l’ampleur du changement
+        social en cours, aux caractéristiques normatives et juridiques d’une
+        société et à la répartition du pouvoir en son sein. Pour réprimer leurs
+        opposants, les autorités peuvent aussi bien tirer parti de ces
+        caractéristiques structurelles au gré des circonstances que les façonner
+        délibérément.
+      </p>
+      <p>
+        Trois exemples permettent d’illustrer comment la répression structurelle
+        peut démobiliser en agissant sur d’autres facteurs d’ordre structurel.
+        Dans leurs études de cas sur l’Inde et le Pakistan, Bajpai et Kureshi
+        (2022) mettent en évidence des manifestations d’«&nbsp;autoritarisme
+        démocratique&nbsp;». Plus précisément, ils constatent que divers acteurs
+        (pouvoirs exécutif, législatif et judiciaire, organisations non
+        étatiques, par exemple) amorcent et mettent en œuvre une captation
+        institutionnelle et idéelle (processus par lequel des institutions et
+        des idéologies initialement destinées à servir l’intérêt général sont
+        exploitées à des fins privées ou partisanes). Ils montrent que cette
+        captation s’opère au moyen de cadres et de mécanismes démocratiques,
+        restreignant de manière dissimulée et subversive les libertés civiles et
+        les possibilités d’opposition politique. Ainsi, au Pakistan, l’armée est
+        intervenue dans la vie politique civile et a remodelé les normes
+        juridiques et institutionnelles (notamment en imposant la loi martiale
+        et en suspendant les constitutions et les institutions démocratiques)
+        afin de préserver son pouvoir. Elle a justifié ces interventions en les
+        présentant comme nécessaires à la sécurité nationale. Par de tels
+        «&nbsp;mythes légitimateurs&nbsp;», les élites peuvent réduire à la fois
+        la marge de manœuvre que la législation laisse à l’opposition et les
+        possibilités d’émergence d’une conscience critique dans l’ensemble de la
+        population, en s’appuyant sur le «&nbsp;consentement démocratique&nbsp;»
+        pour restreindre la participation politique (voir également Liu et
+        Sibley 2009&nbsp;; Reicher et Hopkins 2001).
+      </p>
+      <p>
+        Nous devons également examiner comment la répression dans un pays
+        modifie les relations internationales et influe sur le degré de
+        répression et le perfectionnement des méthodes répressives dans d’autres
+        pays. Olar (2019), par exemple, met en évidence une diffusion de la
+        répression d’un régime répressif à l’autre. Les États répressifs se
+        tournent vers leurs homologues dont les institutions et l’expérience
+        sont comparables aux leurs pour améliorer et affiner leurs techniques de
+        répression, mais aussi pour ajuster la sévérité de leurs mesures
+        répressives de manière à se rapprocher de celle des autres États. Cela
+        laisse entrevoir un ensemble de normes mondiales qui conditionnent les
+        modalités et l’intensité de la répression exercée par les États, par le
+        jeu de l’imitation de modèles et de l’apprentissage social au niveau des
+        groupes (d’élites).
+      </p>
+      <p>
+        La répression peut en outre façonner et mettre à profit des conditions
+        contextuelles qui débordent les sphères politique et sécuritaire. Ainsi,
+        la campagne de «&nbsp;terreur par la faim&nbsp;» de Staline a touché les
+        conditions économiques et matérielles par le biais d’une politique
+        agricole dirigée contre les Ukrainiens, destinée à les exterminer par la
+        famine (notamment en saisissant les céréales, en imposant des blocus et
+        en empêchant l’aide alimentaire de parvenir à la population) et à
+        soumettre les survivants en les plaçant dans une situation de dépendance
+        pour leur subsistance (Rozenas et Zhukov 2019), ôtant ainsi à
+        l’opposition toute possibilité de mobiliser la contestation.
+      </p>
+      <p>
+        En somme, de nombreux exemples illustrent la manière dont la répression
+        peut s’exercer par l’intermédiaire d’individus et de groupes qui
+        façonnent, au niveau structurel, les conditions internationales,
+        écologiques, culturelles, politiques, économiques et sociales, et dont
+        ces conditions, à leur tour, façonnent l’action collective ou en
+        modifient les antécédents aux niveaux groupal et individuel. L’absence
+        de ces dynamiques dans les modèles psychosociaux actuels constitue une
+        faiblesse majeure à laquelle il convient de remédier.
+      </p>
+      <h2 id="s4">4 Synthèse</h2>
+      <p>
+        Une conclusion se dégage nettement de la présente revue. Que la
+        répression étouffe l’action collective ou lui donne un nouvel élan
+        dépend de multiples facteurs aux niveaux individuel, groupal et
+        structurel, ainsi que de leurs interactions. Notre revue fait ressortir
+        au moins trois ensembles de facteurs susceptibles de faire pencher la
+        balance dans un sens (effet démobilisateur) ou dans l’autre (effet en
+        retour mobilisateur de la répression)&nbsp;: (1) les caractéristiques de
+        la répression, (2) celles du mouvement social et des militants en tant
+        qu’individus et (3) les conditions historiques et sociopolitiques plus
+        larges propres au contexte considéré. Nous examinons ces trois ensembles
+        dans les sections qui suivent.
+      </p>
+      <h3 id="s4.1">
+        4.1 Les caractéristiques de la répression&nbsp;: le gant de velours ou
+        la poigne de fer
+      </h3>
+      <p>
+        Si nous avons distingué dans cette revue la répression qui s’exerce à
+        trois niveaux d’analyse (structurel, groupal, individuel), d’autres
+        dimensions permettent également de la caractériser (voir Earl et al.
+        2022). La répression peut, par exemple, s’exercer davantage à distance,
+        être plus préventive et plus subtile. Elle peut alors prendre la forme
+        d’une fermeture progressive ou dissimulée des structures des
+        opportunités politiques (Tarrow 1996), de l’instauration d’obstacles
+        systématiques à l’émergence de réseaux contestataires (Davenport
+        2007&nbsp;; Opp 2009), d’une récupération rhétorique par les élites
+        (lorsqu’elles reprennent à leur compte le langage ou les idées d’un
+        mouvement sans véritablement y croire ni les soutenir, par
+        exemple&nbsp;; Haugaard 2010&nbsp;; Rucht 1990&nbsp;; Snow et Benford
+        1988) ou encore d’une instrumentalisation des identités (Gurr
+        1993&nbsp;; Posner 2005). Ces formes de répression ont souvent un effet
+        démobilisateur, car ces tactiques peuvent atténuer les griefs perçus et
+        renforcer les idéologies qui justifient le système. À l’inverse, la
+        répression peut s’exercer de plus près, être plus réactive et plus
+        visible, entraînant des risques ou des coûts liés à la contestation,
+        qu’ils soient d’ordre juridique (arrestations et détentions, par
+        exemple), financier (amendes ou préjudices professionnels, par exemple)
+        ou physique (blessures ou mort, par exemple&nbsp;; voir Ayanian et al.
+        2021). Fait intéressant, en raison de la visibilité des risques et des
+        coûts qu’elles entraînent et qui peuvent être réinterprétés comme autant
+        de griefs, ces formes de répression ont plus souvent été associées à une
+        plus grande disposition à s’engager dans des actions collectives à haut
+        risque (voir Ayanian et al. 2021).
+      </p>
+      <h3 id="s4.2">
+        4.2 Les caractéristiques des mouvements sociaux&nbsp;: unité et
+        consensus ou fragmentation et dissensions
+      </h3>
+      <p>
+        Notre revue fait également ressortir plusieurs facteurs propres aux
+        mouvements sociaux qui pourraient influer sur l’effet mobilisateur ou
+        démobilisateur de la répression. Ainsi, les mouvements sociaux dotés
+        d’une identité forte et résiliente (Castells 2012&nbsp;; Nepstad
+        2011&nbsp;; Polletta et Jasper 2001), d’une forte cohésion sociale et de
+        solides normes de solidarité (Gamson 1992&nbsp;; Snow et Soule 2010),
+        dont les membres sont étroitement liés (Goodwin 2001), de même que les
+        mouvements caractérisés par une grande proximité idéologique (qui peut
+        se traduire par un accord sur la manière de répondre à la répression
+        étatique ou par l’adhésion à une ligne de parti ferme), pourraient être
+        mieux à même de riposter à la répression par un surcroît de
+        mobilisation. À l’inverse, les mouvements sociaux dont l’identité est
+        plus fragile, qui sont plus sujets à la méfiance et aux divisions
+        internes et dont les membres présentent d’importantes divergences
+        idéologiques pourraient être plus susceptibles de subir l’effet
+        démobilisateur de la répression. Précisons toutefois que notre liste
+        n’est pas exhaustive et ne fournit que quelques exemples. Ainsi, les
+        valeurs et les normes d’un mouvement, y compris celles d’ordre
+        religieux, ou encore la foi en la cause qu’il défend, peuvent façonner
+        l’importance accordée aux risques et aux coûts de la répression ou le
+        sens qui leur est donné (C. Smith 1991). Dans le contexte de l’Intifada
+        palestinienne, par exemple, le cadrage religieux et nationaliste a
+        façonné la manière dont les individus percevaient la répression
+        israélienne et les a aidés à endurer la violence et à poursuivre leur
+        résistance (Hammami 1999, 2005).
+      </p>
+      <h3 id="s4.3">
+        4.3 Les caractéristiques du contexte sociopolitique&nbsp;: histoire et
+        organisation des mouvements et des modes de gouvernance
+      </h3>
+      <p>
+        D’après notre revue, parmi les principaux facteurs contextuels
+        susceptibles de déterminer si la répression freine ou alimente la
+        contestation figurent l’histoire du fonctionnement démocratique du pays,
+        celle de la contestation et les réseaux contestataires existants (voir
+        Adra et Li 2024). Cela suggère que l’action collective revêt un
+        caractère cumulatif. Bien que la recherche tende à se concentrer sur un
+        seul mouvement social, voire sur une manifestation en particulier, la
+        contestation est facilitée par les résistances antérieures et, à
+        l’inverse, entravée par de longues périodes de silence et de déférence
+        envers les autorités (voir également Saab et al. 2024).
+      </p>
+      <aside class="note-bas" id="note">
+        <p>
+          <sup>1</sup> Il y aurait beaucoup à dire sur les insuffisances des
+          indices «&nbsp;objectifs&nbsp;» qui classent les pays en pays
+          répressifs et non répressifs (ou même les situent sur un continuum de
+          répression), tant sur le plan de leurs faiblesses conceptuelles que
+          sur celui de leur instrumentalisation, passée et présente, au service
+          des pouvoirs (internationaux) en place. Bien que cette question
+          dépasse le cadre de la présente revue, les chercheurs portent depuis
+          longtemps un regard critique sur les limites de ces indices, voire sur
+          les dommages qu’ils causent (voir, par exemple, Herman et Chomsky
+          1988).
+        </p>
+      </aside>
+      <footer class="fin">
+        <p>
+          Arin H. Ayanian et al. (2025). Collective Action Under Repressive
+          Conditions: Integration of Individual, Group, and Structural Level
+          Research, Recommendations, and Reflections.
+          <em>Social Issues and Policy Review</em>, 19, e70000.
+        </p>
+        <p>
+          © 2025 Les auteurs. Article publié sous licence Creative Commons
+          Attribution. Traduction française partielle. La figure 1, citée en
+          section 2.2, et la bibliographie figurent dans l’article original.
+        </p>
+      </footer>
+    </div>
+    <script>
+      document
+        .querySelector(".fullscreen-button")
+        .addEventListener("click", function () {
+          if (!document.fullscreenElement) {
+            document.documentElement.requestFullscreen?.();
+          } else {
+            document.exitFullscreen?.();
+          }
+        });
+      document.addEventListener("fullscreenchange", function () {
+        var button = document.querySelector(".fullscreen-button");
+        button.textContent = document.fullscreenElement ? "×" : "⛶";
+        button.setAttribute(
+          "aria-label",
+          document.fullscreenElement
+            ? "Quitter le plein écran"
+            : "Afficher en plein écran",
+        );
+      });
+    </script>
+  </body>
+</html>

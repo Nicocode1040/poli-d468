@@ -1,0 +1,1629 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tourner la focale dans l'étude de la précarité</title>
+    <style>
+      :root {
+        --texte: #1a1a1a;
+        --doux: #4a4a4a;
+        --accent: #7a1f1f;
+        --filet: #d8d2c8;
+        --fond: #fbfaf7;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 2.5rem 1.25rem 5rem;
+        background: var(--fond);
+        color: var(--texte);
+        font-family:
+          "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua",
+          Georgia, serif;
+        font-size: 18px;
+        line-height: 1.65;
+      }
+      .page {
+        max-width: 820px;
+        margin: 0 auto;
+      }
+      header.article {
+        border-bottom: 3px double var(--filet);
+        padding-bottom: 1.75rem;
+        margin-bottom: 2rem;
+      }
+      .revue {
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        font-size: 0.72rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--doux);
+        margin-bottom: 1.25rem;
+      }
+      h1 {
+        font-size: 1.85rem;
+        line-height: 1.28;
+        font-weight: 600;
+        margin: 0 0 1.25rem;
+        color: #111;
+      }
+      h2 {
+        font-size: 1.28rem;
+        margin: 2.75rem 0 0.9rem;
+        padding-bottom: 0.35rem;
+        border-bottom: 1px solid var(--filet);
+        font-weight: 600;
+        color: #111;
+      }
+      h3 {
+        font-size: 1.06rem;
+        margin: 2rem 0 0.7rem;
+        font-weight: 600;
+        font-style: italic;
+        color: #222;
+      }
+      h4 {
+        font-size: 0.98rem;
+        margin: 1.6rem 0 0.5rem;
+        font-weight: 600;
+        color: #222;
+      }
+      p {
+        margin: 0 0 1.05rem;
+        text-align: justify;
+        hyphens: auto;
+      }
+      .auteurs {
+        font-size: 1.02rem;
+        margin-bottom: 0.6rem;
+      }
+      .auteurs span {
+        white-space: nowrap;
+      }
+      .affiliations {
+        font-size: 0.86rem;
+        color: var(--doux);
+        line-height: 1.55;
+        margin-bottom: 1rem;
+      }
+      .affiliations div {
+        margin-bottom: 0.15rem;
+      }
+      .correspondance {
+        font-size: 0.86rem;
+        color: var(--doux);
+        border-left: 3px solid var(--filet);
+        padding-left: 0.9rem;
+        margin-top: 1rem;
+      }
+      .correspondance strong {
+        color: var(--texte);
+      }
+      .resume {
+        background: #fff;
+        border: 1px solid var(--filet);
+        border-radius: 6px;
+        padding: 1.5rem 1.6rem;
+        margin: 2rem 0;
+      }
+      .resume h2 {
+        margin-top: 0;
+        border-bottom: none;
+        font-size: 1.02rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        font-weight: 700;
+      }
+      .motscles {
+        font-size: 0.9rem;
+        margin-top: 1.1rem;
+        padding-top: 0.9rem;
+        border-top: 1px solid var(--filet);
+      }
+      .motscles strong {
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        font-size: 0.74rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+      blockquote {
+        margin: 1.4rem 0;
+        padding: 0.9rem 1.3rem;
+        border-left: 4px solid var(--accent);
+        background: #fff;
+        font-size: 0.95rem;
+        color: #333;
+      }
+      blockquote p {
+        margin-bottom: 0.6rem;
+      }
+      blockquote p:last-child {
+        margin-bottom: 0;
+      }
+      .note-bas {
+        font-size: 0.84rem;
+        color: var(--doux);
+        border-top: 1px solid var(--filet);
+        margin-top: 2rem;
+        padding-top: 0.8rem;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.86rem;
+        margin: 1.5rem 0;
+        background: #fff;
+      }
+      caption {
+        caption-side: top;
+        text-align: left;
+        font-size: 0.82rem;
+        font-weight: 600;
+        margin-bottom: 0.6rem;
+        color: #222;
+      }
+      th,
+      td {
+        border: 1px solid var(--filet);
+        padding: 0.55rem 0.65rem;
+        text-align: left;
+        vertical-align: top;
+      }
+      thead th {
+        background: #efeae0;
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        font-size: 0.78rem;
+        letter-spacing: 0.03em;
+      }
+      .table-note {
+        font-size: 0.8rem;
+        color: var(--doux);
+        font-style: italic;
+        margin-top: -0.6rem;
+      }
+      .sigles {
+        font-variant: small-caps;
+      }
+      footer.fin {
+        margin-top: 3rem;
+        border-top: 3px double var(--filet);
+        padding-top: 1.2rem;
+        font-size: 0.86rem;
+        color: var(--doux);
+      }
+      @media (max-width: 600px) {
+        body {
+          font-size: 17px;
+          padding: 1.5rem 1rem 3rem;
+        }
+        h1 {
+          font-size: 1.5rem;
+        }
+      }
+      .page-actions {
+        position: fixed;
+        top: 16px;
+        left: 16px;
+        z-index: 30;
+        display: flex;
+        gap: 8px;
+      }
+      .back-main,
+      .fullscreen-button {
+        min-height: 38px;
+        border: 1px solid rgba(122, 31, 31, 0.14);
+        border-radius: 10px;
+        background: rgba(251, 250, 247, 0.58);
+        color: #7a1f1f;
+        box-shadow: 0 8px 28px rgba(40, 32, 24, 0.08);
+        backdrop-filter: blur(16px) saturate(1.12);
+        font-family: "Helvetica Neue", Arial, sans-serif;
+      }
+      .back-main {
+        border-color: rgba(15, 157, 138, 0.24);
+        color: #0f9d8a;
+      }
+      .back-main {
+        display: inline-flex;
+        align-items: center;
+        padding: 8px 13px;
+        font-size: 11.5px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-decoration: none;
+        transition:
+          transform 180ms ease,
+          background 180ms ease;
+      }
+      .back-main:hover,
+      .back-main:focus-visible,
+      .fullscreen-button:hover,
+      .fullscreen-button:focus-visible {
+        background: rgba(251, 250, 247, 0.88);
+        transform: translateY(-2px);
+        outline: none;
+      }
+      .fullscreen-button {
+        width: 38px;
+        padding: 0;
+        cursor: pointer;
+        font-size: 16px;
+      }
+      @media (max-width: 600px) {
+        .page-actions {
+          top: 12px;
+          left: 12px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page-actions">
+      <a class="back-main" href="./index.html">SYNTHÈSE</a>
+      <button
+        class="fullscreen-button"
+        type="button"
+        aria-label="Afficher en plein écran"
+        title="Plein écran"
+      >
+        ⛶
+      </button>
+    </div>
+    <div class="page">
+      <header class="article">
+        <div class="revue">Article</div>
+
+        <h1>
+          Tourner la focale dans l'étude de la précarité : de l'acquiescement de
+          la psychologie sociale expérimentale au statu quo colonial de
+          peuplement en Palestine historique
+        </h1>
+
+        <div class="auteurs">
+          <span>Nader Hakim<sup>1</sup></span> ·
+          <span>Ghina Abi-Ghannam<sup>2</sup></span> ·
+          <span>Rim Saab<sup>3</sup></span> ·
+          <span>Mai Albzour<sup>4</sup></span> ·
+          <span>Yara Zebian<sup>5</sup></span> ·
+          <span>Glenn Adams<sup>6</sup></span>
+        </div>
+
+        <div class="affiliations">
+          <div>
+            <sup>1</sup>Université Furman, Greenville, Caroline du Sud,
+            États-Unis
+          </div>
+          <div>
+            <sup>2</sup>City University of New York, New York, New York,
+            États-Unis
+          </div>
+          <div><sup>3</sup>Université du Sussex, Brighton, Royaume-Uni</div>
+          <div><sup>4</sup>Université de Birzeit, Birzeit, Palestine</div>
+          <div>
+            <sup>5</sup>Université américaine de Beyrouth, Beyrouth, Liban
+          </div>
+          <div>
+            <sup>6</sup>Université du Kansas, Lawrence, Kansas, États-Unis
+          </div>
+        </div>
+
+        <div class="correspondance">
+          <strong>Correspondance</strong><br />
+          Nader Hakim, 3300 Poinsett Highway, Greenville, SC 29609,
+          États-Unis.<br />
+          Courriel : nhakim@furman.edu
+        </div>
+      </header>
+
+      <section class="resume">
+        <h2>Résumé</h2>
+
+        <p>
+          Cette revue examine la colonialité infusée dans la conduite et la
+          restitution des recherches expérimentales portant sur ce que l'on
+          appelle communément le « conflit israélo-palestinien ». Informée par
+          un cadre colonial de peuplement et par la théorie décoloniale, notre
+          revue a mesuré l'apparition de termes sociopolitiques et analysé de
+          manière critique les mesures de réconciliation. Nous avons constaté
+          que les articles étaient trois fois plus susceptibles de décrire le
+          contexte à travers le cadre du conflit intraitable que par celui de
+          l'occupation. L'asymétrie de pouvoir était souvent reconnue, puis
+          aplatie au moyen, par exemple, de mentions adjacentes de la violence
+          physique israélienne et palestinienne. Deux tiers des variables
+          dépendantes n'étaient pas liées à des revendications matérielles (par
+          exemple, la terre, les colonies ou les réfugiés palestiniens), mais
+          plutôt aux sentiments et aux attitudes des Israéliens juifs et des
+          Palestiniens. Parmi les mesures dépendantes qui prenaient en compte
+          des questions matérielles, elles privilégiaient presque
+          universellement les conditions de la solution à deux États et des
+          compromis sur le droit au retour des réfugiés qui violeraient le droit
+          international. La majorité des études échantillonnaient exclusivement
+          des participants juifs-israéliens, et la majorité des auteurs étaient
+          affiliés à des institutions israéliennes. Nous soutenons que, pour que
+          la psychologie sociale offre des perspectives qui coïncident avec la
+          décolonisation de la Palestine historique, la discipline devra
+          commencer par contextualiser sa recherche dans les conditions
+          matérielles et l'histoire qui stratifient socialement les groupes.
+        </p>
+
+        <div class="motscles">
+          <strong>Mots-clés</strong> : Israël, modernité/colonialité, Palestine
+        </div>
+      </section>
+
+      <p style="font-size: 0.84rem; color: #4a4a4a">
+        Cet article en accès libre est publié selon les termes de la licence
+        Creative Commons Attribution-NonCommercial-NoDerivs, qui permet
+        l'utilisation et la distribution dans tout support, à condition que
+        l'œuvre originale soit correctement citée, que l'utilisation soit non
+        commerciale et qu'aucune modification ni adaptation ne soit réalisée.<br />
+        © 2022 Les auteurs. <em>British Journal of Social Psychology</em> publié
+        par John Wiley &amp; Sons Ltd pour le compte de la British Psychological
+        Society.<br />
+        <em>Br J Soc Psychol.</em> 2023;62(Suppl. 1):21–38.
+        wileyonlinelibrary.com/journal/bjso
+      </p>
+
+      <h2>Introduction</h2>
+
+      <p>
+        Les chercheurs ont défini la précarité comme « la vie sans la promesse
+        de stabilité » (Tsing, 2015, p. 2). Il s'agit d'une insécurité ou d'une
+        désorientation profonde dans laquelle les personnes manquent des
+        ressources matérielles et épistémiques nécessaires à l'autodéfinition, à
+        l'autodirection et à une existence quotidienne cohérente. En même temps,
+        les chercheurs soulignent que la précarité est un produit social, une
+        forme de violence structurelle, « une condition politiquement induite
+        dans laquelle certaines populations souffrent de la défaillance des
+        réseaux de soutien sociaux et économiques et se trouvent exposées de
+        manière différentielle à la blessure, à la violence et à la mort »
+        (Butler, 2009).
+      </p>
+
+      <p>
+        Cet article considère une situation de précarité — la dépossession et le
+        déplacement historiques et toujours en cours du peuple palestinien,
+        résultant du projet colonial de peuplement israélien — qui semblerait
+        constituer un cas exemplaire de précarité, tout à fait propice à
+        l'analyse psychosociale. En effet, il existe un corpus notable de
+        recherches de psychologie sociale sur les relations
+        palestino-israéliennes. Cependant, l'accent de ces recherches n'est
+        généralement pas l'expérience de la précarité (palestinienne) ; la
+        recherche en psychologie sociale dominante — en particulier dans sa
+        forme expérimentale dominante — examine typiquement les relations
+        palestino-israéliennes comme un exemplaire du « conflit intraitable »
+        (par exemple, Bar-Tal et al., 2010 ; Magal et al., 2016).
+      </p>
+
+      <p>
+        La présente recherche examine la manière dont les chercheurs en
+        psychologie sociale construisent la colonisation israélienne et
+        l'occupation de la Palestine dans leurs expériences, et la mesure dans
+        laquelle la recherche qui en résulte obscurcit, nie ou traite comme
+        insignifiante (et naturalise ou légitime par là même) la précarité
+        palestinienne. Nous nous concentrons en particulier sur la littérature
+        expérimentale du domaine, étant donné que la méthode expérimentale est
+        souvent présentée comme un pilier central de la discipline et dépeinte
+        comme l'étalon-or scientifique du champ (Jost &amp; Kruglanski, 2002 ;
+        Reddy &amp; Amer, 2022 ; Wilson, 2002). À ce titre, la littérature
+        expérimentale établit une norme disciplinaire pour les autres recherches
+        en psychologie sociale. Plutôt que de conduire une analyse psychosociale
+        de la précarité dans le contexte de la Palestine, nous inversons le
+        regard analytique pour considérer la mesure dans laquelle la recherche
+        expérimentale de psychologie sociale sur le contexte palestinien
+        contribue à la précarité, par son déni même de la précarité
+        palestinienne.
+      </p>
+
+      <p>
+        Un survol rapide de la littérature psychosociale sur le contexte
+        palestinien suggère que, comme les autres recherches sur les relations
+        intergroupes, la psychologie sociale dominante souhaite présenter ses
+        perspectives empiriques comme contribuant à la paix et à la
+        réconciliation, non à la guerre et au conflit. Mais si nous engagions
+        plus qu'un survol rapide de la littérature et scrutions les définitions
+        implicites de la paix et de la réconciliation, qu'apprendrions-nous sur
+        l'approche normative de l'étude psychosociale du « conflit
+        israélo-palestinien » ? Pour répondre à cette question, nous nous
+        appuyons d'abord sur les études coloniales de peuplement afin
+        d'identifier les contradictions potentielles entre la réalité matérielle
+        historique en Palestine et sa construction commune dans la psychologie
+        sociale expérimentale dominante. Ensuite, nous nous appuyons sur la
+        théorie décoloniale pour cadrer la pertinence d'une contextualisation
+        adéquate. Nous utilisons alors ces cadres pour guider notre analyse
+        critique d'une série d'articles publiés. Pour le dire dans les termes du
+        présent numéro spécial : dans quelle mesure la psychologie sociale
+        expérimentale dominante est-elle à la hauteur de la tâche éthique de
+        s'engager avec la précarité comme condition structurelle politiquement
+        induite en Palestine ?
+      </p>
+
+      <h2>
+        Le passé et le présent coloniaux de peuplement du « conflit
+        israélo-palestinien »
+      </h2>
+
+      <p>
+        Pour situer la précarité palestinienne dans sa réalité matérielle
+        historique, nous suivons un cadre qui définit la violence et la
+        dépossession en Palestine à travers les guerres que les puissances
+        coloniales ont menées contre les Palestiniens depuis le mandat
+        britannique jusqu'à aujourd'hui (voir Khalidi, 2020). Nous prenons les
+        événements historiques (par exemple, les déclarations de guerre, le
+        déplacement forcé, la construction de colonies) comme cadre de référence
+        matériel à l'aune duquel nous caractérisons et comprenons la précarité
+        et la violence que le colonialisme de peuplement inflige continuellement
+        aux Palestiniens. Ce faisant, nous suivons une histoire de violence
+        définie par les conséquences matérielles de l'impérialisme et du
+        colonialisme de peuplement.
+      </p>
+
+      <p>
+        La reconnaissance explicite de ce projet colonial de peuplement est
+        évidente dans les travaux des premiers architectes du projet sioniste
+        eux-mêmes :
+      </p>
+
+      <blockquote>
+        <p>
+          La colonisation sioniste […] ne peut se poursuivre et se développer
+          que sous la protection d'une puissance indépendante de la population
+          native — derrière un mur de fer, que la population native ne peut
+          franchir. […] Toute population native dans le monde résiste aux colons
+          aussi longtemps qu'elle conserve la moindre espérance de pouvoir se
+          débarrasser du danger d'être colonisée. C'est ce que font les Arabes
+          de Palestine, et ce qu'ils persisteront à faire tant qu'il restera une
+          étincelle solitaire d'espoir qu'ils puissent empêcher la
+          transformation de « Palestine » en « Terre d'Israël ».
+        </p>
+        <p style="text-align: right; font-size: 0.88rem">
+          (Jabotinsky, 1923, cité par Khalidi, 2010, souligné par nous)
+        </p>
+      </blockquote>
+
+      <p>
+        Quigley (1990) note que Theodor Herzl, fondateur du projet sioniste dont
+        les idées se sont réalisées par l'établissement de l'État d'Israël,
+        s'est adressé au grand colonialiste britannique Cecil Rhodes pour
+        obtenir le soutien britannique à un État sioniste, parce que celui-ci
+        était « le premier à reconnaître la nécessité de l'expansion coloniale
+        », et que « l'idée du sionisme, qui est une idée coloniale, devrait être
+        facilement et rapidement comprise en Angleterre » (p. 7). Ces idées ont
+        fourni le fondement conceptuel de la déclaration Balfour<sup>1</sup> en
+        1917, initiant l'établissement du projet colonial de peuplement formel
+        en Palestine mandataire.
+      </p>
+
+      <p>
+        Le cœur de ce projet colonial de peuplement n'est pas seulement
+        l'immigration massive de colons juifs européens d'Europe vers la
+        Palestine, mais aussi une spirale d'événements violents qui se prolonge
+        jusqu'à aujourd'hui. Ceux-ci incluent des événements passés tristement
+        célèbres tels que la Nakba de 1948, qui désigne le nettoyage ethnique et
+        l'exil forcé d'une part écrasante de la population palestinienne non
+        juive — plus de 700 000 Palestiniens expulsés de force vers Gaza, la
+        Cisjordanie et les pays voisins que sont la Jordanie, le Liban et la
+        Syrie, après la destruction de leurs villages et le refus forcé de leur
+        retour (Pappe, 2007). Ils incluent aussi des manifestations actuelles
+        telles que la construction continue de colonies, l'annexion en cours de
+        terres et un système que les organisations internationales de défense
+        des droits humains considèrent comme une forme d'apartheid :
+        l'imposition de lois qui restreignent ou interdisent aux Arabes l'entrée
+        sur les terres « entièrement juives », le vol formalisé de la propriété
+        privée et collective de la population non juive, et le déni du droit des
+        Palestiniens non juifs déplacés de retourner dans leurs foyers, tout en
+        accordant les droits de citoyenneté aux colons juifs venus de partout
+        dans le monde (B'Tselem, 2021). L'apport important de cette perspective
+        issue des études coloniales de peuplement est de construire la situation
+        de la Palestine non pas comme une bataille entre groupes ethnonationaux
+        israélien et palestinien, mais plutôt comme un contexte de précarité
+        dans lequel le déplacement et la dépossession coloniaux de peuplement
+        privent la population indigène de la base matérielle de
+        l'autodétermination et de la cohérence (Hawari et al., 2019).
+      </p>
+
+      <p>
+        Reconnaître la précarité palestinienne comme une situation de
+        colonialisme de peuplement implique une reconnaissance supplémentaire :
+        le remède à cette précarité est la décolonisation et la libération,
+        plutôt que des résolutions micropolitiques qui ne font que protéger une
+        minorité ethnique palestinienne ou établir une souveraineté
+        palestinienne limitée (Salamanca et al., 2012). En conséquence, l'un des
+        objectifs de notre analyse est la mesure dans laquelle cette perspective
+        est évidente dans la psychologie sociale expérimentale. En particulier,
+        nous examinons dans quelle mesure cette recherche considère des
+        résultats qui expriment des aspirations décoloniales (par exemple, la
+        reconnaissance du plein droit de retour des Palestiniens tel qu'établi
+        par la résolution 194 de l'ONU) plutôt que de se concentrer
+        exclusivement sur des résolutions comme la solution à deux États.
+      </p>
+
+      <h2>
+        La théorie décoloniale et la géopolitique de la production de savoir
+      </h2>
+
+      <blockquote>
+        <p>
+          Si le monde moderne est constitué par une différence coloniale, s'il
+          n'y a pas de modernité sans colonialité et que, par conséquent, nous
+          vivons dans un monde moderne/colonial, alors les savoirs ne sont pas
+          produits depuis un lieu neutre universel et nous devons rendre compte
+          épistémologiquement de la géopolitique de notre production de savoir.
+        </p>
+        <p style="text-align: right; font-size: 0.88rem">
+          (Grosfoguel, 2002, p. 209)
+        </p>
+      </blockquote>
+
+      <p>
+        Les perspectives de la théorie décoloniale ont émergé de points de vue
+        épistémiques du Sud global et constituent une source d'inspiration clé
+        pour notre argument. Le plus pertinent pour la présente analyse, la
+        <em>colonialité du savoir</em> offre une lunette à travers laquelle
+        comprendre le lien inextricable entre épistémologie et histoire en
+        science sociale (Mignolo, 2011 ; Tuck &amp; Yang, 2012). Cette
+        perspective rejette une « épistémologie du point zéro » qui positionne
+        les chercheurs comme détachés du contenu de la recherche et de ses
+        conséquences normatives (Reddy &amp; Amer, 2022). Au contraire, la
+        colonialité du savoir relie l'histoire qui a produit le monde à ses
+        implications pour les chercheurs qui étudient dans le présent (Adams
+        &amp; Estrada-Villalta, 2017). Par exemple, le modèle psychologique
+        standard du sujet atomisé, abstrait du contexte et non contraint de
+        poursuivre une croissance personnelle illimitée, reflète et reproduit
+        des manières d'être exploitatives caractérisant le Nord global, qui
+        exacerbent l'inégalité mondiale et surconsomment les ressources de la
+        Terre (Adams et al., 2018 ; Grosfoguel, 2002). En se rapprochant du cas
+        présent : comment la violence coloniale se manifeste-t-elle dans la
+        production de savoir sur le conflit ?
+      </p>
+
+      <p>
+        Pour ébranler le « point de vue de nulle part », les psychologues
+        sociaux qui étudient l'oppression et la résistance sont nécessairement
+        chargés de repenser l'objectivité (Fine, 2006), invitant à une
+        production de savoir située qui « travaille agressivement à travers leur
+        propre positionnalité, leurs valeurs et leurs prédispositions » (p. 89).
+        Nous nous inscrivons dans le précédent établi par la littérature
+        féministe et de psychologie critique sur la situativité du savoir
+        (Haraway, 1988 ; Harding, 1991) et reconnaissons que nos positionnalités
+        ne sont ni des formes de biais à exciser ni des sources inhérentes de
+        savoir libérateur. Nous réfléchissons plutôt à la manière dont nos
+        questions de recherche et notre quête de preuves ont émergé d'un lieu
+        d'énonciation, et non d'un vide géopolitique (Decolonial Psychology
+        Editorial Collective, 2021 ; Grosfoguel, 2016).
+      </p>
+
+      <p>
+        En rédigeant cet article, nous nous sommes principalement situés en
+        fonction des engagements épistémologiques et politiques décoloniaux que
+        nous partageons collectivement. Nos identités et expériences différentes
+        nous placent à des proximités différentes de la violence que le
+        colonialisme de peuplement israélien a introduite sur la terre et dans
+        les vies des Palestiniens et des habitants des pays voisins. Cela étant,
+        nos trajectoires personnelles vers ce projet convergent à certains
+        égards et divergent à d'autres. Pour certains d'entre nous, la précarité
+        qui a accompagné la violence israélienne est connue par l'expérience
+        vécue et est enchâssée dans les identités (palestinienne, libanaise,
+        arabe…) que nous portons, dans notre mémoire collective et dans
+        l'histoire de notre terre. Cette « manière de savoir » la précarité
+        émerge comme une pierre angulaire de notre insistance à produire un
+        savoir qui œuvre contre l'effacement de la réalité coloniale de
+        peuplement du projet sioniste.
+      </p>
+
+      <p>
+        Cette précarité est également présente dans nos positions de chercheurs
+        au sein des institutions académiques respectives auxquelles nous sommes
+        affiliés. Pour certains d'entre nous, actuellement dans des universités
+        du Nord global, nous nous trouvons à devoir naviguer dans des relations
+        avec des gouvernements, à savoir les États-Unis et le Royaume-Uni, qui
+        ont longtemps permis la violence coloniale en Palestine et, plus
+        largement, au Moyen-Orient. Cette alliance historique entre les
+        puissances coloniales/impérialistes et le projet sioniste se reproduit
+        entre les murs des institutions académiques. L'académie et ses
+        disciplines fonctionnent comme une servante du colonialisme, notamment
+        par la surveillance, la diffamation et le silence imposé aux
+        universitaires qui portent des engagements remettant en cause les
+        systèmes coloniaux, y compris le projet sioniste. Cette réalité, dans
+        notre cas, se manifeste par les efforts systématiques dirigés contre les
+        universitaires palestiniens et leurs alliés pour restreindre la
+        production de savoir pro-palestinien. L'exemple le plus récent de telles
+        tentatives peut être observé à travers l'adoption de la définition
+        opérationnelle de l'antisémitisme de l'Alliance internationale pour la
+        mémoire de l'Holocauste, qui l'assimile à l'antisionisme, censurant
+        ainsi de manière flagrante les discours critiques à l'égard d'Israël
+        (Abdallah et al., 2020 ; Gould, 2022).
+      </p>
+
+      <p>
+        Cela étant, les universitaires sont forcés de négocier en permanence
+        leurs engagements politiques en faveur de la libération palestinienne et
+        leur sécurité d'emploi (pour des exemples récents, voir Alqaisiya, 2022
+        ; Abusalama, 2022). Nous rédigeons donc cet article en sachant que les
+        positions que nous occupons dans nos institutions académiques sont
+        précaires et que nos moyens de subsistance sont constamment menacés par
+        des politiques répressives anti-palestiniennes qui interfèrent
+        directement avec nos vies professionnelles, politiques et personnelles
+        quotidiennes.
+      </p>
+
+      <p>
+        Les engagements décoloniaux que nous portons nous conduisent à rejeter
+        la tendance pernicieuse de la science psychologique à s'abstraire du
+        contexte, comme manifestation clé de la violence coloniale dans la
+        production de savoir. Dans la quête d'étudier la « psychologie pure » et
+        de réduire les phénomènes à ce qu'il y a de plus essentiel, les
+        chercheurs négligent souvent de définir les caractéristiques
+        contextuelles (Hook, 2005). Ce racisme (Malherbe et al., 2021) ou cette
+        hubris (Castro-Gómez, 2021) du point zéro présuppose la possibilité
+        d'une observation sans position des relations intergroupes. Cette
+        recherche véhicule une approche sans position en deux sens. Le premier
+        sens est que les chercheurs aspirent à approcher leur objet d'étude d'un
+        regard prétendument neutre. Le second sens est que la discipline confère
+        du prestige à une analyse distante, considérée comme une forme d'enquête
+        intrinsèquement plus rationnelle, plutôt qu'à une analyse puisant dans
+        les particularités encombrantes (Decolonial Psychology Editorial
+        Collective, 2021 ; Smith, 2012). Il est important de noter que la
+        colonialité du savoir éclaire la manière dont les études sur la paix, le
+        conflit, la justice ou la réconciliation au sein de la science
+        psychologique ne sont pas le produit d'un raisonnement mesuré également
+        attentif à toutes les parties au conflit ; elles se produisent toujours
+        en relation avec la réalité coloniale héritée.
+      </p>
+
+      <p>
+        Par exemple, l'abstraction du contexte dans l'étude du différend sur la
+        Palestine historique se produit dans l'application d'un cadre comme
+        celui du conflit intraitable (Bar-Tal, 2007). Ce cadre explore un
+        conflit intergroupe enchevêtré, en se concentrant particulièrement sur
+        la tentative de comprendre la psychologie des Palestiniens et des
+        Israéliens juifs. Selon cette perspective, de tels conflits intraitables
+        sont constitués d'une combinaison de facteurs psychologiques et
+        sociohistoriques. Un investissement psychologique est exigé des membres
+        des groupes impliqués dans le conflit, étant donné leur exposition et
+        leur expérience d'une violence persistante. Les revendications à somme
+        nulle et les perceptions du conflit comme irrésoluble imprègnent la vie
+        des membres des groupes comme des observateurs. Ces réalités facilitent
+        et sont reproduites par une « infrastructure sociopsychologique » du
+        conflit qui offre aux membres une voie pour faire face aux stresses du
+        conflit et affronter l'« ennemi » avec le terrain moral élevé (Bar-Tal,
+        2007).
+      </p>
+
+      <p>
+        Un corollaire de l'abstraction du conflit intraitable est son «
+        égalitarisme des deux bords » (<em>bothsidesism</em>). En étudiant les
+        relations intergroupes en termes ahistoriques, cette perspective
+        construit le conflit comme des désaccords identitaires, dans lesquels
+        les parties peuvent se nuire également dans la quête d'accomplir la
+        cause de l'endogroupe. Ces schémas d'abstraction et d'égalitarisme des
+        deux bords conceptualisent étroitement le contexte sociopolitique. Dans
+        une tentative d'opérer à partir d'une théorie générale du conflit
+        intraitable, les chercheurs négligent souvent les paramètres coloniaux
+        définissant le contexte palestinien (Reddy &amp; Gleibs, 2019). Au lieu
+        de cela, le conflit intraitable ignore l'indigénéité de la population
+        palestinienne et affirme des hypothèses sur deux récits nationaux égaux
+        et rigides (Veracini, 2019).
+      </p>
+
+      <h2>La présente enquête</h2>
+
+      <p>
+        Pour traiter de la colonialité dans l'étude psychologique de la
+        précarité palestinienne, nous suivons l'impératif de construire une
+        théorie depuis la perspective des marginalisés (Malherbe et al., 2021) ;
+        c'est-à-dire que nous prenons la dépossession des Palestiniens et leur
+        résistance continue comme le fondement sur lequel toute analyse,
+        psychosociale ou autre, devrait s'appuyer. Opérant depuis ce point de
+        vue, nous avons passé en revue la recherche expérimentale en psychologie
+        sociale afin d'examiner dans quelle mesure elle contribue à la précarité
+        palestinienne de trois manières liées. Premièrement, nous considérons
+        dans quelle mesure la recherche abstrait les relations intergroupes en
+        Palestine de leurs déterminants coloniaux définitoires. Deuxièmement,
+        nous considérons dans quelle mesure la recherche cadre les relations
+        intergroupes en termes de préjudice équipotentiel pour les deux camps du
+        conflit. Troisièmement, nous considérons dans quelle mesure la
+        psychologie sociale expérimentale dominante opère dans le paradigme du
+        conflit intergroupe asymétrique qui ignore les réalités du colonialisme
+        de peuplement, déplaçant la focale de la recherche d'une décolonisation
+        historiquement informée (Rouhana, 2018) vers la poursuite d'un compromis
+        ou d'une réconciliation entre les mouvements nationaux sioniste et
+        palestinien.
+      </p>
+
+      <h2>Méthode</h2>
+
+      <p>
+        La présente analyse est une revue critique de la recherche expérimentale
+        sur le contexte palestinien dans une sélection de revues de psychologie
+        sociale dominantes. Contrairement à une revue plus standard, dont
+        l'objectif est de résumer et d'intégrer les résultats d'un domaine de
+        recherche, l'objectif de la présente analyse est de considérer le
+        contexte et le contenu des questions de recherche. En d'autres termes,
+        l'accent porte davantage sur le <em>comment</em> de la recherche que sur
+        le <em>quoi</em>.
+      </p>
+
+      <h3>Sélection des articles pour la revue</h3>
+
+      <p>
+        La sélection des articles pour la revue a commencé par une recherche
+        dans neuf grandes revues de psychologie sociale publiant des travaux
+        empiriques, dont <em>British Journal of Social Psychology</em>,
+        <em>European Journal of Social Psychology</em>,
+        <em>Group Processes &amp; Intergroup Relations</em>,
+        <em>Journal of Personality and Social Psychology</em>,
+        <em>Journal of Experimental Social Psychology</em>,
+        <em>Personality and Social Psychology Bulletin</em>,
+        <em>Political Psychology</em>, <em>Psychological Science</em> et
+        <em>Social Psychological and Personality Science</em>.
+      </p>
+
+      <p>
+        Dans un premier temps, nous avons utilisé Google Scholar pour
+        rechercher, dans chacune des revues ci-dessus, la présence d'un ou
+        plusieurs des termes « Israel », « Palestine/Palestinian » ou «
+        Israeli-Palestinian conflict » dans le titre ou le texte des articles.
+        Nous nous intéressions à la recherche récente et avons donc restreint
+        notre revue aux articles publiés entre 2005 et 2020. Nous avons
+        constitué une base de données initiale après avoir examiné le résumé de
+        chaque article pour y déceler des indications d'un plan expérimental.
+      </p>
+
+      <p>
+        Cette recherche initiale a produit 112 articles potentiels. Nous avons
+        restreint nos articles finaux pour l'analyse sur la base de deux
+        critères. Le premier critère était que l'article rapporte au moins une
+        expérience. Si un article rapportait plus d'une expérience, nous les
+        codions séparément. Le second critère était qu'au moins l'une des
+        variables indépendantes ou dépendantes entretienne une relation avec le
+        contexte politique israélo-palestinien. Cette restriction excluait la
+        recherche qui n'appliquait le contexte que comme cadre pour examiner un
+        phénomène d'endogroupe/exogroupe. Par exemple, nous avons exclu un
+        article sur le comportement d'aide entre membres de groupes
+        asymétriques, avec des Israéliens juifs et des citoyens palestiniens
+        d'Israël comme participants (Chernyak-Hai et al., 2014). Notons que ce
+        critère constituait une approche conservatrice de la revue, en ce qu'il
+        restreignait l'analyse critique aux seuls articles faisant explicitement
+        référence aux corrélats psychologiques des décennies de différend sur la
+        Palestine historique. En d'autres termes, la procédure excluait les
+        travaux qui effectuaient de manière plus explicite l'abstraction de la
+        recherche par rapport au contexte historique, qui fait l'objet de la
+        présente critique. Nous avons identifié d'autres sources potentielles à
+        partir des sections de références des articles inclus ; nous avons
+        ajouté d'autres articles de ce type à notre liste s'ils se situaient
+        dans la période répondant aux critères d'inclusion, y compris ceux
+        publiés dans des revues non listées ci-dessus.
+      </p>
+
+      <p>
+        L'ensemble de données final comprenait un total de 92 articles de revues
+        publiés rapportant 149 expériences répondant aux critères d'inclusion.
+        Sur ces 149 expériences, 136 (91,25 %) ont été menées exclusivement avec
+        des participants juifs-israéliens. Sur les 13 expériences avec des
+        participants palestiniens, sept ont été menées en parallèle d'études
+        ajustées pour des participants juifs-israéliens ; les Palestiniens —
+        citoyens d'Israël, ou vivant en Cisjordanie ou à Gaza — étaient les
+        participants exclusifs dans six études. Compte tenu du contexte
+        colonial, il serait sensé d'explorer les distinctions entre les études
+        incluant l'un ou l'autre groupe. Cependant, vu la rareté des études avec
+        des échantillons palestiniens permettant d'explorer des tendances
+        distinctes, l'analyse qui suit incorpore l'ensemble des articles et des
+        études.
+      </p>
+
+      <p>
+        Compte tenu de la pertinence de notre propre positionnalité dans cette
+        revue méta-théorique, nous avons également envisagé les moyens de
+        résumer la positionnalité des chercheurs ayant rédigé les articles de la
+        présente revue. Cette entreprise est certes limitée par plusieurs
+        facteurs, notamment le fait que des chercheurs aux engagements
+        idéologiques et aux parcours divers, tant juifs-israéliens que
+        palestiniens, peuvent être affiliés à des institutions israéliennes.
+        Néanmoins, toute tendance marquée dans les affiliations serait
+        importante à documenter, étant donné la pertinence du pouvoir dans notre
+        revue.
+      </p>
+
+      <p>
+        Nous avons compté un total de 324 chercheurs listés comme auteurs dans
+        les 92 articles, y compris les chercheurs coauteurs de plusieurs
+        articles inclus dans la revue. Sur ces 92 articles, 34 (37,00 %)
+        rapportaient une authorship multiple exclusivement composée de
+        chercheurs affiliés à des institutions israéliennes ; seuls 7 (7,61 %)
+        articles n'avaient aucun auteur affilié à une institution israélienne.
+        Soixante (65,22 %) des premiers auteurs étaient affiliés à des
+        institutions israéliennes. Aucun article ne rapportait d'authorship par
+        un chercheur palestinien basé en Cisjordanie ou à Gaza.
+      </p>
+
+      <h3>Cadre analytique</h3>
+
+      <p>
+        Nous avons analysé le contenu des articles sur la base des principes de
+        l'analyse critique du discours (ACD). L'ACD engage les représentations
+        de la réalité sociale avec une critique évaluative directe « des
+        relations de pouvoir et de l'idéologie dans la société en général »
+        (O'Regan &amp; Betzel, 2016, p. 2), notamment à travers un langage qui
+        normalise des représentations sociales spécifiques de l'histoire
+        (Albzour, 2019). Dans le cas présent, les volumes de texte produits par
+        les psychologues sociaux sont présumés non seulement transmettre des
+        observations neutres sur la Palestine, mais aussi émaner d'une charge
+        idéologique cumulative. Autrement dit, cette approche nous emmène
+        au-delà d'un résumé du contenu, vers la saisie d'aperçus sur la manière
+        dont la littérature réalise une représentation sociale particulière
+        (Amer &amp; Howarth, 2018), en l'occurrence, la normalisation du statu
+        quo sioniste libéral.
+      </p>
+
+      <p>
+        Nous avons donc analysé les articles de revues publiés comme des
+        représentations de la réalité matérielle qu'est l'occupation israélienne
+        de la Palestine (voir Pilecki &amp; Hammack, 2015, pour une approche
+        similaire en psychologie sociale). La première étape de l'analyse, au
+        niveau de la pratique linguistique explicite, consistait à rechercher
+        dans l'intégralité du texte des articles des termes spécifiques que les
+        chercheurs utilisaient pour construire le contexte. Cette étape visait
+        principalement à évaluer dans quelle mesure les chercheurs s'abstraient
+        de la situation historique concrète de la précarité palestinienne en
+        décrivant le contexte de manière « égalitaire des deux bords » comme
+        celui d'un conflit intraitable, ou en construisant la résistance
+        palestinienne principalement en termes de terrorisme/terroristes, plutôt
+        qu'en utilisant des expressions — précisément <em>occupation</em>,
+        <em>colonies/colons</em> ou <em>sionisme/sioniste</em> — qui
+        reconnaissent le caractère colonial de peuplement de la situation.
+      </p>
+
+      <p>
+        La deuxième étape de l'analyse, aux niveaux discursif et contextuel,
+        consistait à rechercher les thèmes qui constituent des cadres
+        idéologiques pour examiner Israël/Palestine. En termes d'ACD, cela étend
+        l'analyse de la pratique linguistique explicite aux hypothèses
+        politiques que le langage signifie (Fairclough, 2013). Plus
+        spécifiquement, nous considérions que, en tant qu'outil discursif, le
+        paradigme expérimental formule des affirmations sur les variables
+        indépendantes comme causes des variables dépendantes ou de résultats
+        pertinents (Adams &amp; Stocks, 2008). Les variables de résultat que les
+        chercheurs cherchent à influencer par la manipulation des variables
+        indépendantes suggèrent ce que les auteurs considèrent comme central
+        pour comprendre, expliquer ou influencer le contexte
+        israélo-palestinien. Nous avons donc analysé les variables dépendantes
+        dans le but d'évaluer dans quelle mesure les préoccupations des auteurs
+        sont enracinées dans des efforts de résolution de conflit ou de
+        réconciliation interethnique plutôt que dans la décolonisation ou des
+        résultats matériels. À cette fin, le premier auteur a codé toutes les
+        variables dépendantes selon qu'elles portaient sur l'affect ou les
+        attitudes (envers l'endogroupe, l'exogroupe, ou sur le conflit en
+        général) ou sur le soutien à des politiques. Dans cette seconde
+        catégorie de résultats orientés vers les politiques, nous nous sommes
+        spécifiquement concentrés sur la mesure des orientations vers les
+        questions de statut final versus non final. Les questions de statut
+        final renvoient aux questions centrales sur lesquelles Israël et
+        l'Organisation de libération de la Palestine ont convenu de différer la
+        négociation — principalement les frontières, les colonies, Jérusalem et
+        les réfugiés palestiniens — après que les accords d'Oslo eurent créé
+        l'Autorité palestinienne, qu'Israël reconnaissait comme le représentant
+        de la population palestinienne et avec laquelle lesdites négociations
+        auraient lieu (Nations unies, 2022). Nous avons concentré notre analyse
+        sur la mesure dans laquelle les expériences de psychologie sociale
+        cherchent à comprendre des variables dépendantes alignées sur les droits
+        internationalement reconnus des Palestiniens occupés et déplacés.
+      </p>
+
+      <p>
+        Un second codeur (le deuxième auteur) a sélectionné un tiers aléatoire
+        des variables dépendantes et les a codées indépendamment dans les thèmes
+        établis. Le codage indépendant a produit un accord suffisant (kappa de
+        Cohen = ,66). Les codeurs se sont réunis pour discuter et résoudre les
+        divergences. Une feuille de calcul listant les articles, la fréquence
+        des termes et le codage des variables dépendantes est disponible sur
+        l'OSF : https://osf.io/wyv58/?view_only=1bb5a91cc39240ad90ba601a87ee3c9d
+      </p>
+
+      <h2>Résultats</h2>
+
+      <p>
+        Comment la recherche en psychologie sociale expérimentale dominante
+        construit-elle la situation israélo-palestinienne ? Nous considérons
+        cette question à travers une analyse des mots utilisés pour construire
+        le problème et des VD que les chercheurs ont utilisées pour mesurer des
+        résultats importants.
+      </p>
+
+      <h3>Nommer le phénomène étudié</h3>
+
+      <p>
+        Seul un cinquième des articles mentionnait l'occupation (<em>n</em> =
+        18, 19,57 %) et un quart mentionnait les colonies (<em>n</em> = 23,
+        25,00 %). En examinant l'occurrence de l'un ou l'autre mot dans un
+        article, nous constatons que seuls trente-trois articles (35,87 %)
+        utilisaient l'un ou l'autre terme. Autrement dit, la majorité des
+        articles de psychologie sociale expérimentale dominante que nous avons
+        échantillonnés ne parviennent pas à caractériser la situation en Israël
+        et en Palestine comme une situation d'occupation et/ou de colonies.
+        Encore moins d'articles (<em>n</em> = 7, 7,61 %) faisaient référence au
+        sionisme, la force sociale distale par son origine mais proximale par
+        ses conséquences.
+      </p>
+
+      <p>
+        Nous avons également examiné l'occurrence du mot <em>terrorisme</em>,
+        car un tel accent pourrait suggérer une construction du problème comme
+        lisible à travers ses instances de violence illégitime, souvent aux
+        mains d'acteurs déviants, qui perturbent une paix par ailleurs légitime
+        et non violente. Cet accent, qui localise la source de la violence dans
+        les acteurs palestiniens et facilite une abstraction du problème par
+        rapport au contexte historique et matériel, était évident dans plus d'un
+        quart des articles de l'échantillon (<em>n</em> = 27, 29,35 %). Par
+        exemple, un article fournissait le contexte de la recherche en décrivant
+        « un attentat terroriste commis par des Palestiniens contre un bus dans
+        une ville israélienne, ce qui est, malheureusement, une menace assez
+        courante à laquelle les Israéliens ont dû faire face » (Sharvit, 2014,
+        p. 254). Un autre article décrivait une recherche évaluant la préférence
+        des participants à répondre à l'agression palestinienne en « démolissant
+        les maisons de ceux impliqués dans des activités terroristes » (Idan et
+        al., 2018, p. 6). Il est important d'ajouter ici qu'en théorie, le terme
+        « terrorisme » peut être utilisé pour désigner la tactique d'attaques
+        contre des civils comme moyen d'atteindre des fins politiques, tout en
+        qualifiant l'occurrence dans le contexte d'une résistance anticoloniale
+        menée par un groupe défavorisé. Ce qui est problématique dans la
+        littérature que nous avons passée en revue, cependant, c'est l'absence
+        de mention de tels actes comme se produisant dans le contexte d'une
+        résistance à l'occupation et d'une lutte de libération nationale, et
+        l'absence de caractérisation des pratiques de violence d'un État
+        colonial de peuplement comme des instances de terrorisme d'État. Cette
+        pratique suggère des doubles standards dans le traitement de la
+        violence, qui ignorent les dynamiques de pouvoir et localisent la source
+        du problème chez ceux qui tentent de résister à la violence étatique et
+        au colonialisme de peuplement, plutôt que dans la violence étatique et
+        le colonialisme de peuplement eux-mêmes.
+      </p>
+
+      <p>
+        Le cadrage le plus fréquent du contexte israélo-palestinien, tel que
+        révélé par les mots-clés que nous avons examinés, était l'adjectif
+        <em>intraitable</em>, généralement utilisé comme modificateur de
+        <em>conflit</em>, qui apparaissait dans 69 (75,00 %) des articles de
+        l'échantillon. L'usage de ce mot implique une construction du conflit
+        comme irréconciliable, à somme nulle et dévorant tout (Bar-Tal, 2000).
+        Le concept implique une conception des Israéliens et des Palestiniens
+        comme des ennemis durables (Halperin, Russell, Dweck, et al., 2011 ;
+        Halperin, Russell, Trzesniewski, et al., 2011 ; Schori-Eyal et al.,
+        2017), englués dans un bourbier lamentable avec une longue histoire de
+        résolution avortée : « une source constante de tension… considérée par
+        beaucoup comme l'une des menaces les plus durables et les plus
+        pressantes pour la paix mondiale… avec un mandat presque obligatoire de
+        soutenir un camp ou l'autre » (Flade et al., 2019, p. 8). Une
+        conséquence de cette construction est de transformer l'objet d'étude, du
+        cas d'une entité puissante dominant une autre, en celui de deux groupes
+        dans un enchevêtrement déjà-là, à somme nulle, de violence
+        bidirectionnelle. Par exemple, un article décrivait le conflit comme «
+        généralement marqué par une dualité des rôles sociaux, en ce sens que
+        les deux parties transgressent l'une contre l'autre et rivalisent pour
+        le rôle de la “vraie” victime » (Harth &amp; Shnabel, 2015, p. 9–10).
+        Cette construction d'un conflit intraitable caractérisé par une violence
+        bidirectionnelle rend sensé de mentionner les transgressions de chaque
+        partie de manière interchangeable. Plus généralement, elle représente
+        une instance d'égalitarisme des deux bords, ou la représentation de deux
+        groupes dans un conflit asymétrique comme en fait égaux dans leur
+        capacité et leur responsabilité à désamorcer le conflit (Shupak, 2018).
+      </p>
+
+      <h3>
+        L'égalitarisme des deux bords : responsabilité et souffrance symétriques
+        malgré un pouvoir asymétrique
+      </h3>
+
+      <p>
+        L'égalitarisme des deux bords implicite dans la construction du «
+        conflit » comme intraitable était également évident dans d'autres
+        caractéristiques des articles. Souvent, les auteurs cadraient la
+        recherche comme se déroulant dans le contexte d'épisodes récurrents
+        d'escalade militaire mutuelle, obscurcissant le contexte colonial de
+        peuplement et la cause de la libération nationale comme moteur de la
+        résistance palestinienne. Remarquablement, la recherche ignorait ou
+        dissimulait aussi la grande asymétrie de la violence subie par les deux
+        camps du conflit. Les exemples incluent des mentions de la manière dont,
+        en 2008, Israël a mené l'opération Plomb durci pour « arrêter les tirs
+        de roquettes palestiniens vers Israël » dans une « confrontation » de
+        trois semaines (Nasie et al., 2014, p. 1555), ou la « guerre
+        israélo-palestinienne » de 2012 avec une « flambée majeure de violence
+        qui a directement affecté tant les habitants de Gaza que les Israéliens
+        vivant à portée des missiles palestiniens » (Pliskin et al., 2014, p.
+        1689), ou en 2014, pendant l'opération Bordure protectrice, durant
+        laquelle « le Hamas a tiré des roquettes et des obus de mortier vers
+        Israël, et les FDI ont bombardé des cibles dans la bande de Gaza avec de
+        l'artillerie et des frappes aériennes » (Schori-Eyal et al., 2015, p.
+        81). D'autres instances d'égalitarisme des deux bords incluent, plus
+        abstraitement, le dilemme de la victimisation compétitive où « les
+        Palestiniens se sentent victimisés par l'occupation israélienne, mais
+        sont condamnés dans le monde entier pour des attentats terroristes,
+        qu'ils considèrent comme une forme légitime de résistance, ou lorsque
+        les Israéliens sont la cible de roquettes mais condamnés pour avoir
+        bombardé Gaza, qu'ils considèrent comme une forme légitime
+        d'autodéfense… » (SimanTov-Nachlieli et al., 2015, p. 144).
+      </p>
+
+      <p>
+        Un article reconnaissait que le conflit impliquait « deux parties aux
+        pouvoirs asymétriques », mais qualifiait ensuite cette asymétrie en
+        termes subjectifs, « où l'État d'Israël est perçu comme le souverain
+        puissant », et les Palestiniens comme la « partie dite plus faible »
+        (Nasie et al., 2014, p. 1548, souligné par nous). Les auteurs
+        dépeignaient souvent les flambées de violence comme le résultat de
+        provocations réciproques plutôt que du contexte structurel plus large —
+        par exemple, l'occupation illégale ou le vol de terres (comme on peut le
+        voir actuellement à Sheikh Jarrah, Hawwash, 2021). De même, les auteurs
+        décrivaient la situation de violence bidirectionnelle soit par une
+        déclaration sommaire (par exemple, « marquée par une violence féroce des
+        deux parties » ; Roccas et al., 2006, p. 701), soit par la récitation
+        d'offenses spécifiques de chaque partie, l'une après l'autre : « le
+        Hamas a tiré des roquettes et des obus de mortier vers Israël, et les
+        FDI ont bombardé des cibles dans la bande de Gaza avec de l'artillerie
+        et des frappes aériennes » (Schori-Eyal et al., 2015, p. 81) ; ou « [la
+        violence] incluait des opérations israéliennes massives dans la bande de
+        Gaza et des tirs de roquettes palestiniens sur des villes israéliennes »
+        (Schori-Eyal et al., 2017, p. 540). Un article décrivait une période
+        suivant la guerre de Gaza de 2014, « au cours de laquelle plus de 2200
+        personnes ont été tuées, dont la vaste majorité étaient des Palestiniens
+        de Gaza… », puis caractérisait l'événement comme ayant « directement
+        affecté les habitants de Gaza, ainsi que les Israéliens vivant sous les
+        missiles du Hamas » (Solak et al., 2017, p. 1114). Un autre article
+        citait des statistiques sur les préjudices durant une flambée de
+        violence de 2008–2009 d'une manière qui égalisait les effets du pouvoir
+        asymétrique, notant que « … en réponse aux tirs de roquettes depuis la
+        bande [de Gaza] contrôlée par le Hamas … 1398 Palestiniens ont été tués
+        par des frappes israéliennes et plus d'un million d'Israéliens vivaient
+        à portée des roquettes du Hamas, courant régulièrement vers les abris
+        anti-bombes lorsque les sirènes d'alerte aérienne retentissaient
+        au-dessus de leur tête » (Wayne et al., 2015, p. 1479).
+      </p>
+
+      <h3>Les VD : quels résultats importent ?</h3>
+
+      <p>
+        Le choix des variables dépendantes donne un aperçu de ce que les
+        chercheurs jugent comme les phénomènes psychosociaux les plus pertinents
+        à étudier dans la situation Israël/Palestine. Il est important de noter
+        que, parce que le « conflit » est en cours, les choix que les chercheurs
+        académiques font dans l'opérationnalisation concrète de concepts
+        abstraits comme la réconciliation ou la paix dans le discours public ont
+        des implications politiques. Le point de vue de qui ces choix
+        reflètent-ils ? Les intérêts de qui servent-ils ?
+      </p>
+
+      <p>
+        Une approche analytique inductive des variables dépendantes a suggéré
+        une distinction entre deux catégories principales, à savoir l'affect et
+        les attitudes d'une part, et les mesures de changement de politique
+        d'autre part. Révélateur, la première catégorie, celle de l'affect et
+        des attitudes, constituait l'accent écrasant des chercheurs, présente
+        dans environ deux tiers de toutes les variables dépendantes. En
+        revanche, la seconde catégorie, celle du changement de politique, qui se
+        rapporte plus directement aux considérations matérielles en Palestine
+        historique, a reçu visiblement moins de considération de la part des
+        chercheurs, constituant un peu plus d'un tiers de toutes les variables
+        dépendantes. Nous détaillons chacune de ces catégories ci-dessous ; les
+        fréquences spécifiques par catégorie principale et sous-catégories sont
+        présentées dans le tableau 1.
+      </p>
+
+      <table>
+        <caption>
+          Tableau 1 — Fréquences des catégories de variables dépendantes, par
+          nombre total de VD et d'études
+        </caption>
+        <thead>
+          <tr>
+            <th colspan="3">Domaine de résultat : Affect/attitudes</th>
+            <th colspan="3">Domaine de résultat : Soutien aux politiques</th>
+          </tr>
+          <tr>
+            <th>Catégorie</th>
+            <th>Total VD</th>
+            <th>Études</th>
+            <th>Catégorie</th>
+            <th>Total VD</th>
+            <th>Études</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Émotion/attitude envers l'endogroupe</td>
+            <td>64 (18,99 %)</td>
+            <td>30 (32,61 %)</td>
+            <td>Statut final</td>
+            <td>47 (13,95 %)</td>
+            <td>31 (31,52 %)</td>
+          </tr>
+          <tr>
+            <td>Émotion/attitude envers l'exogroupe</td>
+            <td>84 (24,93 %)</td>
+            <td>44 (47,83 %)</td>
+            <td>Statut non final</td>
+            <td>67 (19,88 %)</td>
+            <td>32 (36,96 %)</td>
+          </tr>
+          <tr>
+            <td>Orientation face au conflit</td>
+            <td>75 (22,26 %)</td>
+            <td>40 (43,48 %)</td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td><strong>(66,17 %)</strong></td>
+            <td></td>
+            <td></td>
+            <td><strong>(33,83 %)</strong></td>
+            <td></td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="table-note">
+        Note : les nombres entre parenthèses sont des pourcentages sur un total
+        de 337 variables dépendantes et 149 études.
+      </p>
+
+      <h4>Affect et attitudes</h4>
+
+      <p>
+        La première catégorie principale de l'affect et des attitudes consistait
+        en sentiments et pensées (mesurés par auto-déclaration ou méthodes
+        comportementales) envers soit l'exogroupe, soit la résolution du
+        conflit, soit l'endogroupe. Le sous-ensemble le plus courant de
+        résultats dans cette catégorie principale était les mesures relatives à
+        l'exogroupe (24,93 % des VD). Celles-ci incluaient des mesures de biais
+        général contre l'exogroupe (Levy et al., 2016, étude 1) ; de colère
+        envers les citoyens palestiniens d'Israël qui critiquent Israël (Shuman
+        et al., 2017, étude 2) ; d'empathie (Gubler et al., 2015, étude 1) ; de
+        confiance (Bruneau &amp; Saxe, 2012, étude 2) ; d'humanisation (McDonald
+        et al., 2017, étude 2) ; de perceptions de l'ouverture palestinienne à
+        écouter le côté israélien du conflit (McDonald et al., 2018, étude 2) ;
+        d'identité endogroupe commune avec l'exogroupe (Levy et al., 2017, étude
+        4) ; de compassion (Kahn et al., 2016, étude 2) ; de coopération
+        (Goldenberg et al., 2016) ; et de volonté de pardonner aux Palestiniens
+        qui reconnaissent la souffrance juive-israélienne passée ou présente
+        (Andrighetto et al., 2018, étude 1).
+      </p>
+
+      <p>
+        Le deuxième ensemble le plus courant de résultats était les mesures
+        d'affect et d'attitudes envers la résolution du conflit (22,26 % des
+        VD). Celles-ci incluaient l'espoir de paix ou l'espoir généralisé
+        (Cohen-Chen et al., 2013, 2015, 2016) ; la volonté de se réconcilier
+        (Harth &amp; Shnabel, 2015) ; les croyances malléables sur le conflit
+        (Kudish et al., 2015, étude 3) ; l'ouverture au récit de l'exogroupe
+        (McDonald et al., 2018, étude 1 ; Nasie et al., 2014, étude 1) ; les
+        attentes concernant les relations futures entre Israéliens et
+        Palestiniens (Nadler &amp; Liviatan, 2006, étude 1) ; les croyances à
+        somme nulle (Shnabel et al., 2016, étude 2) ; la vision pessimiste du
+        conflit (SimanTov-Nachlieli et al., 2015, étude 1) ; et la croyance en
+        la probabilité d'une résolution (Leshem et al., 2016, étude 1).
+      </p>
+
+      <p>
+        L'ensemble le moins courant de résultats était les mesures d'affect et
+        d'attitudes envers l'endogroupe (18,99 % des VD). Celles-ci incluaient
+        des mesures telles que la culpabilité collective/fondée sur le groupe
+        (Roccas et al., 2006, étude 2 ; Sharvit et al., 2015, étude 3) ; et la
+        glorification de l'endogroupe (McLamore et al., 2019, étude 1).
+      </p>
+
+      <h4>Soutien aux politiques</h4>
+
+      <p>
+        La seconde catégorie principale, le soutien aux politiques, consistait
+        en mesures de préférences, qu'elles soient attitudinales ou
+        (intentionnellement) comportementales, concernant la mise en œuvre de
+        deux types différents de stratégies concrètes.
+      </p>
+
+      <p>
+        L'ensemble le plus courant de mesures de changement de politique était
+        lié aux politiques de statut non final (19,88 % des VD), c'est-à-dire
+        les politiques qui ne traitent pas de la résolution finale souhaitée du
+        conflit. Cet ensemble incluait des préférences pour des mesures telles
+        que la retenue de l'argent des impôts des Palestiniens en punition de
+        l'échec à endiguer le terrorisme (Adelman et al., 2016, étude 1) ; le
+        soutien à des réparations, des actions conciliatoires ou des excuses
+        après des préjudices israéliens envers des Palestiniens (Čehajić-Clancy
+        et al., 2011, étude 2 ; Goldenberg et al., 2014, étude 4) ; la volonté
+        de négocier un échange de prisonniers (Halperin, Porat, Wohl, et al.,
+        2013 ; Halperin, Porat, Tamir, et al., 2013, étude 1) ; le soutien à des
+        politiques d'autonomisation (par exemple, l'allocation proportionnelle
+        des ressources aux Arabes, Shnabel et al., 2016, étude 3) ; et la
+        légitimité perçue d'une récente guerre de Gaza (Solak et al., 2017,
+        étude 1).
+      </p>
+
+      <p>
+        Le second ensemble de mesures de changement de politique était lié aux
+        politiques de statut final (13,95 % des VD). Il incluait des préférences
+        auto-déclarées concernant les frontières potentielles, Jérusalem et/ou
+        le statut des réfugiés palestiniens (détaillé plus loin). Il incluait
+        aussi plusieurs mesures d'intentions d'action collective vers une
+        résolution générale du conflit (par exemple, affronter physiquement des
+        soldats/officiers en opposition au « désengagement » d'Israël de Gaza,
+        Hirschberger &amp; Ein-Dor, 2006, étude 1).
+      </p>
+
+      <p>
+        Les études qui considéraient les politiques de statut final méritent un
+        commentaire supplémentaire. Dans les quelques études qui considéraient
+        de tels résultats, les chercheurs mesuraient généralement le soutien à
+        une variante de la solution à deux États ou à des compromis sur lesquels
+        construire une telle solution. Celles-ci incluaient plusieurs études
+        mesurant le soutien à un retour aux frontières de 1967, avec plusieurs
+        cas qualifiant le retour aux frontières de 1967 par des échanges de
+        territoires (par exemple, Kudish et al., 2015) ; quelques études
+        mesurant le soutien à un arrêt de l'expansion future des colonies, et
+        encore moins d'études mesurant le soutien au démantèlement des colonies
+        existantes, toutes illégales en droit international (par exemple,
+        Canetti et al., 2018 ; Cohen-Chen et al., 2015, 2016 ; Kimel et al.,
+        2016 ; Levontin et al., 2013). Était également courante parmi ces
+        mesures dépendantes le soutien à un compromis général sur Jérusalem ou
+        un soutien plus spécifique à une division de Jérusalem en une capitale
+        israélienne et une capitale palestinienne, autre pilier commun de la
+        solution à deux États (par exemple, Idan et al., 2018).
+      </p>
+
+      <p>
+        L'une des revendications palestiniennes non satisfaites, consacrée par
+        la résolution 194 de l'ONU, est le droit des réfugiés de retourner dans
+        leurs foyers. Étant donné l'expansionnisme historique d'Israël et sa
+        faveur discriminatoire envers les immigrants de descendance juive, le
+        droit au retour a compréhensiblement été l'un des obstacles les plus
+        tenaces dans les négociations. Une seule étude mesurait le soutien au
+        plein droit de retour des Palestiniens conforme à la résolution 194 de
+        l'ONU : « Je suis pour le retour des réfugiés palestiniens dans les
+        frontières israéliennes » (Idan et al., 2018). Toutes les autres études
+        restantes qui faisaient allusion au droit au retour évaluaient le
+        soutien à des mesures partielles : « Compensation monétaire pour les
+        réfugiés palestiniens et reconnaissance de leur droit de retourner en
+        Israël, mais sans inclure le droit effectif au retour des réfugiés »
+        (Cohen-Chen et al., 2013, p. 69) ; « permettre à un nombre limité de
+        réfugiés palestiniens d'entrer en Israël et de recevoir la citoyenneté
+        israélienne » (Hameiri &amp; Nadler, 2017, p. 560) ; « compensation
+        financière des réfugiés palestiniens mais pas de “droit au retour”
+        collectif » (Kahn et al., 2016) ; et « compromis symbolique sur la
+        question des réfugiés » (Gayer et al., 2009, p. 959).
+      </p>
+
+      <h2>Discussion</h2>
+
+      <p>
+        L'argument central de cet article est que la psychologie sociale
+        expérimentale, telle qu'elle paraît dans les revues anglophones
+        hégémoniques du domaine, contribue à la précarité palestinienne. Les
+        preuves à l'appui de cette affirmation ont émergé d'une analyse de la
+        manière dont les chercheurs étudient et rédigent ensuite sur le contexte
+        palestinien. Avec seulement un cadre historique hautement condensé en
+        place, nous avons intentionnellement porté notre attention non pas sur
+        l'expérience palestinienne de la précarité en soi, mais plutôt sur une
+        sorte de précarité épistémologique, ou sur la manière dont le savoir
+        produit sur la Palestine lubrifie les rouages de la politique et de la
+        pensée coloniales (pour des travaux sur la précarité palestinienne, voir
+        par exemple Hammami, 2015 ; Harker, 2020 ; Joronen, 2017 ;
+        Shalhoub-Kevorkian, 2016). Cette revue suit donc les traces des
+        psychologues sociaux embrassant un « retour de l'histoire », en
+        positionnant les événements de 1948 comme le moment culminant central
+        pour comprendre la Palestine historique aujourd'hui (Rouhana &amp;
+        Sabbagh-Khoury, 2019). Plutôt que de mettre l'accent sur les paramètres
+        de 1967 ou d'Oslo de 1993 — ou même d'ignorer l'histoire entièrement —,
+        une analyse de la colonialité doit s'attaquer au point culminant et aux
+        conséquences des ambitions coloniales explicites du sionisme. L'analyse
+        s'est concentrée sur la colonialité dans ses manifestations à la fois
+        politiques formelles et épistémologiques, telles qu'elles se produisent
+        dans la psychologie sociale expérimentale dominante.
+      </p>
+
+      <p>
+        La vaste majorité des expériences de psychologie sociale n'ont pas
+        réussi à caractériser le contexte comme une situation d'occupation et de
+        colonies. Au lieu de cela, la plupart des articles décrivaient le
+        contexte comme celui d'un conflit intraitable. Décrire le contexte comme
+        un conflit intraitable naturalise les cycles d'agression mutuelle comme
+        allant de soi, sans agresseur global ou originel. En effet, plutôt que
+        de contextualiser les relations comme se produisant entre les membres
+        d'un État colonisateur et les habitants natifs de cette terre, les
+        auteurs fournissaient typiquement des détails de violence illustrative
+        dépeignant les deux parties comme des transgresseurs alternés.
+      </p>
+
+      <p>
+        Il est important de noter qu'un examen des variables dépendantes, qui
+        révèle implicitement ce que les chercheurs cherchent à expliquer ou à
+        manipuler, montre que la plupart des expériences ne cherchaient pas à
+        influencer les orientations des participants juifs-israéliens ou
+        palestiniens vers des considérations décoloniales matérielles dans le
+        conflit, se concentrant plutôt principalement sur leurs sentiments et
+        attitudes en relation avec l'endogroupe, l'exogroupe ou l'idée plus
+        large de leur conflit intergroupe. Parmi les mesures dépendantes qui se
+        concentraient sur des résultats plus tangibles, elles normalisaient
+        presque universellement la solution à deux États et les efforts
+        d'Israël, en violation du droit international, pour restreindre le droit
+        au retour des réfugiés palestiniens. Nous devons noter ici qu'un intérêt
+        pour l'affect et les attitudes chez les psychologues ne devrait pas être
+        blâmable en soi ; notre problème réside dans l'abstraction concomitante
+        du contexte, de telle sorte que l'étude de l'affect et des attitudes
+        renforce une mauvaise représentation des relations intergroupes plutôt
+        que d'offrir des aperçus sur la manière dont la réalité coloniale de
+        peuplement se déploie.
+      </p>
+
+      <p>
+        Nous soutenons que la psychologie sociale expérimentale, publiée dans
+        les principales revues anglophones du domaine, acquiesce à une
+        conceptualisation coloniale du « conflit israélo-palestinien » et la
+        reproduit en ce qu'elle : (a) met l'accent sur la symétrie des récits,
+        et (b) déshistoricise l'asymétrie du pouvoir. L'accent sur la symétrie
+        des récits ne se produit pas par un accent sur la recherche « narrative
+        » en soi, mais plutôt par un égalitarisme des deux bords réflexif qui
+        concentre ses efforts sur la compréhension des aspects subjectifs du
+        conflit qui sont vrais pour toutes les parties (Hammack, 2011 ; Hammack
+        &amp; Pilecki, 2015). La déshistoricisation de l'asymétrie de pouvoir se
+        produit lorsque la psychologie sociale expérimentale contextualise le «
+        conflit israélo-palestinien » en termes de position de force relative
+        d'Israël, mais sans contextualiser la terre palestinienne colonisée
+        comme, en pratique, l'instanciation historique de cette asymétrie de
+        pouvoir. Au lieu de cela, la psychologie sociale expérimentale préfère
+        s'abstraire illusoirement de toute position politique, hormis ce qui est
+        agréable à une sensibilité libérale moderne fondée sur la paix négative,
+        ou l'absence de violence ou de guerre (Galtung, 1969 ; Leshem &amp;
+        Halperin, 2020). Sur le terrain, cependant, il n'y a pas deux récits
+        concurrents, mais les conséquences standard d'un projet colonial de
+        peuplement.
+      </p>
+
+      <p>
+        C'est cette réalité matérielle historique même qui nous presse de
+        problématiser, rejeter et nous opposer catégoriquement à l'imposition de
+        cadres qui tentent d'arracher l'« étude du conflit israélo-palestinien »
+        à l'histoire et à la réalité matérielle qui la fonde et l'entoure. En
+        retraçant la trajectoire historique du projet sioniste, nous suivons un
+        cadre qui définit la violence et la précarité comme des sous-produits
+        naturels du colonialisme de peuplement. Les résultats de la présente
+        analyse suggèrent que la recherche en psychologie sociale expérimentale
+        obscurcit et précarise systématiquement cette violence et cette
+        précarité du colonialisme de peuplement en construisant la situation en
+        termes massivement déshistoricisés et dépolitisés de « conflit ».
+      </p>
+
+      <h2>
+        Principes d'un tournant décolonial dans la psychologie sociale du
+        contexte israélo-palestinien
+      </h2>
+
+      <p>
+        Notre analyse s'inspire des perspectives de la théorie décoloniale, qui
+        souligne que les formes standard de savoir dans l'académie mondiale ont
+        pour fondements un point de vue épistémique associé à la modernité
+        globale eurocentrique. L'attrait de l'épistémologie du point zéro est
+        son objectivité supposée, cherchant à comprendre des processus
+        psychologiques dépourvus de particularités bruyantes (Castro-Gómez,
+        2021). Au lieu de cela, notre analyse montre que, plutôt qu'un point de
+        vue de nulle part (Decolonial Psychology Editorial Collective, 2021), la
+        psychologie sociale expérimentale hérite d'un regard colonial de
+        peuplement, évident dans la nomination du problème et dans les solutions
+        de « paix », d'appréciation et de normalisation du statu quo, plutôt que
+        de libération, de justice et des droits internationalement reconnus des
+        Palestiniens.
+      </p>
+
+      <p>
+        Nos résultats ne surprennent pas lorsque nous prenons en compte que les
+        systèmes de production de savoir scientifique sont enchâssés dans des
+        structures de pouvoir qui favorisent les groupes historiquement
+        dominants (par exemple, Alatas, 2003 ; Keim, 2008). Israël figure en
+        haut de la liste des producteurs de recherche dans le monde, la
+        psychologie étant l'un des domaines les plus productifs (Lemarchand et
+        al., 2016). Les pays occidentaux qui produisent le plus de recherche
+        (psychologique) dans le monde sont aussi des alliés d'Israël, Israël
+        étant le plus grand bénéficiaire cumulé de l'aide étrangère américaine
+        depuis la Seconde Guerre mondiale (Congressional Research Service,
+        2022). Pendant ce temps, les psychologies et les récits des peuples du
+        Sud global restent typiquement marginalisés dans la littérature
+        internationale de psychologie sociale (Bou Zeineddine et al., 2022 ;
+        Nyúl et al., 2021). À partir de la présente revue, il est difficile de
+        formuler des affirmations directes sur le lien entre ces facteurs
+        sociopolitiques et le savoir produit en psychologie sociale
+        expérimentale. Cependant, notre constat que presque tous les articles
+        (85 sur 92) incluaient au moins un auteur affilié à une institution
+        israélienne invite certainement ces auteurs à offrir une plus grande
+        réflexivité. Quelles formes de production de savoir sont façonnées par
+        l'affiliation à une institution académique complice de l'occupation
+        (Keller, 2009) ? Pour les auteurs juifs-israéliens qui ont accompli leur
+        service militaire obligatoire, comment l'expérience passée en unité de
+        combat motive-t-elle la recherche sur la réduction de la violence ? De
+        même que nous avons partagé les engagements épistémologiques et
+        décoloniaux guidant cette revue, les psychologues sociaux peuvent
+        partager en toute transparence leur compréhension de la manière dont ils
+        sont situés dans un courant sociopolitique historique, mouvant et
+        oppressif.
+      </p>
+
+      <p>
+        L'une des raisons potentielles du rejet général des conditions
+        structurelles dans la littérature expérimentale est la
+        sous-représentation des participants et des chercheurs palestiniens, qui
+        sont positionnés pour identifier les conséquences victimisantes du
+        colonialisme de peuplement israélien, de l'occupation et de l'apartheid.
+        Néanmoins, mener une recherche dans les mêmes confins conceptuels et
+        sociopolitiques mais avec une plus grande parité dans la représentation
+        des participants ne remettrait pas en cause la colonialité du savoir ;
+        recruter des Palestiniens pour participer à des expériences
+        quantitatives étudiant leurs attitudes à l'égard du conflit intraitable
+        dans lequel ils sont englués présuppose encore un « caractère
+        intraitable ». De plus, l'entreprise entière elle-même est souvent
+        répugnante pour les populations natives qui se souviennent comment la
+        recherche a soutenu le début de leur colonisation (Rua et al., 2022 ;
+        voir aussi Bhatia, 2002 ; Tuck &amp; Yang, 2014). Et beaucoup de
+        Palestiniens résistent à la collaboration avec des chercheurs israéliens
+        basés dans des institutions complices, comme une forme de normalisation
+        qui ne peut se produire comme un véritable partenariat tant que
+        l'occupation persiste (Albzour et al., 2019). Au lieu de cela, la
+        décolonisation conceptuelle exigera de nouvelles théories qui intègrent
+        et informent les efforts d'action collective parmi les Palestiniens et
+        leurs alliés luttant pour la liberté, la justice et l'égalité (par
+        exemple, Hasan-Aslih et al., 2020). Plutôt que le conflit intraitable,
+        une réceptivité plus profonde à la réalité palestinienne pourrait
+        générer une théorisation du contexte israélo-palestinien comme le site
+        contesté d'un projet colonial implacable et en expansion, dans lequel la
+        vie en Palestine historique est principalement menacée par la mise en
+        œuvre d'un régime colonial de peuplement, et non par une animosité
+        juive-israélienne-palestinienne profondément enracinée.
+      </p>
+
+      <p>
+        Cette non-reconnaissance relative de l'occupation dans la littérature
+        expérimentale peut être une forme de non-savoir, ou de « savoir qu'il ne
+        faut pas savoir » (Geissler, 2013). C'est-à-dire que, dans d'autres
+        espaces, les chercheurs reconnaissent et peut-être dénoncent
+        l'occupation et ses effets délétères. Par exemple, un article de revue
+        propose un modèle théorique spécifique, fondé sur le cas israélien, sur
+        la psychologie sociale de l'occupation durable, de sa justification et
+        de sa fin (Halperin et al., 2010). Mais dans la littérature
+        expérimentale, la domination intergroupe durable est euphémisée par des
+        termes comme « asymétrie ». Le fait que l'inclusion de la terminologie
+        et des considérations structurelles puisse basculer entre littérature
+        expérimentale et littérature théorique soulève un point pertinent sur
+        l'étude de la précarité. Parmi ceux qui travaillent depuis des
+        institutions du Nord global et qui sont personnellement opposés à
+        l'occupation, cette position s'exprime dans une seule forme de
+        production disciplinaire. Pourtant, les conventions de la psychologie
+        sociale expérimentale peuvent être si propices à l'abstraction du point
+        zéro que ces mêmes chercheurs peuvent traiter l'occupation comme un
+        secret public qui n'entre pas en ligne de compte dans leurs approches
+        empiriques. Lorsque l'occupation est moins centrale comme
+        caractéristique psychosociale, la chance de comprendre la précarité
+        palestinienne est éclipsée par la richesse de la recherche sur le
+        conflit intergroupe pour laquelle la Palestine est construite comme un
+        site d'étude parfaitement approprié.
+      </p>
+
+      <h2>Conclusion</h2>
+
+      <p>
+        Comme nous l'avons mentionné dans l'introduction, l'une des
+        contributions précieuses des perspectives décoloniales pour le thème de
+        ce numéro spécial est d'orienter les analyses psychosociales vers leur
+        rôle dans la production de la précarité globale. Une perspective
+        décoloniale dément les affirmations modernistes triomphalistes d'une
+        marche régulière vers le progrès et les Lumières en notant la précarité
+        coloniale inhérente à la modernité eurocentrique : une situation
+        d'insécurité ontologique constituée non seulement par l'incertitude
+        matérielle, mais aussi par une incertitude existentielle associée à la
+        destruction de manières de vivre historiquement viables. De ce point de
+        vue, le sous-développement et la précarité des Palestiniens, des peuples
+        autochtones dans d'autres contextes et d'autres personnes qui endurent
+        une dépossession physique et psychologique similaire sont le
+        sous-produit nécessaire, et non accidentel, du développement ou de la
+        sécurité physiques et psychologiques que les colons gagnent par
+        l'occupation de la terre et de l'être (Bulhan, 2015).
+      </p>
+
+      <p>
+        La focale de notre analyse a été une autre contribution des perspectives
+        décoloniales pour le thème du numéro spécial, liée à la colonialité du
+        savoir et à la violence épistémique de la psychologie sociale
+        expérimentale, que nous soutenons être entremêlée à la violence
+        coloniale infligée à la terre et au peuple palestiniens en temps réel.
+        Plutôt que de reproduire l'idée de la psychologie sociale comme une
+        plateforme inhéremment noble ou progressiste pour analyser ou résister à
+        la précarité, nous tournons la lunette analytique sur le champ de la
+        psychologie sociale comme site de production de la précarité. Si nous
+        supposons que (la plupart des) psychologues sociaux qui mènent des
+        recherches sur les relations israélo-palestiniennes le font, au moins en
+        partie, par un désir sincère et profond de promouvoir une paix et une
+        prospérité durables pour toutes les parties concernées, nos résultats
+        mettent en évidence comment l'investigation du contexte peut porter un
+        point de vue colonial qui reflète et sert les intérêts d'une domination
+        en cours. Une psychologie sociale de la précarité plus efficace, dans le
+        cas de la Palestine ou ailleurs, exige une plus grande attention à ces
+        dynamiques de la colonialité du savoir. Nous offrons notre travail comme
+        un pas dans cette direction.
+      </p>
+
+      <h2>Contributions des auteurs</h2>
+
+      <p>
+        <strong>Nader Hakim</strong> : conceptualisation, méthodologie,
+        investigation, curation des données, rédaction – première version ;
+        <strong>Ghina Abi-Ghannam</strong> : conceptualisation, investigation,
+        curation des données, rédaction – première version ;
+        <strong>Rim Saab</strong> : conceptualisation, rédaction – première
+        version ; <strong>Mai Albzour</strong> : rédaction – révision et édition
+        ; <strong>Yara Zebian</strong> : curation des données, investigation ;
+        <strong>Glenn Adams</strong> : rédaction – première version.
+      </p>
+
+      <h2>Conflit d'intérêts</h2>
+
+      <p>Tous les auteurs déclarent n'avoir aucun conflit d'intérêts.</p>
+
+      <h2>Déclaration de disponibilité des données</h2>
+
+      <p>
+        Les données qui soutiennent les résultats de cette étude sont librement
+        disponibles sur l'Open Science Framework et liées dans le manuscrit.
+      </p>
+
+      <h2>ORCID</h2>
+
+      <p>Nader Hakim — https://orcid.org/0000-0003-4449-7795</p>
+
+      <div class="note-bas">
+        <p>
+          <sup>1</sup> Arthur Balfour, secrétaire d'État britannique aux
+          Affaires étrangères, a déclaré que son gouvernement soutenait «
+          l'établissement en Palestine d'un foyer national pour le peuple juif,
+          et emploiera tous ses efforts pour faciliter la réalisation de cet
+          objectif » (Balfour, 1917).
+        </p>
+      </div>
+
+      <h2>Références</h2>
+
+      <p style="font-style: italic; color: #4a4a4a">
+        [La liste des références figure dans le fichier source original ; elle
+        n'était pas incluse dans le texte fourni.]
+      </p>
+
+      <footer class="fin">
+        <p>
+          Traduction française de l'article paru dans
+          <em>British Journal of Social Psychology</em>, 2023, 62 (Suppl. 1),
+          21–38. DOI : 10.1111/bjso.12595.
+        </p>
+      </footer>
+    </div>
+    <script>
+      document
+        .querySelector(".fullscreen-button")
+        .addEventListener("click", function () {
+          if (!document.fullscreenElement) {
+            document.documentElement.requestFullscreen?.();
+          } else {
+            document.exitFullscreen?.();
+          }
+        });
+      document.addEventListener("fullscreenchange", function () {
+        var button = document.querySelector(".fullscreen-button");
+        button.textContent = document.fullscreenElement ? "×" : "⛶";
+        button.setAttribute(
+          "aria-label",
+          document.fullscreenElement
+            ? "Quitter le plein écran"
+            : "Afficher en plein écran",
+        );
+      });
+    </script>
+  </body>
+</html>

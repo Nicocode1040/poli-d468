@@ -1,0 +1,1519 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POLI-D468 — Lexique transversal</title>
+</head>
+<body>
+<AppBlock
+  title="POLI-D468 — Lexique transversal des cadres d’analyse"
+  variant="inline"
+  icon="study"
+>
+  <div id="lex468">
+    <style>
+      #lex468 {
+        font-family:
+          system-ui,
+          -apple-system,
+          sans-serif;
+        color: light-dark(#28332f, #e3e7e5);
+        color-scheme: light dark;
+        font-size: 14px;
+        line-height: 1.55;
+        max-width: 920px;
+        margin: auto;
+        padding: 16px 3px;
+        --muted: light-dark(#66736e, #a1afa9);
+        --line: light-dark(#dce3df, #37433f);
+        --green: light-dark(#276858, #81c7b1);
+        --bg: light-dark(#eff5f1, #1b2c26);
+        --gold: light-dark(#92642d, #deba84);
+        --warm: light-dark(#faf5eb, #30291e);
+      }
+      #lex468 * {
+        box-sizing: border-box;
+      }
+      #lex468 h1 {
+        font-family: Georgia, serif;
+        font-weight: 400;
+        font-size: 31px;
+        line-height: 1.15;
+        letter-spacing: -0.7px;
+        margin: 9px 0;
+      }
+      #lex468 h2 {
+        font-size: 18px;
+        line-height: 1.3;
+        margin: 0;
+        font-weight: 650;
+      }
+      #lex468 h3 {
+        font-size: 14px;
+        margin: 0 0 4px;
+      }
+      #lex468 p {
+        margin: 4px 0 8px;
+      }
+      #lex468 .eyebrow {
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        color: var(--green);
+      }
+      #lex468 .sub {
+        font-size: 12px;
+        color: var(--muted);
+      }
+      #lex468 .intro {
+        padding: 14px 16px;
+        border-left: 3px solid var(--green);
+        background: var(--bg);
+        border-radius: 0 9px 9px 0;
+        margin: 17px 0;
+      }
+      #lex468 .controls {
+        display: flex;
+        gap: 7px;
+        flex-wrap: wrap;
+        margin: 15px 0;
+      }
+      #lex468 button {
+        border: 1px solid var(--line);
+        border-radius: 7px;
+        color: inherit;
+        background: transparent;
+        padding: 8px 11px;
+        font: inherit;
+        font-size: 12px;
+        cursor: pointer;
+      }
+      #lex468 button:hover {
+        background: var(--bg);
+      }
+      #lex468 input {
+        font: inherit;
+        font-size: 14px;
+        width: 100%;
+        padding: 12px 14px;
+        border: 1px solid var(--line);
+        border-radius: 9px;
+        background: transparent;
+        color: inherit;
+        outline-color: var(--green);
+      }
+      #lex468 details.chapter {
+        border-top: 1px solid var(--line);
+      }
+      #lex468 summary {
+        cursor: pointer;
+        list-style: none;
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        padding: 19px 0;
+      }
+      #lex468 summary::-webkit-details-marker {
+        display: none;
+      }
+      #lex468 summary:after {
+        content: "+";
+        margin-left: auto;
+        font-size: 21px;
+        color: var(--muted);
+      }
+      #lex468 details[open] > summary:after {
+        content: "−";
+      }
+      #lex468 .number {
+        font-family: Georgia, serif;
+        font-size: 24px;
+        color: var(--green);
+        flex-shrink: 0;
+      }
+      #lex468 .term {
+        padding: 10px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      #lex468 .term:last-child {
+        border: 0;
+      }
+      #lex468 .term p {
+        margin: 3px 0;
+        font-size: 13.5px;
+      }
+      #lex468 .term b {
+        color: var(--green);
+      }
+      #lex468 .example {
+        font-size: 12.5px;
+        color: var(--muted);
+        padding: 4px 0;
+      }
+      #lex468 .important {
+        background: var(--warm);
+        border-left: 3px solid var(--gold);
+        padding: 12px 15px;
+        border-radius: 0 8px 8px 0;
+        margin: 14px 0;
+        font-size: 13px;
+      }
+      #lex468 .important strong {
+        color: var(--gold);
+      }
+      #lex468 .content {
+        padding-bottom: 20px;
+      }
+      #lex468 .levels {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+        gap: 10px;
+      }
+      #lex468 .level {
+        padding: 14px;
+        border: 1px solid var(--line);
+        border-radius: 11px;
+      }
+      #lex468 .level p {
+        font-size: 13px;
+      }
+      #lex468 .level .n {
+        font-size: 10px;
+        letter-spacing: 1.6px;
+        font-weight: 700;
+        color: var(--green);
+        margin-bottom: 6px;
+      }
+      #lex468 .question {
+        font-weight: 550;
+        font-size: 12.5px;
+        color: var(--green);
+        margin-top: 9px;
+      }
+      #lex468 .flow {
+        max-width: 580px;
+        margin: 16px auto;
+        text-align: center;
+        font-size: 13px;
+      }
+      #lex468 .node {
+        padding: 11px 15px;
+        border: 1px solid var(--line);
+        border-radius: 9px;
+      }
+      #lex468 .node.accent {
+        background: var(--bg);
+        border-color: var(--green);
+      }
+      #lex468 .arrow {
+        font-size: 18px;
+        color: var(--muted);
+        line-height: 26px;
+      }
+      #lex468 .node small {
+        font-size: 11px;
+        color: var(--muted);
+        display: block;
+        margin-bottom: 3px;
+      }
+      #lex468 table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 12.5px;
+        margin: 12px 0;
+      }
+      #lex468 td,
+      #lex468 th {
+        text-align: left;
+        vertical-align: top;
+        padding: 9px 8px;
+        border-bottom: 1px solid var(--line);
+      }
+      #lex468 th {
+        color: var(--green);
+        font-weight: 600;
+        background: var(--bg);
+      }
+      #lex468 .pair {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+        gap: 9px;
+        margin: 12px 0;
+      }
+      #lex468 .pair > div {
+        border: 1px solid var(--line);
+        padding: 13px;
+        border-radius: 9px;
+        font-size: 13px;
+      }
+      #lex468 .pair b {
+        color: var(--green);
+      }
+      #lex468 .foot {
+        font-size: 11.5px;
+        color: var(--muted);
+        border-top: 1px solid var(--line);
+        padding: 14px 0;
+      }
+      #lex468 [hidden] {
+        display: none !important;
+      }
+      #lex468:fullscreen {
+        background: light-dark(#fff, #171b19);
+        overflow: auto;
+        padding: 30px max(20px, calc((100vw - 850px) / 2));
+        max-width: none;
+      }
+    </style>
+    <div class="eyebrow">POLI-D468 · PSYCHOLOGIE POLITIQUE</div>
+    <h1>Lexique transversal<br />des cadres d'analyse</h1>
+    <div class="sub">
+      Willem Doise · Ghina Abi-Ghannam · Méthodologie de la recherche
+    </div>
+    <div class="intro">
+      Trois opérations structurent l'analyse d'une recherche en psychologie
+      politique : identifier ce qui est construit comme problème, localiser le
+      mécanisme explicatif et examiner les conditions de production de la
+      connaissance.
+    </div>
+    <input
+      id="lexsearch"
+      placeholder="Rechercher un concept, un auteur, un exemple…"
+      aria-label="Rechercher un concept"
+    />
+    <div class="controls">
+      <button
+        onclick="
+          document
+            .querySelectorAll('#lex468 details')
+            .forEach((d) => (d.open = true))
+        "
+      >
+        Tout déplier
+      </button>
+      <button
+        onclick="
+          document
+            .querySelectorAll('#lex468 details')
+            .forEach((d) => (d.open = false))
+        "
+      >
+        Tout replier
+      </button>
+      <button id="lexfull">⛶ Plein écran</button>
+    </div>
+    <div id="lexstatus" class="sub"></div>
+
+    <details class="chapter" open>
+      <summary>
+        <span class="number">01</span>
+        <h2>La construction de l'explication scientifique</h2>
+      </summary>
+      <div class="content">
+        <div class="term">
+          <b>Objet de recherche</b>
+          <p>
+            Phénomène constitué comme problème scientifique à partir d'un cadre
+            théorique. Sa délimitation implique une sélection des dimensions
+            jugées pertinentes.
+          </p>
+        </div>
+        <div class="term">
+          <b>Problématisation</b>
+          <p>
+            Opération intellectuelle qui transforme une situation en problème de
+            recherche en déterminant ce qui demande une explication, ce qui est
+            tenu pour acquis et ce qui demeure hors du champ de l'analyse.
+          </p>
+        </div>
+        <div class="term">
+          <b>Question de recherche</b>
+          <p>
+            Interrogation qui délimite le phénomène étudié et la connaissance
+            recherchée.
+          </p>
+        </div>
+        <div class="term">
+          <b>Explanandum</b>
+          <p>Phénomène dont on cherche à rendre compte.</p>
+          <div class="example">
+            Ex. La conservation de nombreux biens personnels dans une station de
+            métro.
+          </div>
+        </div>
+        <div class="term">
+          <b>Explanans</b>
+          <p>
+            Ensemble des propositions, facteurs et mécanismes mobilisés pour
+            expliquer le phénomène.
+          </p>
+          <div class="example">
+            Ex. L'absence de logement et de moyens sécurisés de stockage.
+          </div>
+        </div>
+        <div class="term">
+          <b>Variable indépendante — VI</b>
+          <p>
+            Variable dont on examine la relation avec une variable dépendante.
+            Elle peut être manipulée expérimentalement ou simplement observée.
+          </p>
+        </div>
+        <div class="term">
+          <b>Variable dépendante — VD</b>
+          <p>
+            Variable dont on cherche à expliquer les variations. Elle constitue
+            une traduction empirique de tout ou partie du phénomène étudié.
+          </p>
+        </div>
+        <div class="term">
+          <b>Hypothèse</b>
+          <p>
+            Proposition théoriquement fondée et empiriquement testable
+            concernant une relation entre des phénomènes.
+          </p>
+        </div>
+        <div class="term">
+          <b>Mécanisme explicatif</b>
+          <p>
+            Processus par lequel un facteur est supposé produire, renforcer,
+            atténuer ou modifier un phénomène.
+          </p>
+        </div>
+        <div class="term">
+          <b>Locus causal</b>
+          <p>
+            Lieu théorique où le chercheur situe les déterminants d'un
+            phénomène. Il peut être individuel, interactionnel, positionnel ou
+            idéologique.
+          </p>
+        </div>
+        <div class="term">
+          <b>Opérationnalisation</b>
+          <p>
+            Transformation d'un concept théorique en indicateurs observables ou
+            mesurables.
+          </p>
+        </div>
+        <div class="term">
+          <b>Protocole de recherche</b>
+          <p>
+            Ensemble des procédures retenues pour produire, recueillir et
+            analyser les données.
+          </p>
+        </div>
+        <div class="important">
+          <strong>Où localiser l'explication chez Doise ?</strong><br />Il faut
+          examiner la proposition théorique qui rend intelligible la relation
+          entre les variables. Le nom de la VI, celui de la VD ou la question de
+          recherche ne permettent pas toujours de déterminer le niveau
+          explicatif.
+        </div>
+        <div class="flow">
+          <div class="node">
+            <small>VI</small><strong>Absence de logement stable</strong>
+          </div>
+          <div class="arrow">↓</div>
+          <div class="node accent">
+            <small>MÉCANISME EXPLICATIF · NIVEAU 3</small>La position sociale
+            limite l'accès à des espaces sécurisés permettant de conserver ses
+            possessions.
+          </div>
+          <div class="arrow">↓</div>
+          <div class="node">
+            <small>VD</small
+            ><strong>Quantité de biens conservés auprès de soi</strong>
+          </div>
+        </div>
+      </div>
+    </details>
+
+    <details class="chapter" open>
+      <summary>
+        <span class="number">02</span>
+        <h2>Les prédicteurs et les attributions</h2>
+      </summary>
+      <div class="content">
+        <div class="term">
+          <b>Prédicteur</b>
+          <p>
+            Variable utilisée pour rendre compte des variations d'une autre
+            variable ou pour anticiper sa valeur. Son pouvoir prédictif ne
+            suffit pas à établir une relation causale.
+          </p>
+        </div>
+        <div class="term">
+          <b>Disposition</b>
+          <p>
+            Tendance relativement durable attribuée à un individu, susceptible
+            de se manifester dans différentes circonstances.
+          </p>
+        </div>
+        <div class="term">
+          <b>Prédicteurs dispositionnels</b>
+          <p>
+            Caractéristiques individuelles relativement stables mobilisées pour
+            prédire ou expliquer une conduite. Elles peuvent relever de la
+            personnalité, des orientations psychologiques, des croyances
+            intériorisées ou de certaines tendances motivationnelles.
+          </p>
+          <div class="example">
+            Ex. Agressivité dispositionnelle, impulsivité, autoritarisme,
+            orientation à la dominance sociale, besoin de clôture cognitive.
+          </div>
+        </div>
+        <div class="term">
+          <b>Prédicteurs situationnels</b>
+          <p>
+            Caractéristiques de l'environnement immédiat susceptibles de
+            modifier la probabilité d'une conduite.
+          </p>
+          <div class="example">
+            Ex. Provocation, configuration d'une interaction, présence d'un
+            public, compétition immédiate.
+          </div>
+        </div>
+        <div class="term">
+          <b>Prédicteurs positionnels</b>
+          <p>
+            Variables représentant les positions différenciées des individus ou
+            des groupes dans les rapports sociaux.
+          </p>
+          <div class="example">
+            Ex. Statut institutionnel, position hiérarchique, accès différencié
+            aux ressources, position dominante ou dominée.
+          </div>
+        </div>
+        <div class="term">
+          <b>Prédicteurs contextuels</b>
+          <p>
+            Caractéristiques de l'environnement social, politique, économique ou
+            historique dans lequel se déploient les conduites. Cette catégorie
+            peut recouvrir plusieurs niveaux de Doise.
+          </p>
+          <div class="example">
+            Ex. Occupation militaire, régime politique, ségrégation
+            résidentielle, politiques publiques.
+          </div>
+        </div>
+        <div class="term">
+          <b>Attribution dispositionnelle</b>
+          <p>
+            Explication d'une conduite par les propriétés supposées de son
+            auteur.
+          </p>
+        </div>
+        <div class="term">
+          <b>Attribution situationnelle</b>
+          <p>
+            Explication d'une conduite par les circonstances dans lesquelles
+            elle apparaît.
+          </p>
+        </div>
+        <div class="term">
+          <b>Erreur fondamentale d'attribution — Ross</b>
+          <p>
+            Tendance à surestimer les déterminants dispositionnels et à
+            sous-estimer les déterminants situationnels dans l'explication des
+            conduites d'autrui.
+          </p>
+        </div>
+        <div class="term">
+          <b>Erreur ultime d'attribution — Pettigrew</b>
+          <p>
+            Biais intergroupe conduisant notamment à expliquer les conduites
+            négatives de l'exogroupe par des dispositions internes et ses
+            conduites positives par des circonstances particulières.
+          </p>
+        </div>
+        <div class="important">
+          <strong>Articulation avec Abi-Ghannam</strong><br />Le problème
+          apparaît lorsqu'une recherche privilégie systématiquement les
+          prédicteurs dispositionnels pour expliquer la violence d'un groupe et
+          les déterminants contextuels pour expliquer celle d'un autre.
+          L'asymétrie peut ainsi être incorporée dès la sélection des variables
+          explicatives.
+        </div>
+        <div class="pair">
+          <div>
+            <b>Explication dispositionnelle</b>
+            <p>
+              La population soutient la violence en raison de son agressivité ou
+              de son orientation idéologique supposée.
+            </p>
+          </div>
+          <div>
+            <b>Explication contextuelle</b>
+            <p>
+              La population soutient la violence en réaction à une menace, à une
+              expérience de domination ou à une situation d'insécurité.
+            </p>
+          </div>
+        </div>
+        <div class="sub">
+          Ces formulations illustrent des hypothèses explicatives distinctes.
+          Elles ne constituent pas des résultats empiriques.
+        </div>
+      </div>
+    </details>
+
+    <details class="chapter" open>
+      <summary>
+        <span class="number">03</span>
+        <h2>Les quatre niveaux d'explication de Doise</h2>
+      </summary>
+      <div class="content">
+        <div class="levels">
+          <div class="level">
+            <div class="n">NIVEAU 01</div>
+            <h3>Intra-individuel</h3>
+            <p>
+              Processus par lesquels l'individu organise ses perceptions, ses
+              évaluations et ses comportements.
+            </p>
+            <p>
+              <strong>Mécanismes</strong><br />Cognition, émotions, motivations,
+              dispositions, biais perceptifs.
+            </p>
+            <div class="example">
+              Une personne conserve ses possessions en raison d'une forte
+              anxiété à l'idée de les perdre.
+            </div>
+            <div class="question">
+              Quel mécanisme psychologique interne explique la conduite ?
+            </div>
+          </div>
+          <div class="level">
+            <div class="n">NIVEAU 02</div>
+            <h3>Interindividuel et situationnel</h3>
+            <p>
+              Dynamique des interactions immédiates, indépendamment des
+              positions sociales préexistantes des participants.
+            </p>
+            <p>
+              <strong>Mécanismes</strong><br />Coopération, compétition,
+              influence réciproque, configuration situationnelle.
+            </p>
+            <div class="example">
+              La concurrence pour un espace abrité conduit chacun à délimiter
+              son territoire avec ses possessions.
+            </div>
+            <div class="question">
+              Que produit la configuration de l'interaction ?
+            </div>
+          </div>
+          <div class="level">
+            <div class="n">NIVEAU 03</div>
+            <h3>Positionnel</h3>
+            <p>
+              Influence des positions sociales différenciées que les individus
+              occupent préalablement à l'interaction.
+            </p>
+            <p>
+              <strong>Mécanismes</strong><br />Statut, pouvoir, hiérarchie,
+              dépendance institutionnelle, accès aux ressources.
+            </p>
+            <div class="example">
+              L'exclusion du marché du logement impose de conserver ses biens
+              dans l'espace public.
+            </div>
+            <div class="question">
+              Que permet ou impose la position occupée dans les rapports sociaux
+              ?
+            </div>
+          </div>
+          <div class="level">
+            <div class="n">NIVEAU 04</div>
+            <h3>Idéologique</h3>
+            <p>
+              Systèmes collectifs de croyances, de valeurs et de représentations
+              qui structurent et légitiment les rapports sociaux.
+            </p>
+            <p>
+              <strong>Mécanismes</strong><br />Normes, idéologies,
+              naturalisation, méritocratie, représentations sociales.
+            </p>
+            <div class="example">
+              Une conception méritocratique de la pauvreté légitime
+              l'attribution de la précarité à un manque de volonté.
+            </div>
+            <div class="question">
+              Quel système de significations rend cette interprétation légitime
+              ?
+            </div>
+          </div>
+        </div>
+        <div class="term">
+          <b>Interchangeabilité des individus</b>
+          <p>
+            Principe du deuxième niveau. Les acteurs peuvent être remplacés par
+            d'autres occupants des mêmes rôles situationnels sans modifier le
+            principe de l'explication. Leurs positions sociales préexistantes
+            sont neutralisées dans le raisonnement.
+          </p>
+        </div>
+        <div class="term">
+          <b>Catégorie sociale</b>
+          <p>
+            Ensemble de personnes regroupées selon un critère socialement
+            pertinent.
+          </p>
+        </div>
+        <div class="term">
+          <b>Position sociale</b>
+          <p>
+            Place occupée dans un ensemble de rapports sociaux, impliquant des
+            possibilités, des contraintes et des ressources différenciées.
+          </p>
+        </div>
+        <div class="term">
+          <b>Statut</b>
+          <p>
+            Position associée à des droits, des obligations, des attentes ou un
+            degré de reconnaissance sociale.
+          </p>
+        </div>
+        <div class="term">
+          <b>Identité sociale — Tajfel</b>
+          <p>
+            Partie du concept de soi issue de la connaissance de ses
+            appartenances sociales ainsi que de la valeur et de la signification
+            émotionnelle qui leur sont associées.
+          </p>
+        </div>
+        <div class="important">
+          <strong
+            >Le niveau positionnel dépasse les catégories
+            démographiques.</strong
+          ><br />Être une femme, un homme, un étudiant ou une personne sans
+          domicile identifie une catégorie. L'explication devient positionnelle
+          lorsque les rapports sociaux associés à cette appartenance
+          interviennent dans le mécanisme explicatif.
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Énoncé</th>
+              <th>Localisation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Ils agissent ainsi parce qu'ils manquent d'ambition.</td>
+              <td>Intra-individuelle</td>
+            </tr>
+            <tr>
+              <td>Ils agissent ainsi parce qu'ils sont mis en compétition.</td>
+              <td>Situationnelle</td>
+            </tr>
+            <tr>
+              <td>
+                Ils agissent ainsi parce que leur statut limite leurs droits.
+              </td>
+              <td>Positionnelle</td>
+            </tr>
+            <tr>
+              <td>
+                Cette conduite est condamnée parce qu'elle contrevient à une
+                conception collective du mérite.
+              </td>
+              <td>Idéologique</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="important">
+          <strong>Deux distinctions essentielles</strong><br />Une disposition
+          générale ne relève pas automatiquement du niveau situationnel sous
+          prétexte qu'elle est généralisable. De même, un jugement moral
+          individuel ne relève du niveau idéologique que si l'explication
+          mobilise les systèmes collectifs de valeurs qui le structurent.
+        </div>
+      </div>
+    </details>
+
+    <details class="chapter" open>
+      <summary>
+        <span class="number">04</span>
+        <h2>Addition, articulation et dépendance</h2>
+      </summary>
+      <div class="content">
+        <div class="term">
+          <b>Addition</b>
+          <p>
+            Juxtaposition de plusieurs facteurs explicatifs dont chacun apporte
+            une contribution distincte, sans expliciter la manière dont leurs
+            mécanismes se conditionnent.
+          </p>
+        </div>
+        <div class="flow">
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(3, 1fr);
+              gap: 5px;
+            "
+          >
+            <div class="node" style="padding: 10px 3px">
+              <small>N1</small>Anxiété
+            </div>
+            <div class="node" style="padding: 10px 3px">
+              <small>N3</small>Précarité
+            </div>
+            <div class="node" style="padding: 10px 3px">
+              <small>N4</small>Normes
+            </div>
+          </div>
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(3, 1fr);
+              font-size: 23px;
+              color: var(--muted);
+            "
+          >
+            <div>↘</div>
+            <div>↓</div>
+            <div>↙</div>
+          </div>
+          <div class="node">Conduite observée</div>
+        </div>
+        <div class="term">
+          <b>Articulation — Doise</b>
+          <p>
+            Mise en relation de processus relevant de plusieurs niveaux
+            d'explication, de manière à montrer comment les uns conditionnent,
+            produisent ou transforment les autres.
+          </p>
+        </div>
+        <div class="flow">
+          <div class="node">
+            <small>NIVEAU 4 · IDÉOLOGIQUE</small>Représentation méritocratique
+            de la pauvreté
+          </div>
+          <div class="arrow">↓</div>
+          <div class="node">
+            <small>NIVEAU 3 · POSITIONNEL</small>Légitimation de conditions
+            restrictives d'accès aux aides
+          </div>
+          <div class="arrow">↓</div>
+          <div class="node">
+            <small>NIVEAU 1 · INTRA-INDIVIDUEL</small>Insécurité et anxiété
+            liées à la perte de ses possessions
+          </div>
+          <div class="arrow">↓</div>
+          <div class="node accent">Conservation des biens auprès de soi</div>
+        </div>
+        <div class="sub">Exemple hypothétique d'articulation multiniveau.</div>
+        <div class="term">
+          <b>Médiation</b>
+          <p>
+            Un mécanisme intermédiaire transmet tout ou partie de l'effet
+            supposé d'une variable sur une autre.
+          </p>
+          <div class="example">
+            Précarité → insécurité psychologique → conservation des biens.
+          </div>
+        </div>
+        <div class="term">
+          <b>Modération</b>
+          <p>
+            Une variable modifie l'intensité ou la direction de la relation
+            entre deux autres variables.
+          </p>
+          <div class="example">
+            La peur de perdre ses possessions pourrait davantage conduire à les
+            conserver auprès de soi lorsque l'accès au stockage est limité.
+          </div>
+        </div>
+        <div class="term">
+          <b>Interaction statistique</b>
+          <p>
+            Situation dans laquelle l'effet estimé d'une variable dépend de la
+            valeur prise par une autre variable, sur l'échelle considérée.
+          </p>
+        </div>
+        <div class="term">
+          <b>Bidirectionnalité</b>
+          <p>
+            Relation dans laquelle deux phénomènes exercent des influences
+            réciproques. Les structures politiques façonnent les conduites
+            psychologiques, lesquelles peuvent à leur tour reproduire ou
+            transformer ces structures.
+          </p>
+        </div>
+        <div class="important">
+          <strong>Critère d'articulation</strong><br />Il faut pouvoir préciser
+          ce qu'un niveau fait au fonctionnement d'un autre. La présence de
+          plusieurs niveaux dans une analyse ne garantit pas leur articulation.
+        </div>
+      </div>
+    </details>
+
+    <details class="chapter" open>
+      <summary>
+        <span class="number">05</span>
+        <h2>Réductionnisme et psychologisation</h2>
+      </summary>
+      <div class="content">
+        <div class="term">
+          <b>Réductionnisme</b>
+          <p>
+            Réduction d'un phénomène complexe à un ensemble restreint de
+            déterminants auxquels est accordée une portée explicative excessive,
+            au détriment d'autres dimensions pertinentes.
+          </p>
+        </div>
+        <div class="term">
+          <b>Psychologisation</b>
+          <p>
+            Erreur de localisation consistant à attribuer aux caractéristiques
+            psychologiques des individus des phénomènes dont les déterminants
+            pertinents se situent également dans les rapports sociaux,
+            institutionnels, politiques ou historiques.
+          </p>
+        </div>
+        <div class="term">
+          <b>Individualisation</b>
+          <p>
+            Déplacement de la responsabilité explicative ou pratique vers les
+            individus. Les interventions envisagées portent alors
+            prioritairement sur leurs attitudes ou leurs comportements.
+          </p>
+        </div>
+        <div class="term">
+          <b>Essentialisation</b>
+          <p>
+            Attribution à une catégorie sociale de propriétés supposées
+            intrinsèques, homogènes et relativement immuables.
+          </p>
+          <div class="example">
+            Expliquer une conduite contemporaine par une prétendue disposition
+            ancestrale commune à tous les membres d'une population.
+          </div>
+        </div>
+        <div class="term">
+          <b>Naturalisation</b>
+          <p>
+            Présentation d'une réalité historiquement et socialement constituée
+            comme nécessaire, naturelle ou allant de soi.
+          </p>
+        </div>
+        <div class="term">
+          <b>Décontextualisation</b>
+          <p>
+            Extraction d'une conduite de ses conditions historiques, politiques,
+            matérielles ou relationnelles de production.
+          </p>
+        </div>
+        <div class="term">
+          <b>Dépolitisation</b>
+          <p>
+            Reformulation d'un problème politique en problème principalement
+            individuel, moral, technique ou comportemental, rendant moins
+            visibles les rapports de pouvoir qui le structurent.
+          </p>
+        </div>
+        <div class="term">
+          <b>Cadre individuel</b>
+          <p>
+            Approche privilégiant les propriétés, les perceptions, les
+            motivations et les comportements des individus comme unités
+            d'explication et d'intervention.
+          </p>
+        </div>
+        <div class="term">
+          <b>Cadre systémique</b>
+          <p>
+            Approche qui examine la production et la reproduction d'un phénomène
+            à travers les institutions, les règles, les interdépendances et la
+            distribution des ressources et du pouvoir.
+          </p>
+        </div>
+        <div class="important">
+          <strong>Réduction analytique et réductionnisme</strong><br />Toute
+          recherche sélectionne certaines dimensions du réel. Cette sélection
+          devient réductionniste lorsque les conclusions excèdent ce que le
+          cadre retenu permet effectivement d'expliquer ou lorsque des
+          dimensions constitutives du phénomène sont évacuées.
+        </div>
+      </div>
+    </details>
+
+    <details class="chapter" open>
+      <summary>
+        <span class="number">06</span>
+        <h2>Abi-Ghannam — La production de la connaissance</h2>
+      </summary>
+      <div class="content">
+        <div class="term">
+          <b>Cadrage — Framing</b>
+          <p>
+            Sélection et organisation des dimensions d'une réalité qui orientent
+            la définition du problème, ses causes pertinentes, son évaluation et
+            les solutions envisageables.
+          </p>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Cadrage</th>
+              <th>Objet constitué en problème</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Esthétique</td>
+              <td>Le désordre visuel dans les stations.</td>
+            </tr>
+            <tr>
+              <td>Sécuritaire</td>
+              <td>Les risques associés à l'occupation des espaces publics.</td>
+            </tr>
+            <tr>
+              <td>Sanitaire</td>
+              <td>L'exposition aux maladies et aux conditions insalubres.</td>
+            </tr>
+            <tr>
+              <td>Institutionnel</td>
+              <td>L'insuffisance des dispositifs d'accueil.</td>
+            </tr>
+            <tr>
+              <td>Politique</td>
+              <td>Les conditions de production de la précarité.</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="term">
+          <b>Asymétrie explicative</b>
+          <p>
+            Application de principes explicatifs différents à des conduites
+            comparables selon l'identité de leurs auteurs, sans justification
+            théorique suffisante.
+          </p>
+        </div>
+        <div class="term">
+          <b>Asymétrie d'opérationnalisation</b>
+          <p>
+            Utilisation d'indicateurs non équivalents pour mesurer un concept
+            supposé identique auprès de plusieurs populations.
+          </p>
+        </div>
+        <div class="term">
+          <b>Asymétrie normative</b>
+          <p>
+            Application de critères de jugement différents à des conduites
+            comparables, notamment dans l'attribution de leur légitimité ou de
+            leur caractère défensif.
+          </p>
+        </div>
+        <div class="term">
+          <b>Psychologisation de la violence</b>
+          <p>
+            Explication de la violence politique par des dispositions, des
+            motivations ou des états psychologiques qui tend à évacuer les
+            rapports historiques et matériels dans lesquels elle s'inscrit.
+          </p>
+        </div>
+        <div class="term">
+          <b>Anti-knowledge</b>
+          <p>
+            Dans le cadre de l'étude de la violence politique, obstacle à la
+            production de connaissances qui apparaît notamment lorsque la
+            recherche des conditions explicatives d'une conduite est assimilée à
+            sa justification ou à son acceptation morale.
+          </p>
+        </div>
+        <div class="term">
+          <b>Production d'ignorance</b>
+          <p>
+            Processus par lequel un dispositif de recherche produit des
+            connaissances sur certaines dimensions d'un phénomène tout en
+            contribuant à rendre d'autres dimensions durablement invisibles.
+          </p>
+        </div>
+        <div class="term">
+          <b>Horizon d'intervention</b>
+          <p>
+            Ensemble des transformations rendues envisageables par la manière
+            dont un problème et ses causes ont été définis.
+          </p>
+          <div class="example">
+            Une explication centrée sur les attitudes invite à modifier les
+            attitudes. Une explication centrée sur les rapports institutionnels
+            invite à transformer les institutions.
+          </div>
+        </div>
+        <div class="important">
+          <strong>Quatre opérations à dissocier</strong><br />Expliquer les
+          causes d'une conduite, comprendre sa signification pour les acteurs,
+          la justifier moralement et la soutenir politiquement constituent
+          quatre opérations intellectuelles distinctes.
+        </div>
+      </div>
+    </details>
+
+    <details class="chapter" open>
+      <summary>
+        <span class="number">07</span>
+        <h2>La critique méthodologique des mesures</h2>
+      </summary>
+      <div class="content">
+        <div class="term">
+          <b>Item</b>
+          <p>
+            Question ou proposition élémentaire soumise au répondant dans un
+            instrument de mesure.
+          </p>
+        </div>
+        <div class="term">
+          <b>Construit</b>
+          <p>
+            Concept théorique que le chercheur cherche à appréhender
+            empiriquement, par exemple l'agressivité, l'identification nationale
+            ou le soutien à la violence.
+          </p>
+        </div>
+        <div class="term">
+          <b>Biais de formulation — Wording bias</b>
+          <p>
+            Influence introduite par les termes employés ou par la construction
+            d'une question.
+          </p>
+        </div>
+        <div class="term">
+          <b>Question orientée — Leading question</b>
+          <p>Question dont la formulation encourage une certaine réponse.</p>
+        </div>
+        <div class="term">
+          <b>Question chargée — Loaded question</b>
+          <p>
+            Question incorporant un présupposé contestable que le répondant peut
+            être amené à accepter implicitement.
+          </p>
+        </div>
+        <div class="term">
+          <b>Question à double objet — Double-barrelled question</b>
+          <p>
+            Item réunissant plusieurs propositions susceptibles de recevoir des
+            réponses différentes.
+          </p>
+        </div>
+        <div class="term">
+          <b>Présupposé justificatif</b>
+          <p>
+            Expression descriptive désignant l'incorporation, dans la
+            formulation même d'une question, d'un élément susceptible de
+            légitimer la conduite dont on cherche à mesurer l'acceptation.
+          </p>
+        </div>
+        <div class="term">
+          <b>Effet de cadrage — Framing effect</b>
+          <p>
+            Variation des réponses attribuable à la manière dont une information
+            ou un problème est présenté.
+          </p>
+        </div>
+        <div class="term">
+          <b>Validité de construit</b>
+          <p>
+            Degré auquel les données et le raisonnement théorique soutiennent
+            l'interprétation d'une mesure comme indicateur du concept étudié.
+          </p>
+        </div>
+        <div class="term">
+          <b>Équivalence de mesure</b>
+          <p>
+            Degré auquel un instrument permet de mesurer un même construit de
+            manière comparable entre plusieurs populations.
+          </p>
+        </div>
+        <div class="term">
+          <b>Confusion — Confounding</b>
+          <p>
+            Situation dans laquelle les effets de plusieurs facteurs ne peuvent
+            être distingués adéquatement.
+          </p>
+        </div>
+        <div class="term">
+          <b>Biais de sélection</b>
+          <p>
+            Distorsion introduite par les modalités de sélection des
+            observations, des populations ou des participants.
+          </p>
+        </div>
+        <div class="term">
+          <b>Biais de variable omise</b>
+          <p>
+            Distorsion de l'effet estimé d'une variable lorsque certaines
+            conditions sont réunies, notamment lorsqu'un déterminant pertinent
+            de la VD est omis et associé à la VI étudiée.
+          </p>
+        </div>
+        <div class="term">
+          <b>Raisonnement circulaire</b>
+          <p>
+            Raisonnement dans lequel la conclusion est déjà présupposée par les
+            prémisses censées l'établir.
+          </p>
+        </div>
+        <div class="term">
+          <b>Tautologie</b>
+          <p>
+            Proposition vraie en vertu de sa seule forme logique. En
+            méthodologie, le terme désigne aussi, de manière plus large, une
+            explication qui reformule le phénomène à expliquer sans apporter de
+            mécanisme indépendant.
+          </p>
+        </div>
+        <div class="important">
+          <strong>Précaution terminologique</strong><br />Une
+          opérationnalisation orientée, une mesure inadéquate ou un protocole
+          asymétrique ne démontrent pas à eux seuls une intention de
+          falsification. La critique porte d'abord sur les propriétés
+          observables du dispositif.
+        </div>
+      </div>
+    </details>
+
+    <details class="chapter" open>
+      <summary>
+        <span class="number">08</span>
+        <h2>Application — Mesurer le soutien à la violence</h2>
+      </summary>
+      <div class="content">
+        <p>
+          Considérons deux formulations fictives destinées à illustrer les
+          problèmes de comparabilité étudiés dans le cadre d'Abi-Ghannam.
+        </p>
+        <div class="pair">
+          <div>
+            <b>Population A</b>
+            <p>
+              « Soutenez-vous le recours à la violence contre le groupe B ? »
+            </p>
+          </div>
+          <div>
+            <b>Population B</b>
+            <p>
+              « Soutenez-vous une intervention contre le groupe A pour protéger
+              votre population d'une menace imminente ? »
+            </p>
+          </div>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Dimension</th>
+              <th>Population A</th>
+              <th>Population B</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Qualification</td>
+              <td>Violence</td>
+              <td>Intervention</td>
+            </tr>
+            <tr>
+              <td>Temporalité</td>
+              <td>Générale</td>
+              <td>Circonstanciée</td>
+            </tr>
+            <tr>
+              <td>Contexte</td>
+              <td>Absent</td>
+              <td>Menace imminente</td>
+            </tr>
+            <tr>
+              <td>Finalité</td>
+              <td>Indéterminée</td>
+              <td>Protection</td>
+            </tr>
+            <tr>
+              <td>Justification</td>
+              <td>Absente</td>
+              <td>Incorporée</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="important">
+          <strong
+            >Une partie de l'explication est incorporée à la mesure.</strong
+          ><br />Le second répondant est invité à évaluer une conduite déjà
+          présentée comme une réponse protectrice à une menace. L'instrument
+          modifie ainsi les conditions dans lesquelles le jugement est
+          sollicité.
+        </div>
+        <div class="term">
+          <b>Disposition générale et appréciation circonstanciée</b>
+          <p>
+            La première mesure une tendance supposée transversale à plusieurs
+            situations. La seconde porte sur une conduite particulière inscrite
+            dans des circonstances déterminées. Leur comparaison directe pose un
+            problème d'équivalence.
+          </p>
+        </div>
+        <div class="term">
+          <b>Soutien personnel et évaluation morale</b>
+          <p>
+            Soutenir personnellement une conduite et la considérer comme
+            moralement admissible constituent deux construits distincts. Une
+            personne peut reconnaître la légitimité d'une conduite sans
+            souhaiter la soutenir ou y participer.
+          </p>
+        </div>
+        <div class="term">
+          <b>Confusion entre population et formulation</b>
+          <p>
+            Lorsque chaque groupe reçoit exclusivement une formulation
+            différente, l'écart de réponses observé ne permet pas d'isoler
+            l'effet de l'appartenance de celui de la formulation.
+          </p>
+        </div>
+        <div class="term">
+          <b>Application de Doise</b>
+          <p>
+            La comparaison des items renseigne sur la construction des mesures.
+            Pour identifier un niveau de Doise, il faut encore connaître les
+            mécanismes théoriques proposés pour expliquer les réponses
+            recueillies.
+          </p>
+        </div>
+      </div>
+    </details>
+
+    <details class="chapter" open>
+      <summary>
+        <span class="number">09</span>
+        <h2>Articuler Doise et Abi-Ghannam</h2>
+      </summary>
+      <div class="content">
+        <div class="flow">
+          <div class="node accent">
+            <small>ABI-GHANNAM · CONSTRUCTION</small
+            ><strong>Qu'est-ce qui est constitué en problème ?</strong
+            ><br />Pour qui ? Quelles dimensions sont écartées ?
+          </div>
+          <div class="arrow">↓</div>
+          <div class="node">
+            <small>DOISE · LOCALISATION</small
+            ><strong>Où réside l'explication ?</strong><br />Quel mécanisme
+            relie les déterminants au phénomène ?
+          </div>
+          <div class="arrow">↓</div>
+          <div class="node">
+            <small>DOISE · ARTICULATION</small
+            ><strong>Comment les niveaux se conditionnent-ils ?</strong
+            ><br />Quel processus transforme le fonctionnement d'un autre ?
+          </div>
+          <div class="arrow">↓</div>
+          <div class="node accent">
+            <small>ABI-GHANNAM · OPÉRATIONNALISATION</small
+            ><strong>Que mesure-t-on effectivement ?</strong><br />Les objets
+            comparés sont-ils construits de manière équivalente ?
+          </div>
+          <div class="arrow">↓</div>
+          <div class="node accent">
+            <small>CONSÉQUENCES POLITIQUES</small
+            ><strong>Sur qui ou sur quoi est-il proposé d'agir ?</strong
+            ><br />Quelles transformations demeurent hors du champ des solutions
+            ?
+          </div>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th></th>
+              <th>Mesure adéquate</th>
+              <th>Mesure biaisée</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Addition</strong></td>
+              <td>Facteurs correctement mesurés et juxtaposés.</td>
+              <td>
+                Juxtaposition de facteurs construits de manière problématique.
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Articulation</strong></td>
+              <td>Relation multiniveau reposant sur des mesures adéquates.</td>
+              <td>
+                Articulation théoriquement sophistiquée reposant sur des mesures
+                problématiques.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="important">
+          <strong>Indépendance relative des deux critères</strong><br />Une
+          recherche peut articuler plusieurs niveaux de Doise tout en
+          reproduisant les asymétries critiquées par Abi-Ghannam. Une recherche
+          limitée à un seul niveau peut également être rigoureuse si elle
+          délimite correctement la portée de ses conclusions.
+        </div>
+      </div>
+    </details>
+
+    <details class="chapter" open>
+      <summary>
+        <span class="number">10</span>
+        <h2>Grille de lecture pour l'examen</h2>
+      </summary>
+      <div class="content">
+        <table>
+          <thead>
+            <tr>
+              <th>Concept</th>
+              <th>Question diagnostique</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Explanandum</td>
+              <td>Que cherche-t-on à expliquer ?</td>
+            </tr>
+            <tr>
+              <td>Explanans</td>
+              <td>Par quoi cherche-t-on à l'expliquer ?</td>
+            </tr>
+            <tr>
+              <td>Prédicteur</td>
+              <td>
+                Quelle variable permet d'anticiper les variations observées ?
+              </td>
+            </tr>
+            <tr>
+              <td>Disposition</td>
+              <td>
+                Quelle tendance relativement stable est attribuée à l'individu ?
+              </td>
+            </tr>
+            <tr>
+              <td>Doise</td>
+              <td>Où réside le mécanisme explicatif ?</td>
+            </tr>
+            <tr>
+              <td>Articulation</td>
+              <td>Comment un niveau conditionne-t-il un autre niveau ?</td>
+            </tr>
+            <tr>
+              <td>Psychologisation</td>
+              <td>La cause est-elle abusivement localisée dans l'individu ?</td>
+            </tr>
+            <tr>
+              <td>Réductionnisme</td>
+              <td>Quelles dimensions pertinentes sont évacuées ?</td>
+            </tr>
+            <tr>
+              <td>Cadrage</td>
+              <td>Comment la réalité est-elle constituée en problème ?</td>
+            </tr>
+            <tr>
+              <td>Opérationnalisation</td>
+              <td>Comment le concept est-il traduit en mesure ?</td>
+            </tr>
+            <tr>
+              <td>Asymétrie</td>
+              <td>
+                Les mêmes exigences explicatives et normatives sont-elles
+                appliquées ?
+              </td>
+            </tr>
+            <tr>
+              <td>Validité de construit</td>
+              <td>Mesure-t-on effectivement le concept annoncé ?</td>
+            </tr>
+            <tr>
+              <td>Équivalence</td>
+              <td>Les mesures autorisent-elles la comparaison envisagée ?</td>
+            </tr>
+            <tr>
+              <td>Anti-knowledge</td>
+              <td>
+                La recherche des causes est-elle assimilée à une justification ?
+              </td>
+            </tr>
+            <tr>
+              <td>Horizon d'intervention</td>
+              <td>
+                Quelles solutions deviennent envisageables ou invisibles ?
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="intro">
+          <strong>Principe transversal</strong>
+          <p>
+            Une explication peut être empiriquement testable, statistiquement
+            robuste et théoriquement articulée tout en reposant sur une
+            construction réductrice de son objet. La critique scientifique porte
+            également sur les opérations intellectuelles qui précèdent la
+            production des résultats.
+          </p>
+        </div>
+      </div>
+    </details>
+    <div class="foot">
+      POLI-D468 · Fiche de révision transversale<br />Les concepts de
+      méthodologie générale et les exemples pédagogiques complètent les cadres
+      de Doise et d'Abi-Ghannam. Les catégories de prédicteurs proposées
+      constituent une grille de lecture analytique et ne sont pas présentées
+      comme une typologie canonique de Doise.
+    </div>
+    <script>
+      (function () {
+        const root = document.getElementById("lex468");
+        const search = root.querySelector("#lexsearch");
+        const chapters = [...root.querySelectorAll("details.chapter")];
+        const normalize = (s) =>
+          s
+            .toLowerCase()
+            .normalize("NFD")
+            .replace(/[\u0300-\u036f]/g, "");
+        let saved = null;
+        search.addEventListener("input", () => {
+          const q = normalize(search.value.trim());
+          if (q && !saved) saved = chapters.map((d) => d.open);
+          let count = 0;
+          chapters.forEach((d, i) => {
+            const matches = !q || normalize(d.textContent).includes(q);
+            d.hidden = !matches;
+            if (matches) {
+              count++;
+              if (q) d.open = true;
+              else if (saved) d.open = saved[i];
+            }
+          });
+          if (!q) saved = null;
+          root.querySelector("#lexstatus").textContent = q
+            ? count + " section(s) correspondante(s)"
+            : "";
+        });
+        root.querySelector("#lexfull").addEventListener("click", async () => {
+          try {
+            if (document.fullscreenElement) {
+              await document.exitFullscreen();
+            } else {
+              await root.requestFullscreen();
+            }
+          } catch (e) {
+            root.querySelector("#lexstatus").textContent =
+              "Le plein écran est indisponible dans cet environnement intégré.";
+          }
+        });
+        document.addEventListener(
+          "fullscreenchange",
+          () =>
+            (root.querySelector("#lexfull").textContent =
+              document.fullscreenElement
+                ? "⛶ Quitter le plein écran"
+                : "⛶ Plein écran"),
+        );
+      })();
+    </script>
+  </div>
+</AppBlock>
+</body>
+</html>
