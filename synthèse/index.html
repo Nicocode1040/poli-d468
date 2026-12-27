@@ -155,7 +155,7 @@
       #mode,
       #fullscreen {
         position: fixed;
-        top: 14px;
+        top: 10px;
         z-index: 15;
         width: 38px;
         height: 38px;
@@ -191,11 +191,10 @@
       body.nav-inactive #menu,
       body.nav-inactive #mode,
       body.nav-inactive #fullscreen {
-        border: 1px solid
-          color-mix(in srgb, var(--line) 58%, transparent);
-        background: color-mix(in srgb, var(--paper) 58%, transparent);
-        backdrop-filter: blur(20px) saturate(1.12);
-        box-shadow: 0 5px 18px rgba(31, 35, 48, 0.08);
+        border: 1px solid transparent;
+        background: transparent;
+        backdrop-filter: none;
+        box-shadow: none;
       }
       body.nav-active #menu,
       body.nav-active #mode,
@@ -209,6 +208,41 @@
       body.nav-active #mode svg,
       body.nav-active #fullscreen svg {
         opacity: 0.16;
+      }
+      body.fullscreen-mode:not(.fullscreen-discrete) #menu svg,
+      body.fullscreen-mode:not(.fullscreen-discrete) #mode svg,
+      body.fullscreen-mode:not(.fullscreen-discrete) #fullscreen svg {
+        opacity: 1;
+      }
+      body.fullscreen-mode.fullscreen-discrete #menu svg,
+      body.fullscreen-mode.fullscreen-discrete #mode svg,
+      body.fullscreen-mode.fullscreen-discrete #fullscreen svg {
+        opacity: 0.16;
+      }
+      body.fullscreen-mode.fullscreen-discrete #menu:hover svg,
+      body.fullscreen-mode.fullscreen-discrete #mode:hover svg,
+      body.fullscreen-mode.fullscreen-discrete #fullscreen:hover svg {
+        opacity: 1;
+      }
+      body.nav-inactive #menu:hover,
+      body.nav-inactive #mode:hover,
+      body.nav-inactive #fullscreen:hover,
+      body.nav-active #menu:hover,
+      body.nav-active #mode:hover,
+      body.nav-active #fullscreen:hover {
+        border: 1px solid
+          color-mix(in srgb, var(--accent) 30%, transparent);
+        background: color-mix(in srgb, var(--paper) 58%, transparent);
+        backdrop-filter: blur(20px) saturate(1.12);
+        box-shadow: 0 8px 22px rgba(31, 35, 48, 0.16);
+      }
+      body.nav-inactive #menu:hover svg,
+      body.nav-inactive #mode:hover svg,
+      body.nav-inactive #fullscreen:hover svg,
+      body.nav-active #menu:hover svg,
+      body.nav-active #mode:hover svg,
+      body.nav-active #fullscreen:hover svg {
+        opacity: 1;
       }
       #menu {
         left: 14px;
@@ -904,12 +938,7 @@
         align-items: center;
         gap: 14px;
         padding: 0 78px 0 112px;
-        background: linear-gradient(
-          90deg,
-          color-mix(in srgb, var(--paper) 82%, transparent) 0%,
-          color-mix(in srgb, var(--paper) 58%, transparent) 68%,
-          transparent 100%
-        );
+        background: transparent;
         border: 0;
         backdrop-filter: blur(20px) saturate(1.12);
         transform: translateY(-105%);
@@ -977,17 +1006,17 @@
           display: grid;
           left: auto;
           right: 38px;
-          top: 28px;
+          top: 10px;
         }
         #mode {
           left: auto;
           right: 84px;
-          top: 28px;
+          top: 10px;
         }
         #fullscreen {
           left: auto;
           right: 130px;
-          top: 28px;
+          top: 10px;
         }
         body.side-collapsed aside#side {
           transform: translateX(calc(100% + 28px));
@@ -1015,17 +1044,17 @@
         #menu {
           left: auto;
           right: 38px;
-          top: 28px;
+          top: 8px;
         }
         #mode {
           left: auto;
           right: 84px;
-          top: 28px;
+          top: 8px;
         }
         #fullscreen {
           left: auto;
           right: 130px;
-          top: 28px;
+          top: 8px;
         }
         #menu,
         #mode,
@@ -1114,7 +1143,7 @@
       }
     </style>
   </head>
-  <body>
+  <body class="side-collapsed">
     <div id="prog"></div>
     <aside id="side">
       <div class="brand">Synthèse</div>
@@ -14478,6 +14507,41 @@
           } catch (e) {}
         };
         var fullscreenButton = document.getElementById("fullscreen");
+        var fullscreenIdleTimer;
+        var fullscreenControlButtons = [].slice.call(
+          document.querySelectorAll("#menu, #mode, #fullscreen"),
+        );
+        function scheduleFullscreenDiscrete() {
+          window.clearTimeout(fullscreenIdleTimer);
+          if (!document.fullscreenElement) return;
+          fullscreenIdleTimer = window.setTimeout(function () {
+            if (
+              document.fullscreenElement &&
+              !fullscreenControlButtons.some(function (button) {
+                return button.matches(":hover");
+              })
+            ) {
+              document.body.classList.add("fullscreen-discrete");
+            }
+          }, 2000);
+        }
+        fullscreenControlButtons.forEach(function (button) {
+          button.addEventListener("mouseenter", function () {
+            if (!document.fullscreenElement) return;
+            window.clearTimeout(fullscreenIdleTimer);
+            document.body.classList.remove("fullscreen-discrete");
+          });
+          button.addEventListener("mouseleave", function () {
+            if (!document.fullscreenElement) return;
+            window.clearTimeout(fullscreenIdleTimer);
+            if (!document.body.classList.contains("fullscreen-entering")) {
+              document.body.classList.add("fullscreen-discrete");
+            }
+          });
+        });
+        document.addEventListener("mousemove", function () {
+          if (document.fullscreenElement) scheduleFullscreenDiscrete();
+        }, { passive: true });
         fullscreenButton.onclick = function () {
           if (!document.fullscreenElement) {
             document.documentElement.requestFullscreen?.();
@@ -14487,6 +14551,20 @@
         };
         document.addEventListener("fullscreenchange", function () {
           var active = !!document.fullscreenElement;
+          window.clearTimeout(fullscreenIdleTimer);
+          document.body.classList.toggle("fullscreen-mode", active);
+          document.body.classList.remove("fullscreen-discrete");
+          if (active) {
+            document.body.classList.remove("open");
+            document.body.classList.add("side-collapsed");
+            document.body.classList.add("fullscreen-entering");
+            window.setTimeout(function () {
+              document.body.classList.remove("fullscreen-entering");
+            }, 2000);
+            scheduleFullscreenDiscrete();
+          } else {
+            document.body.classList.remove("fullscreen-entering");
+          }
           fullscreenButton.setAttribute(
             "aria-label",
             active ? "Quitter le plein écran" : "Afficher en plein écran",
