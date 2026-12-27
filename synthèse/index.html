@@ -949,6 +949,9 @@
       body.reader-visible #reader-header {
         transform: translateY(0);
       }
+      body.header-inactive #reader-header {
+        transform: translateY(-105%);
+      }
       #reader-kicker {
         flex: 0 0 auto;
         color: var(--accent);
@@ -14638,6 +14641,23 @@
         var readerSection = document.getElementById("reader-section");
         var side = document.getElementById("side");
         var navIdleTimer;
+        var headerIdleTimer;
+
+        function setHeaderInactive() {
+          document.body.classList.add("header-inactive");
+        }
+
+        function setHeaderActive() {
+          window.clearTimeout(headerIdleTimer);
+          document.body.classList.remove("header-inactive");
+          headerIdleTimer = window.setTimeout(setHeaderInactive, 2000);
+        }
+
+        ["pointermove", "pointerdown", "wheel", "touchmove", "touchstart", "keydown"].forEach(function (eventName) {
+          document.addEventListener(eventName, setHeaderActive, { passive: true });
+        });
+        window.addEventListener("scroll", setHeaderActive, { passive: true });
+        setHeaderActive();
 
         function sideIsOpen() {
           if (matchMedia("(max-width: 980px)").matches) {
