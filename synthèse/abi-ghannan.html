@@ -209,8 +209,6 @@
         top: 16px;
         left: 16px;
         z-index: 30;
-        display: flex;
-        gap: 8px;
       }
       .back-main,
       .fullscreen-button {
@@ -224,8 +222,8 @@
         font-family: "Helvetica Neue", Arial, sans-serif;
       }
       .back-main {
-        border-color: rgba(15, 157, 138, 0.24);
-        color: #0f9d8a;
+        border-color: rgba(122, 31, 31, 0.24);
+        color: #7a1f1f;
       }
       .back-main {
         display: inline-flex;
@@ -248,15 +246,37 @@
         outline: none;
       }
       .fullscreen-button {
+        position: fixed;
+        top: 16px;
+        right: 16px;
+        z-index: 30;
         width: 38px;
         padding: 0;
         cursor: pointer;
         font-size: 16px;
+        transition:
+          opacity 180ms ease,
+          transform 180ms ease,
+          background 180ms ease;
+      }
+      body.fullscreen-mode.fullscreen-discrete .back-main,
+      body.fullscreen-mode.fullscreen-discrete .fullscreen-button {
+        opacity: 0.16;
+      }
+      body.fullscreen-mode.fullscreen-discrete .back-main:hover,
+      body.fullscreen-mode.fullscreen-discrete .back-main:focus-visible,
+      body.fullscreen-mode.fullscreen-discrete .fullscreen-button:hover,
+      body.fullscreen-mode.fullscreen-discrete .fullscreen-button:focus-visible {
+        opacity: 1;
       }
       @media (max-width: 600px) {
         .page-actions {
           top: 12px;
           left: 12px;
+        }
+        .fullscreen-button {
+          top: 12px;
+          right: 12px;
         }
       }
     </style>
@@ -270,7 +290,7 @@
         aria-label="Afficher en plein écran"
         title="Plein écran"
       >
-        ⛶
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg>
       </button>
     </div>
     <div class="page">
@@ -1605,25 +1625,57 @@
       </footer>
     </div>
     <script>
-      document
-        .querySelector(".fullscreen-button")
-        .addEventListener("click", function () {
+      (function () {
+        var button = document.querySelector(".fullscreen-button");
+        var backButton = document.querySelector(".back-main");
+        var idleTimer;
+
+        function scheduleDiscrete() {
+          window.clearTimeout(idleTimer);
+          if (!document.fullscreenElement) return;
+          idleTimer = window.setTimeout(function () {
+            if (
+              document.fullscreenElement &&
+              ![backButton, button].some(function (control) {
+                return control.matches(":hover");
+              })
+            ) {
+              document.body.classList.add("fullscreen-discrete");
+            }
+          }, 2000);
+        }
+
+        [backButton, button].forEach(function (control) {
+          control.addEventListener("mouseenter", function () {
+            window.clearTimeout(idleTimer);
+            document.body.classList.remove("fullscreen-discrete");
+          });
+          control.addEventListener("mouseleave", scheduleDiscrete);
+        });
+        document.addEventListener("mousemove", scheduleDiscrete, { passive: true });
+
+        button.addEventListener("click", function () {
           if (!document.fullscreenElement) {
             document.documentElement.requestFullscreen?.();
           } else {
             document.exitFullscreen?.();
           }
         });
-      document.addEventListener("fullscreenchange", function () {
-        var button = document.querySelector(".fullscreen-button");
-        button.textContent = document.fullscreenElement ? "×" : "⛶";
-        button.setAttribute(
-          "aria-label",
-          document.fullscreenElement
-            ? "Quitter le plein écran"
-            : "Afficher en plein écran",
-        );
-      });
+        document.addEventListener("fullscreenchange", function () {
+          var active = !!document.fullscreenElement;
+          window.clearTimeout(idleTimer);
+          document.body.classList.toggle("fullscreen-mode", active);
+          document.body.classList.remove("fullscreen-discrete");
+          button.innerHTML = active
+            ? '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>'
+            : '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg>';
+          button.setAttribute(
+            "aria-label",
+            active ? "Quitter le plein écran" : "Afficher en plein écran",
+          );
+          if (active) scheduleDiscrete();
+        });
+      })();
     </script>
   </body>
 </html>
