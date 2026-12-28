@@ -1107,9 +1107,10 @@
         aside#side .brand {
           margin-left: 18px;
           margin-right: 10px;
-          padding-top: 96px;
+          padding-top: 52px;
         }
         #reader-header {
+          display: none !important;
           left: 0;
           right: 0;
           top: 0;
@@ -1118,26 +1119,46 @@
         }
         #menu {
           left: auto;
-          right: 110px;
+          right: auto;
+          left: 12px;
           top: 8px;
         }
-        #mode {
-          left: auto;
-          right: 68px;
-          top: 8px;
+        #menu svg {
+          transition: opacity 180ms ease;
         }
-        #fullscreen {
-          left: auto;
-          right: 26px;
-          top: 8px;
+        body.nav-active #menu svg {
+          opacity: 1;
         }
-        #menu,
+        body.mobile-controls-inactive #menu:not(:hover):not(:focus-visible) svg {
+          opacity: 0.16;
+        }
+        #menu:hover svg,
+        #menu:focus-visible svg {
+          opacity: 1;
+        }
         #mode,
         #fullscreen {
+          position: static;
+          width: 38px;
+          height: 38px;
+        }
+        #menu {
           z-index: 17;
         }
         body.open aside#side {
           z-index: 16;
+        }
+        .mobile-sidebar-actions {
+          display: flex;
+          position: absolute;
+          top: 8px;
+          right: 8px;
+          gap: 6px;
+        }
+      }
+      @media (min-width: 981px) {
+        .mobile-sidebar-actions {
+          display: none;
         }
       }
       .articles-box {
@@ -1549,11 +1570,35 @@
         outline: 2px solid color-mix(in srgb, var(--ocre) 55%, transparent);
         outline-offset: 3px;
       }
+      #menu,
+      #mode,
+      #fullscreen {
+        width: 38px;
+        height: 38px;
+        border: 0 !important;
+        border-radius: 10px;
+        background: var(--fond);
+        color: #7a1f1f;
+        box-shadow: none;
+        backdrop-filter: none;
+      }
+      #menu:hover,
+      #menu:focus-visible,
+      #mode:hover,
+      #mode:focus-visible,
+      #fullscreen:hover,
+      #fullscreen:focus-visible {
+        border: 1px solid rgba(122, 31, 31, 0.45) !important;
+        background: var(--survol);
+        color: #7a1f1f;
+        outline: none;
+      }
     </style>
   </head>
   <body class="side-collapsed">
     <div id="prog"></div>
     <aside id="side">
+      <div class="mobile-sidebar-actions" id="mobile-sidebar-actions"></div>
       <div class="brand">Synthèse</div>
       <button
         id="sidebar-search-plus"
@@ -15214,7 +15259,7 @@
             ) {
               document.body.classList.add("fullscreen-discrete");
             }
-          }, 2000);
+          }, 800);
         }
         fullscreenControlButtons.forEach(function (button) {
           button.addEventListener("mouseenter", function () {
@@ -15223,15 +15268,13 @@
             document.body.classList.remove("fullscreen-discrete");
           });
           button.addEventListener("mouseleave", function () {
-            if (!document.fullscreenElement) return;
-            window.clearTimeout(fullscreenIdleTimer);
-            if (!document.body.classList.contains("fullscreen-entering")) {
+            if (document.fullscreenElement) {
               document.body.classList.add("fullscreen-discrete");
             }
           });
         });
-        document.addEventListener(
-          "mousemove",
+        window.addEventListener(
+          "scroll",
           function () {
             if (document.fullscreenElement) scheduleFullscreenDiscrete();
           },
@@ -15248,7 +15291,7 @@
           var active = !!document.fullscreenElement;
           window.clearTimeout(fullscreenIdleTimer);
           document.body.classList.toggle("fullscreen-mode", active);
-          document.body.classList.remove("fullscreen-discrete");
+          document.body.classList.toggle("fullscreen-discrete", active);
           fullscreenButton.innerHTML = active
             ? '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>'
             : '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg>';
@@ -15258,8 +15301,7 @@
             document.body.classList.add("fullscreen-entering");
             window.setTimeout(function () {
               document.body.classList.remove("fullscreen-entering");
-            }, 2000);
-            scheduleFullscreenDiscrete();
+            }, 800);
           } else {
             document.body.classList.remove("fullscreen-entering");
           }
@@ -15281,6 +15323,86 @@
             if (typeof setNavInactive === "function") setNavInactive();
           }, 0);
         };
+        var mobileQuery = matchMedia("(max-width: 980px)");
+        var mobileActions = document.getElementById("mobile-sidebar-actions");
+        var modeButton = document.getElementById("mode");
+        var fullscreenMobileButton = document.getElementById("fullscreen");
+
+        function placeMobileButtons() {
+          if (mobileQuery.matches) {
+            mobileActions.appendChild(modeButton);
+            mobileActions.appendChild(fullscreenMobileButton);
+          } else {
+            document.body.appendChild(modeButton);
+            document.body.appendChild(fullscreenMobileButton);
+          }
+        }
+        placeMobileButtons();
+        mobileQuery.addEventListener
+          ? mobileQuery.addEventListener("change", placeMobileButtons)
+          : mobileQuery.addListener(placeMobileButtons);
+
+        var mobileIdleTimer;
+        function activateMobileControls() {
+          if (!mobileQuery.matches) return;
+          document.body.classList.remove("mobile-controls-inactive");
+          window.clearTimeout(mobileIdleTimer);
+          mobileIdleTimer = window.setTimeout(function () {
+            document.body.classList.add("mobile-controls-inactive");
+          }, 800);
+        }
+        window.addEventListener("scroll", activateMobileControls, { passive: true });
+        var mobileSide = document.getElementById("side");
+        if (mobileSide) {
+          mobileSide.addEventListener("scroll", activateMobileControls, { passive: true });
+        }
+        document.getElementById("menu").addEventListener("pointerenter", function () {
+          document.body.classList.remove("mobile-controls-inactive");
+        });
+
+        var drawerTouchStart = null;
+        document.addEventListener(
+          "touchstart",
+          function (event) {
+            if (!mobileQuery.matches || !event.touches.length) return;
+            var touch = event.touches[0];
+            var sidebarOpen = document.body.classList.contains("open");
+            if (touch.clientX <= 28 || touch.clientY <= 54) {
+              drawerTouchStart = {
+                x: touch.clientX,
+                y: touch.clientY,
+                open: sidebarOpen,
+              };
+            } else if (sidebarOpen) {
+              drawerTouchStart = {
+                x: touch.clientX,
+                y: touch.clientY,
+                open: true,
+              };
+            } else {
+              drawerTouchStart = null;
+            }
+          },
+          { passive: true },
+        );
+        document.addEventListener(
+          "touchend",
+          function (event) {
+            if (!drawerTouchStart || !event.changedTouches.length) return;
+            var touch = event.changedTouches[0];
+            var dx = touch.clientX - drawerTouchStart.x;
+            var dy = touch.clientY - drawerTouchStart.y;
+            if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy)) {
+              if (drawerTouchStart.open && dx < 0) {
+                document.body.classList.remove("open");
+              } else if (!drawerTouchStart.open && dx > 0) {
+                document.body.classList.add("open");
+              }
+            }
+            drawerTouchStart = null;
+          },
+          { passive: true },
+        );
         var tocLinks = [].slice.call(
           document.querySelectorAll(".toc-shell > ol a[href^='#']"),
         );
@@ -15364,7 +15486,10 @@
         function setHeaderActive() {
           window.clearTimeout(headerIdleTimer);
           document.body.classList.remove("header-inactive");
-          headerIdleTimer = window.setTimeout(setHeaderInactive, 2000);
+          headerIdleTimer = window.setTimeout(
+            setHeaderInactive,
+            document.fullscreenElement ? 800 : 2000,
+          );
         }
 
         [
@@ -15375,9 +15500,9 @@
           "touchstart",
           "keydown",
         ].forEach(function (eventName) {
-          document.addEventListener(eventName, setHeaderActive, {
-            passive: true,
-          });
+          document.addEventListener(eventName, function () {
+            if (!document.fullscreenElement) setHeaderActive();
+          }, { passive: true });
         });
         window.addEventListener("scroll", setHeaderActive, { passive: true });
         setHeaderActive();
@@ -15403,7 +15528,7 @@
           window.clearTimeout(navIdleTimer);
           document.body.classList.remove("nav-inactive");
           document.body.classList.add("nav-active");
-          navIdleTimer = window.setTimeout(setNavInactive, 900);
+          navIdleTimer = window.setTimeout(setNavInactive, 800);
         }
 
         setNavInactive();
